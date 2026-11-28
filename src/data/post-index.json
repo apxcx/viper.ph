@@ -1,5 +1,32 @@
 [
   {
+    "slug": "ched-ai-higher-education",
+    "title": "CHED Sets AI Safeguards for Higher Education",
+    "date": "2026-11-29T10:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "AI"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/11/ched-ai-higher-education/featured.webp",
+    "imageKeys": [
+      "articles/2026/11/ched-ai-higher-education/image-1.webp?v=202611290615",
+      "articles/2026/11/ched-ai-higher-education/image-2.webp?v=202611290615",
+      "articles/2026/11/ched-ai-higher-education/image-3.webp?v=202611290615",
+      "articles/2026/11/ched-ai-higher-education/image-4.webp?v=202611290615"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/11/ched-ai-higher-education/featured.webp?v=202611290615",
+    "imageAlt": "Students collaborate around a laptop in class",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/ched-ai-higher-education/",
+    "description": "CHED is strengthening AI-use policies for Philippine higher education so AI improves instruction without replacing critical thinking or human intelligence.",
+    "bodySha256": "ccc9aeec7e13d3ede93357d0ff72f2595ca80914965c4da044462b55bd852b6e",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "vivo-x500-x-fold6-online-ph",
     "title": "vivo X500 and X Fold6 Go Online in PH",
     "date": "2026-11-29T08:00:00+08:00",

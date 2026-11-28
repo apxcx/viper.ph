@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-11-29/10:00",
+      "idempotency_key": "2026-11-29/10:00",
+      "day": "2026-11-29",
+      "slot": "10:00",
+      "slug": "ched-ai-higher-education",
+      "title": "CHED Sets AI Safeguards for Higher Education",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "AI"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "ccc9aeec7e13d3ede93357d0ff72f2595ca80914965c4da044462b55bd852b6e"
+    },
+    {
       "slot_key": "2026-11-29/08:00",
       "idempotency_key": "2026-11-29/08:00",
       "day": "2026-11-29",
@@ -5187,6 +5203,11 @@
   ],
   "days": {
     "2026-11-29": {
+      "2026-11-29/10:00": {
+        "slug": "ched-ai-higher-education",
+        "status": "published",
+        "managed": true
+      },
       "2026-11-29/08:00": {
         "slug": "vivo-x500-x-fold6-online-ph",
         "status": "published",
