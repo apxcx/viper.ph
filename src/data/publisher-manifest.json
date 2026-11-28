@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-11-29/06:00",
+      "idempotency_key": "2026-11-29/06:00",
+      "day": "2026-11-29",
+      "slot": "06:00",
+      "slug": "poe-ai-authority-under-dost",
+      "title": "Poe Pushes AI Authority Under DOST",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "AI"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "75fd88944bba39975a087ff48ea51310ae2132cd643c751d17b90ffc56f8400b"
+    },
+    {
       "slot_key": "2026-11-28/10:00",
       "idempotency_key": "2026-11-28/10:00",
       "day": "2026-11-28",
@@ -5154,6 +5170,13 @@
     }
   ],
   "days": {
+    "2026-11-29": {
+      "2026-11-29/06:00": {
+        "slug": "poe-ai-authority-under-dost",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-11-28": {
       "2026-11-28/10:00": {
         "slug": "dost-smart-response-electric-road-train",
