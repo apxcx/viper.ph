@@ -1,5 +1,32 @@
 [
   {
+    "slug": "vivo-x500-x-fold6-online-ph",
+    "title": "vivo X500 and X Fold6 Go Online in PH",
+    "date": "2026-11-29T08:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "Gadgets"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/11/vivo-x500-x-fold6-online-ph/featured.webp",
+    "imageKeys": [
+      "articles/2026/11/vivo-x500-x-fold6-online-ph/image-1.webp?v=202611290615",
+      "articles/2026/11/vivo-x500-x-fold6-online-ph/image-2.webp?v=202611290615",
+      "articles/2026/11/vivo-x500-x-fold6-online-ph/image-3.webp?v=202611290615",
+      "articles/2026/11/vivo-x500-x-fold6-online-ph/image-4.webp?v=202611290615"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/11/vivo-x500-x-fold6-online-ph/featured.webp?v=202611290615",
+    "imageAlt": "Foldable smartphones displayed open and closed",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/vivo-x500-x-fold6-online-ph/",
+    "description": "vivo has opened Philippine online sales for the X500 Pro Max, X500, and X Fold6, with prices from ₱89,999 and launch freebies for Philippine buyers.",
+    "bodySha256": "80bfc833acdad5cd385ba19f74a3598ea98cd0d39102ad78eee73fe2c1ee21ee",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "poe-ai-authority-under-dost",
     "title": "Poe Pushes AI Authority Under DOST",
     "date": "2026-11-29T06:00:00+08:00",

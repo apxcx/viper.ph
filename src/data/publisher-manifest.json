@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-11-29/08:00",
+      "idempotency_key": "2026-11-29/08:00",
+      "day": "2026-11-29",
+      "slot": "08:00",
+      "slug": "vivo-x500-x-fold6-online-ph",
+      "title": "vivo X500 and X Fold6 Go Online in PH",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Gadgets"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "80bfc833acdad5cd385ba19f74a3598ea98cd0d39102ad78eee73fe2c1ee21ee"
+    },
+    {
       "slot_key": "2026-11-29/06:00",
       "idempotency_key": "2026-11-29/06:00",
       "day": "2026-11-29",
@@ -5171,6 +5187,11 @@
   ],
   "days": {
     "2026-11-29": {
+      "2026-11-29/08:00": {
+        "slug": "vivo-x500-x-fold6-online-ph",
+        "status": "published",
+        "managed": true
+      },
       "2026-11-29/06:00": {
         "slug": "poe-ai-authority-under-dost",
         "status": "published",
