@@ -11,18 +11,18 @@
     "tags": [],
     "imageKey": "articles/2026/11/ched-ai-higher-education/featured.webp",
     "imageKeys": [
-      "articles/2026/11/ched-ai-higher-education/image-1.webp?v=202611290615",
-      "articles/2026/11/ched-ai-higher-education/image-2.webp?v=202611290615",
-      "articles/2026/11/ched-ai-higher-education/image-3.webp?v=202611290615",
-      "articles/2026/11/ched-ai-higher-education/image-4.webp?v=202611290615"
+      "articles/2026/11/ched-ai-higher-education/image-1.webp?v=202611290934",
+      "articles/2026/11/ched-ai-higher-education/image-2.webp?v=202611290934",
+      "articles/2026/11/ched-ai-higher-education/image-3.webp?v=202611290934",
+      "articles/2026/11/ched-ai-higher-education/image-4.webp?v=202611290934"
     ],
-    "image": "https://viper.ph/api/media/articles/2026/11/ched-ai-higher-education/featured.webp?v=202611290615",
-    "imageAlt": "Students collaborate around a laptop in class",
+    "image": "https://viper.ph/api/media/articles/2026/11/ched-ai-higher-education/featured.webp?v=202611290934",
+    "imageAlt": "CHED Chairperson Shirley Agrupis speaks at an education meeting",
     "imageWidth": 1280,
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/ched-ai-higher-education/",
     "description": "CHED is strengthening AI-use policies for Philippine higher education so AI improves instruction without replacing critical thinking or human intelligence.",
-    "bodySha256": "ccc9aeec7e13d3ede93357d0ff72f2595ca80914965c4da044462b55bd852b6e",
+    "bodySha256": "1873b8c1c662b0f40fc45d2e7f1c586c778507ceeeab378fedfaa587acabf745",
     "publisherStatus": "published",
     "publicationSlot": "10:00"
   },
