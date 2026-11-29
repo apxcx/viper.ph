@@ -65,18 +65,18 @@
     "tags": [],
     "imageKey": "articles/2026/11/poe-ai-authority-under-dost/featured.webp",
     "imageKeys": [
-      "articles/2026/11/poe-ai-authority-under-dost/image-1.webp?v=202611290615",
-      "articles/2026/11/poe-ai-authority-under-dost/image-2.webp?v=202611290615",
-      "articles/2026/11/poe-ai-authority-under-dost/image-3.webp?v=202611290615",
-      "articles/2026/11/poe-ai-authority-under-dost/image-4.webp?v=202611290615"
+      "articles/2026/11/poe-ai-authority-under-dost/image-1.webp?v=202611290924",
+      "articles/2026/11/poe-ai-authority-under-dost/image-2.webp?v=202611290924",
+      "articles/2026/11/poe-ai-authority-under-dost/image-3.webp?v=202611290924",
+      "articles/2026/11/poe-ai-authority-under-dost/image-4.webp?v=202611290924"
     ],
-    "image": "https://viper.ph/api/media/articles/2026/11/poe-ai-authority-under-dost/featured.webp?v=202611290615",
-    "imageAlt": "Rows of servers in a modern data center",
+    "image": "https://viper.ph/api/media/articles/2026/11/poe-ai-authority-under-dost/featured.webp?v=202611290924",
+    "imageAlt": "Brian Poe-Llamanzares speaks at a podium",
     "imageWidth": 1280,
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/poe-ai-authority-under-dost/",
     "description": "Rep. Brian Poe Llamanzares wants a proposed Philippine AI authority under DOST, arguing its science and innovation mandate better fits AI development.",
-    "bodySha256": "75fd88944bba39975a087ff48ea51310ae2132cd643c751d17b90ffc56f8400b",
+    "bodySha256": "853bb294b2805677f697aa9267e7f1383e9efd6847dd282eb309f768ee8edc62",
     "publisherStatus": "published",
     "publicationSlot": "06:00"
   },
