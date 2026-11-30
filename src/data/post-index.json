@@ -38,18 +38,18 @@
     "tags": [],
     "imageKey": "articles/2026/11/philippine-rice-tech-india-collaboration/featured.webp",
     "imageKeys": [
-      "articles/2026/11/philippine-rice-tech-india-collaboration/image-1.webp?v=202611300800",
-      "articles/2026/11/philippine-rice-tech-india-collaboration/image-2.webp?v=202611300800",
-      "articles/2026/11/philippine-rice-tech-india-collaboration/image-3.webp?v=202611300800",
-      "articles/2026/11/philippine-rice-tech-india-collaboration/image-4.webp?v=202611300800"
+      "articles/2026/11/philippine-rice-tech-india-collaboration/image-1.webp?v=202611300857",
+      "articles/2026/11/philippine-rice-tech-india-collaboration/image-2.webp?v=202611300857",
+      "articles/2026/11/philippine-rice-tech-india-collaboration/image-3.webp?v=202611300857",
+      "articles/2026/11/philippine-rice-tech-india-collaboration/image-4.webp?v=202611300857"
     ],
-    "image": "https://viper.ph/api/media/articles/2026/11/philippine-rice-tech-india-collaboration/featured.webp?v=202611300800",
-    "imageAlt": "Green rice field viewed across a farm landscape",
+    "image": "https://viper.ph/api/media/articles/2026/11/philippine-rice-tech-india-collaboration/featured.webp?v=202611300857",
+    "imageAlt": "Agricultural innovation center supporting Philippine rice technology",
     "imageWidth": 1280,
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/philippine-rice-tech-india-collaboration/",
     "description": "India is exploring Philippine rice machinery, seeding systems, agricultural drones, and brown-rice tools as both countries seek regional farm innovation.",
-    "bodySha256": "16c69621fc11f618995e7247f7b49296dd33de0c17a65e50fd7fb5168fe15528",
+    "bodySha256": "b9b2b642b84092d58ddb25f95ea7996b0a055214558410f66b5908164464615f",
     "publisherStatus": "published",
     "publicationSlot": "08:00"
   },
