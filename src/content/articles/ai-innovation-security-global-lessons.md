@@ -12,11 +12,11 @@ seo_title: 'AI Innovation and Security | Viper'
 seo_description: 'A US-sponsored exchange shows why AI policy must pair innovation with security, data protection, human rights, and local accountability in practice.'
 canonical_url: https://viper.ph/ai-innovation-security-global-lessons/
 featured_image_key: articles/2026/11/ai-innovation-security-global-lessons/featured.webp
-featured_image_url: https://viper.ph/api/media/articles/2026/11/ai-innovation-security-global-lessons/featured.webp?v=202611301000
-featured_image_alt: Glowing circuit board representing artificial intelligence
-featured_image_license: Unsplash License
-featured_image_credit: Unsplash
-featured_image_source_url: https://images.unsplash.com/photo-1518770660439-4636190af475?w=1800&q=90
+featured_image_url: https://viper.ph/api/media/articles/2026/11/ai-innovation-security-global-lessons/featured.webp?v=202611300903
+featured_image_alt: AI safety and innovation in a high-tech data center
+featured_image_license: User-provided permission
+featured_image_credit: User-supplied image
+featured_image_source_url: https://viper.ph/ai-innovation-security-global-lessons/
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
