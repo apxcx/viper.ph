@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-11-30/06:00",
+      "idempotency_key": "2026-11-30/06:00",
+      "day": "2026-11-30",
+      "slot": "06:00",
+      "slug": "paymongo-sme-payment-tools-2027",
+      "title": "PayMongo Targets SMEs With New Payment Tools",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Fintech and Banking Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "30b2cc5b02c322056b91757e3812488b6c1bf2793d955eef0ba8a8cc8aba4cfb"
+    },
+    {
       "slot_key": "2026-11-29/10:00",
       "idempotency_key": "2026-11-29/10:00",
       "day": "2026-11-29",
@@ -5202,6 +5218,13 @@
     }
   ],
   "days": {
+    "2026-11-30": {
+      "2026-11-30/06:00": {
+        "slug": "paymongo-sme-payment-tools-2027",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-11-29": {
       "2026-11-29/10:00": {
         "slug": "ched-ai-higher-education",
