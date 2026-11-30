@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-11-30/10:00",
+      "idempotency_key": "2026-11-30/10:00",
+      "day": "2026-11-30",
+      "slot": "10:00",
+      "slug": "ai-innovation-security-global-lessons",
+      "title": "AI Leaders Balance Innovation With Security",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "AI"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "a96493a08de040f9c82a84d25d34255b3ad48a349722ffceba9fb94f2fedeab2"
+    },
+    {
       "slot_key": "2026-11-30/08:00",
       "idempotency_key": "2026-11-30/08:00",
       "day": "2026-11-30",
@@ -5235,6 +5251,11 @@
   ],
   "days": {
     "2026-11-30": {
+      "2026-11-30/10:00": {
+        "slug": "ai-innovation-security-global-lessons",
+        "status": "published",
+        "managed": true
+      },
       "2026-11-30/08:00": {
         "slug": "philippine-rice-tech-india-collaboration",
         "status": "published",

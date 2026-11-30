@@ -1,5 +1,32 @@
 [
   {
+    "slug": "ai-innovation-security-global-lessons",
+    "title": "AI Leaders Balance Innovation With Security",
+    "date": "2026-11-30T10:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "AI"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/11/ai-innovation-security-global-lessons/featured.webp",
+    "imageKeys": [
+      "articles/2026/11/ai-innovation-security-global-lessons/image-1.webp?v=202611301000",
+      "articles/2026/11/ai-innovation-security-global-lessons/image-2.webp?v=202611301000",
+      "articles/2026/11/ai-innovation-security-global-lessons/image-3.webp?v=202611301000",
+      "articles/2026/11/ai-innovation-security-global-lessons/image-4.webp?v=202611301000"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/11/ai-innovation-security-global-lessons/featured.webp?v=202611301000",
+    "imageAlt": "Glowing circuit board representing artificial intelligence",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/ai-innovation-security-global-lessons/",
+    "description": "A US-sponsored exchange shows why AI policy must pair innovation with security, data protection, human rights, and local accountability in practice.",
+    "bodySha256": "a96493a08de040f9c82a84d25d34255b3ad48a349722ffceba9fb94f2fedeab2",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "philippine-rice-tech-india-collaboration",
     "title": "India Eyes Philippine Rice Tech and Drones",
     "date": "2026-11-30T08:00:00+08:00",
