@@ -65,18 +65,18 @@
     "tags": [],
     "imageKey": "articles/2026/11/paymongo-sme-payment-tools-2027/featured.webp",
     "imageKeys": [
-      "articles/2026/11/paymongo-sme-payment-tools-2027/image-1.webp?v=202611300600",
-      "articles/2026/11/paymongo-sme-payment-tools-2027/image-2.webp?v=202611300600",
-      "articles/2026/11/paymongo-sme-payment-tools-2027/image-3.webp?v=202611300600",
-      "articles/2026/11/paymongo-sme-payment-tools-2027/image-4.webp?v=202611300600"
+      "articles/2026/11/paymongo-sme-payment-tools-2027/image-1.webp?v=202611300849",
+      "articles/2026/11/paymongo-sme-payment-tools-2027/image-2.webp?v=202611300849",
+      "articles/2026/11/paymongo-sme-payment-tools-2027/image-3.webp?v=202611300849",
+      "articles/2026/11/paymongo-sme-payment-tools-2027/image-4.webp?v=202611300849"
     ],
-    "image": "https://viper.ph/api/media/articles/2026/11/paymongo-sme-payment-tools-2027/featured.webp?v=202611300600",
-    "imageAlt": "Smartphone displaying a digital payment checkout",
+    "image": "https://viper.ph/api/media/articles/2026/11/paymongo-sme-payment-tools-2027/featured.webp?v=202611300849",
+    "imageAlt": "PayMongo logo with Paymentology and Mastercard payment technology",
     "imageWidth": 1280,
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/paymongo-sme-payment-tools-2027/",
     "description": "PayMongo is targeting Philippine SMEs with new payment, payroll, and biller tools after an ECPay partnership to widen digital access for merchants locally.",
-    "bodySha256": "30b2cc5b02c322056b91757e3812488b6c1bf2793d955eef0ba8a8cc8aba4cfb",
+    "bodySha256": "b5f1fc83907a944f0358942307b8d59b401c6e1c7033ef05352a69bc084e6fa7",
     "publisherStatus": "published",
     "publicationSlot": "06:00"
   },
