@@ -65,18 +65,18 @@
     "tags": [],
     "imageKey": "articles/2026/12/dbp-digital-aid-payments-manila/featured.webp",
     "imageKeys": [
-      "articles/2026/12/dbp-digital-aid-payments-manila/image-1.webp?v=202612010600",
-      "articles/2026/12/dbp-digital-aid-payments-manila/image-2.webp?v=202612010600",
-      "articles/2026/12/dbp-digital-aid-payments-manila/image-3.webp?v=202612010600",
-      "articles/2026/12/dbp-digital-aid-payments-manila/image-4.webp?v=202612010600"
+      "articles/2026/12/dbp-digital-aid-payments-manila/image-1.webp?v=202612010828",
+      "articles/2026/12/dbp-digital-aid-payments-manila/image-2.webp?v=202612010828",
+      "articles/2026/12/dbp-digital-aid-payments-manila/image-3.webp?v=202612010828",
+      "articles/2026/12/dbp-digital-aid-payments-manila/image-4.webp?v=202612010828"
     ],
-    "image": "https://viper.ph/api/media/articles/2026/12/dbp-digital-aid-payments-manila/featured.webp?v=202612010600",
-    "imageAlt": "Smartphone used for digital government payments",
+    "image": "https://viper.ph/api/media/articles/2026/12/dbp-digital-aid-payments-manila/featured.webp?v=202612010828",
+    "imageAlt": "Development Bank of the Philippines office building",
     "imageWidth": 1280,
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/dbp-digital-aid-payments-manila/",
     "description": "DBP will digitize Manila aid payments for 320,000 beneficiaries, aiming to cut queues, improve access, and reduce cash-handling risks from January 2027.",
-    "bodySha256": "89482e83dc0ebc89d2c28630cf2361c9c727e5bbb111caf636b316736801ebc3",
+    "bodySha256": "c31848ffc8c0134a56c0006bce51aa627295e86d086563e2f9c3b3b114c73746",
     "publisherStatus": "published",
     "publicationSlot": "06:00"
   },
