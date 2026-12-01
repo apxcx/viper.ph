@@ -10,8 +10,14 @@ const homepagePosts = posts
   .filter((post) => post.publisherStatus !== 'draft')
   .sort((a, b) => manilaDate(b.date).getTime() - manilaDate(a.date).getTime())
   .map(postCard);
-const leadStories = homepagePosts.slice(0, 3);
-const latestStories = homepagePosts.slice(3, 7);
+const newestReviewPost = posts
+  .filter((post) => post.publisherStatus !== 'draft' && post.categories.includes('Reviews'))
+  .sort((a, b) => manilaDate(b.modified ?? b.date).getTime() - manilaDate(a.modified ?? a.date).getTime())[0];
+const newestReview = newestReviewPost ? postCard(newestReviewPost) : undefined;
+const supportingLeadStories = homepagePosts.filter((post) => post.href !== newestReview?.href).slice(0, 2);
+const leadStories = newestReview ? [newestReview, ...supportingLeadStories] : homepagePosts.slice(0, 3);
+const leadStoryHrefs = new Set(leadStories.map((post) => post.href));
+const latestStories = homepagePosts.filter((post) => !leadStoryHrefs.has(post.href)).slice(0, 4);
 ---
 
 <BaseLayout>
