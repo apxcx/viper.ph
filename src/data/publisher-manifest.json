@@ -1224,6 +1224,22 @@
       "content_sha256": "7f3b50e7a75fe4cb4e7d419f73cca394383d6214518d4a9c6e080908187a7199"
     },
     {
+      "slot_key": "legacy/2026-11-06/delux-m618c-wireless-ergonomic-vertical-mouse-the-best-rgb-statement-piece",
+      "idempotency_key": "legacy/2026-11-06/delux-m618c-wireless-ergonomic-vertical-mouse-the-best-rgb-statement-piece",
+      "day": "2026-11-06",
+      "slot": "legacy",
+      "slug": "delux-m618c-wireless-ergonomic-vertical-mouse-the-best-rgb-statement-piece",
+      "title": "Delux M618C Wireless Ergonomic Vertical Mouse: The Best RGB Statement Piece",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 4,
+      "content_sha256": "1e84225a7ed22a106f862f470387e63a4b1e3fb68fd997ebb7700bf6571e68a4"
+    },
+    {
       "slot_key": "2026-11-06/10:00",
       "idempotency_key": "2026-11-06/10:00",
       "day": "2026-11-06",
@@ -5724,6 +5740,11 @@
       }
     },
     "2026-11-06": {
+      "legacy/2026-11-06/delux-m618c-wireless-ergonomic-vertical-mouse-the-best-rgb-statement-piece": {
+        "slug": "delux-m618c-wireless-ergonomic-vertical-mouse-the-best-rgb-statement-piece",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-11-06/10:00": {
         "slug": "tecno-philippine-portrait-gallery",
         "status": "published",

@@ -25,6 +25,7 @@ const categories = [
   { label: 'Products', slug: 'products', matches: ['Products'] },
   { label: 'E-Commerce', slug: 'e-commerce-legacy', matches: ['E-Commerce'] },
   { label: 'Auto', slug: 'auto', matches: ['Auto'] },
+  { label: 'Reviews', slug: 'reviews', matches: ['Reviews'] },
 ];
 
 export const categoryPages: CategoryPage[] = categories.map(({ matches, ...category }) => {

@@ -157,6 +157,17 @@ img { display: block; max-width: 100%; }
 .article-body h2 { font-size: clamp(27px, 3vw, 38px); }
 .article-body h3 { font-size: clamp(22px, 2.5vw, 30px); }
 .article-body a { color: #c8c9ff; text-decoration: underline; text-underline-offset: 3px; }
+.article-body .wp-block-accordion { margin: 18px 0 34px; }
+.article-body .wp-block-accordion-item { border-top: 1px solid var(--color-viper-line); }
+.article-body .wp-block-accordion-item:last-child { border-bottom: 1px solid var(--color-viper-line); }
+.article-body .wp-block-accordion-heading { margin: 0; }
+.article-body .wp-block-accordion-heading__toggle { display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 20px; padding: 19px 0; border: 0; background: transparent; color: var(--color-viper-ink); font: inherit; font-size: clamp(18px, 2vw, 23px); line-height: 1.25; text-align: left; cursor: pointer; }
+.article-body .wp-block-accordion-heading__toggle:focus-visible { outline: 2px solid var(--color-viper-accent); outline-offset: 5px; }
+.article-body .wp-block-accordion-heading__toggle-title { flex: 1; }
+.article-body .wp-block-accordion-heading__toggle-icon { color: var(--color-viper-accent); font-size: 28px; font-weight: 300; line-height: 1; transition: transform 180ms ease; }
+.article-body .wp-block-accordion-item.is-open .wp-block-accordion-heading__toggle-icon { transform: rotate(45deg); }
+.article-body .wp-block-accordion-panel { padding: 0 42px 5px 0; color: #b9bac2; }
+.article-body .wp-block-accordion-panel p:last-child { margin-bottom: 20px; }
 .article-layout .briefing { position: sticky; top: 24px; }
 .article-related { padding-top: 82px; padding-bottom: 140px; }
 .article-related__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; padding-top: 22px; }
