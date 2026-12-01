@@ -38,18 +38,18 @@
     "tags": [],
     "imageKey": "articles/2026/12/security-bank-ai-agents/featured.webp",
     "imageKeys": [
-      "articles/2026/12/security-bank-ai-agents/image-1.webp?v=202612010800",
-      "articles/2026/12/security-bank-ai-agents/image-2.webp?v=202612010800",
-      "articles/2026/12/security-bank-ai-agents/image-3.webp?v=202612010800",
-      "articles/2026/12/security-bank-ai-agents/image-4.webp?v=202612010800"
+      "articles/2026/12/security-bank-ai-agents/image-1.webp?v=202612010834",
+      "articles/2026/12/security-bank-ai-agents/image-2.webp?v=202612010834",
+      "articles/2026/12/security-bank-ai-agents/image-3.webp?v=202612010834",
+      "articles/2026/12/security-bank-ai-agents/image-4.webp?v=202612010834"
     ],
-    "image": "https://viper.ph/api/media/articles/2026/12/security-bank-ai-agents/featured.webp?v=202612010800",
-    "imageAlt": "Artificial intelligence circuit board representing banking systems",
+    "image": "https://viper.ph/api/media/articles/2026/12/security-bank-ai-agents/featured.webp?v=202612010834",
+    "imageAlt": "Security Bank AI technology network",
     "imageWidth": 1280,
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/security-bank-ai-agents/",
     "description": "Security Bank has built 3,100 internal AI agents and trained 1,500 staff, framing automation as a human-led tool for responsive customer banking service.",
-    "bodySha256": "8a252fce51dd99859b111e678a4dcbdf73f12a97f33b9f8313123bd1759f94f2",
+    "bodySha256": "0ce8d9ba9248cb0ba5213f61642301d54f5f7c5829feda7ac246eda4f76d1305",
     "publisherStatus": "published",
     "publicationSlot": "08:00"
   },
