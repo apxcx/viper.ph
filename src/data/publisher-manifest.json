@@ -248,6 +248,134 @@
       "content_sha256": "7164a12d9e5185f8e70783895b79f0c24658b40f3bfc018c6b2a3828b1eb4bdd"
     },
     {
+      "slot_key": "legacy/2026-11-26/xiaomi-g34wqi-curved-monitor-review-best-ultrawide-pick",
+      "idempotency_key": "legacy/2026-11-26/xiaomi-g34wqi-curved-monitor-review-best-ultrawide-pick",
+      "day": "2026-11-26",
+      "slot": "legacy",
+      "slug": "xiaomi-g34wqi-curved-monitor-review-best-ultrawide-pick",
+      "title": "Level Up Your Battlestation: Why the Xiaomi Curved Gaming Monitor G34WQi is a Total Solid Find for Filipino Freelancers and Gamers",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "f5d3454400684e46bb94c3674b7932c6ad678f462221289b0c5d9536d6e4bafe"
+    },
+    {
+      "slot_key": "legacy/2026-11-26/sss-rotatable-l-shaped-desk-review-best-wfh-setup",
+      "idempotency_key": "legacy/2026-11-26/sss-rotatable-l-shaped-desk-review-best-wfh-setup",
+      "day": "2026-11-26",
+      "slot": "legacy",
+      "slug": "sss-rotatable-l-shaped-desk-review-best-wfh-setup",
+      "title": "Level Up Your WFH Battlestation: SSS Rotatable L-Shaped Desk Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "b2ce40bd6440191223a8c91c42a6e60f197721e33c02ca54ee49fe7aec188e72"
+    },
+    {
+      "slot_key": "legacy/2026-11-26/shangjia-mini-desktop-vacuum-review-best-wfh-desk-tool",
+      "idempotency_key": "legacy/2026-11-26/shangjia-mini-desktop-vacuum-review-best-wfh-desk-tool",
+      "day": "2026-11-26",
+      "slot": "legacy",
+      "slug": "shangjia-mini-desktop-vacuum-review-best-wfh-desk-tool",
+      "title": "Review: SHANGJIA Powerful Mini Desktop Vacuum Cleaner para sa mga Pinoy WFH Setup!",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "19e9b197c5335d9770e5fe82e5d29ee0ac372dea52c35ed72794cd249d8a0d30"
+    },
+    {
+      "slot_key": "legacy/2026-11-26/samsung-34-viewfinity-s6-uwqhd-curved-monitor-review",
+      "idempotency_key": "legacy/2026-11-26/samsung-34-viewfinity-s6-uwqhd-curved-monitor-review",
+      "day": "2026-11-26",
+      "slot": "legacy",
+      "slug": "samsung-34-viewfinity-s6-uwqhd-curved-monitor-review",
+      "title": "Unlocking Productivity and Immersion: A Comprehensive Review of the Samsung 34″ ViewFinity S6 UWQHD Curved Monitor",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "c59afc4e3f699b78be38e9f7b3671763b360a50005d72a8dbb91f473e78fbb13"
+    },
+    {
+      "slot_key": "legacy/2026-11-26/new-bee-z1-headphone-stand-review-sleek-durable",
+      "idempotency_key": "legacy/2026-11-26/new-bee-z1-headphone-stand-review-sleek-durable",
+      "day": "2026-11-26",
+      "slot": "legacy",
+      "slug": "new-bee-z1-headphone-stand-review-sleek-durable",
+      "title": "Streamlining Your Workspace: An In-Depth Review of the New Bee Z1 Aluminium Alloy Headphone Stand Holder",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "6ce1b7958acdbb91a631d02f066f959f28505fd72953c2702553c7d37a75b16f"
+    },
+    {
+      "slot_key": "legacy/2026-11-26/ecoflow-delta-3-plus-review-powering-up-your-off-grid-life",
+      "idempotency_key": "legacy/2026-11-26/ecoflow-delta-3-plus-review-powering-up-your-off-grid-life",
+      "day": "2026-11-26",
+      "slot": "legacy",
+      "slug": "ecoflow-delta-3-plus-review-powering-up-your-off-grid-life",
+      "title": "EcoFlow Delta 3 Plus Review: The Ultimate Power Solution for Home and Outdoor",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "f6b320fbb2b71e62593120a05727a06f42e461dd0064c8385fe01ddb09306a78"
+    },
+    {
+      "slot_key": "legacy/2026-11-26/best-ultrawide-monitors-for-vas-juggling-multiple-client",
+      "idempotency_key": "legacy/2026-11-26/best-ultrawide-monitors-for-vas-juggling-multiple-client",
+      "day": "2026-11-26",
+      "slot": "legacy",
+      "slug": "best-ultrawide-monitors-for-vas-juggling-multiple-client",
+      "title": "5 Best Ultrawide Monitors for VAs Juggling Multiple Client Tabs",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "882ca768a0259f41829fa49d494576d3cae660a11cf92c1f4f0bcebac0699552"
+    },
+    {
+      "slot_key": "legacy/2026-11-26/best-active-walking-pad-desk-setups-for-vas",
+      "idempotency_key": "legacy/2026-11-26/best-active-walking-pad-desk-setups-for-vas",
+      "day": "2026-11-26",
+      "slot": "legacy",
+      "slug": "best-active-walking-pad-desk-setups-for-vas",
+      "title": "Beat Sedentary Fatigue: The Best Active Walking Pad Desk Setups for VAs",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "45f72dfa3e80e126590a8e534209e30248b5b2680735f8034b675684d74a1b84"
+    },
+    {
       "slot_key": "2026-11-26/10:00",
       "idempotency_key": "2026-11-26/10:00",
       "day": "2026-11-26",
@@ -296,6 +424,22 @@
       "content_sha256": "51a43122a808f9f0f41ae7ea47b6858596d9e36666d27416a005e8f4beb33e57"
     },
     {
+      "slot_key": "legacy/2026-11-25/yann-hanging-wall-pegboard-nordic-storage-shelf-review",
+      "idempotency_key": "legacy/2026-11-25/yann-hanging-wall-pegboard-nordic-storage-shelf-review",
+      "day": "2026-11-25",
+      "slot": "legacy",
+      "slug": "yann-hanging-wall-pegboard-nordic-storage-shelf-review",
+      "title": "The Ultimate Guide to Nordic-Inspired Wall Storage: YANN Hanging Wall Pegboard",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "141c860ffb3b712066cc0e977151e8ec0bcca189022ee4017426ff168800c56a"
+    },
+    {
       "slot_key": "legacy/2026-11-25/vividi-cordless-desktop-vacuum-cleaner-review-sulit-tool",
       "idempotency_key": "legacy/2026-11-25/vividi-cordless-desktop-vacuum-cleaner-review-sulit-tool",
       "day": "2026-11-25",
@@ -310,6 +454,22 @@
       "source_count": 0,
       "body_image_count": 3,
       "content_sha256": "c1362e100788e8cf8f039eaed4b5c084571ff6c5878e68c620c2b53e9049aaff"
+    },
+    {
+      "slot_key": "legacy/2026-11-25/top-5-power-backup-stations-every-filipino-va-needs-in-2026",
+      "idempotency_key": "legacy/2026-11-25/top-5-power-backup-stations-every-filipino-va-needs-in-2026",
+      "day": "2026-11-25",
+      "slot": "legacy",
+      "slug": "top-5-power-backup-stations-every-filipino-va-needs-in-2026",
+      "title": "Top 5 Power Backup Stations Every Virtual Assistant Needs in 2026",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 9,
+      "content_sha256": "b343111c87e68f35929940a5d9db2739c5df5d62a5030a9d64492cd2e77ce0d6"
     },
     {
       "slot_key": "legacy/2026-11-25/jackery-explorer-1000-v2-review-ultimate-wfh-power-station",
@@ -358,6 +518,22 @@
       "source_count": 0,
       "body_image_count": 3,
       "content_sha256": "11920109aff94709b25554d4d5e8d97efd168c669f6b76741cddeadd1f96794d"
+    },
+    {
+      "slot_key": "legacy/2026-11-25/akko-v3-pro-cream-yellow-switch-review-best-budget-linear",
+      "idempotency_key": "legacy/2026-11-25/akko-v3-pro-cream-yellow-switch-review-best-budget-linear",
+      "day": "2026-11-25",
+      "slot": "legacy",
+      "slug": "akko-v3-pro-cream-yellow-switch-review-best-budget-linear",
+      "title": "Elevate Your Typing Experience: A Comprehensive Review of the Akko V3 Pro Cream Yellow Switch",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "3b3932e6f85fa4170524fa942114b2d1a0d1fe3f4628ae96bc06488e054e72f5"
     },
     {
       "slot_key": "2026-11-25/10:00",
@@ -598,6 +774,22 @@
       "source_count": 1,
       "body_image_count": 4,
       "content_sha256": "e19e584021b019e9c6eb6c93a75126fcabf65e451d28df896e7ed438c8efadd5"
+    },
+    {
+      "slot_key": "legacy/2026-11-20/ergonomic-footrest-dv021-the-best-affordable-wfh-leg-relief-upgrade",
+      "idempotency_key": "legacy/2026-11-20/ergonomic-footrest-dv021-the-best-affordable-wfh-leg-relief-upgrade",
+      "day": "2026-11-20",
+      "slot": "legacy",
+      "slug": "ergonomic-footrest-dv021-the-best-affordable-wfh-leg-relief-upgrade",
+      "title": "Ergonomic Footrest DV021: The Best Affordable WFH Leg Relief Upgrade",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 4,
+      "content_sha256": "843ec295110d20b8fc7a231cdc0a3950fd939a1bf7e22a57412e2fb50cfe170b"
     },
     {
       "slot_key": "2026-11-20/10:00",
@@ -6808,6 +7000,46 @@
       }
     },
     "2026-11-26": {
+      "legacy/2026-11-26/xiaomi-g34wqi-curved-monitor-review-best-ultrawide-pick": {
+        "slug": "xiaomi-g34wqi-curved-monitor-review-best-ultrawide-pick",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-11-26/sss-rotatable-l-shaped-desk-review-best-wfh-setup": {
+        "slug": "sss-rotatable-l-shaped-desk-review-best-wfh-setup",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-11-26/shangjia-mini-desktop-vacuum-review-best-wfh-desk-tool": {
+        "slug": "shangjia-mini-desktop-vacuum-review-best-wfh-desk-tool",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-11-26/samsung-34-viewfinity-s6-uwqhd-curved-monitor-review": {
+        "slug": "samsung-34-viewfinity-s6-uwqhd-curved-monitor-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-11-26/new-bee-z1-headphone-stand-review-sleek-durable": {
+        "slug": "new-bee-z1-headphone-stand-review-sleek-durable",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-11-26/ecoflow-delta-3-plus-review-powering-up-your-off-grid-life": {
+        "slug": "ecoflow-delta-3-plus-review-powering-up-your-off-grid-life",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-11-26/best-ultrawide-monitors-for-vas-juggling-multiple-client": {
+        "slug": "best-ultrawide-monitors-for-vas-juggling-multiple-client",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-11-26/best-active-walking-pad-desk-setups-for-vas": {
+        "slug": "best-active-walking-pad-desk-setups-for-vas",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-11-26/10:00": {
         "slug": "gcash-gtourist-foreign-visitors-qr-payments",
         "status": "published",
@@ -6825,8 +7057,18 @@
       }
     },
     "2026-11-25": {
+      "legacy/2026-11-25/yann-hanging-wall-pegboard-nordic-storage-shelf-review": {
+        "slug": "yann-hanging-wall-pegboard-nordic-storage-shelf-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "legacy/2026-11-25/vividi-cordless-desktop-vacuum-cleaner-review-sulit-tool": {
         "slug": "vividi-cordless-desktop-vacuum-cleaner-review-sulit-tool",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-11-25/top-5-power-backup-stations-every-filipino-va-needs-in-2026": {
+        "slug": "top-5-power-backup-stations-every-filipino-va-needs-in-2026",
         "status": "legacy-migrated",
         "managed": false
       },
@@ -6842,6 +7084,11 @@
       },
       "legacy/2026-11-25/aoc-u34p2c-34-inch-ultrawide-monitor-review-price": {
         "slug": "aoc-u34p2c-34-inch-ultrawide-monitor-review-price",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-11-25/akko-v3-pro-cream-yellow-switch-review-best-budget-linear": {
+        "slug": "akko-v3-pro-cream-yellow-switch-review-best-budget-linear",
         "status": "legacy-migrated",
         "managed": false
       },
@@ -6930,6 +7177,11 @@
       }
     },
     "2026-11-20": {
+      "legacy/2026-11-20/ergonomic-footrest-dv021-the-best-affordable-wfh-leg-relief-upgrade": {
+        "slug": "ergonomic-footrest-dv021-the-best-affordable-wfh-leg-relief-upgrade",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-11-20/10:00": {
         "slug": "anthropic-ipo-ai-market-test",
         "status": "published",
