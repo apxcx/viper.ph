@@ -39,7 +39,7 @@ export function postCard(post: PostSummary): Article {
   const published = manilaDate(post.date);
   return {
     category: post.categories[0] ?? 'Tech News',
-    date: new Intl.DateTimeFormat('en-PH', {
+    date: new Intl.DateTimeFormat('en-US', {
       day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Manila',
     }).format(published),
     time: new Intl.DateTimeFormat('en-PH', {

@@ -10,6 +10,9 @@ export type CategoryPage = {
 
 export const CATEGORY_ARCHIVE_PAGE_SIZE = 10;
 
+const archiveTimestamp = (post: (typeof posts)[number]) =>
+  new Date(post.modified ?? post.date).getTime();
+
 const categories = [
   { label: 'PH Tech', slug: 'ph-tech', matches: ['PH Tech', 'Tech News'] },
   { label: 'Telcos and Internet', slug: 'telcos-and-internet', matches: ['Telcos and Internet'] },
@@ -29,7 +32,11 @@ const categories = [
 ];
 
 export const categoryPages: CategoryPage[] = categories.map(({ matches, ...category }) => {
-  const articles = posts.filter((post) => matches.some((label) => post.categories.includes(label))).map(postCard);
+  const matchingPosts = posts.filter((post) => matches.some((label) => post.categories.includes(label)));
+  const orderedPosts = category.slug === 'reviews'
+    ? [...matchingPosts].sort((a, b) => archiveTimestamp(b) - archiveTimestamp(a))
+    : matchingPosts;
+  const articles = orderedPosts.map(postCard);
   return { ...category, topStories: articles.slice(0, 3), moreStories: articles.slice(3) };
 });
 
