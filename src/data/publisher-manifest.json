@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-01/06:00",
+      "idempotency_key": "2026-12-01/06:00",
+      "day": "2026-12-01",
+      "slot": "06:00",
+      "slug": "dbp-digital-aid-payments-manila",
+      "title": "DBP to Digitize Manila Aid Payments",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Fintech and Banking Tech"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "89482e83dc0ebc89d2c28630cf2361c9c727e5bbb111caf636b316736801ebc3"
+    },
+    {
       "slot_key": "2026-11-30/10:00",
       "idempotency_key": "2026-11-30/10:00",
       "day": "2026-11-30",
@@ -5250,6 +5266,13 @@
     }
   ],
   "days": {
+    "2026-12-01": {
+      "2026-12-01/06:00": {
+        "slug": "dbp-digital-aid-payments-manila",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-11-30": {
       "2026-11-30/10:00": {
         "slug": "ai-innovation-security-global-lessons",
