@@ -50,9 +50,9 @@ const description = `The latest ${page.label.toLowerCase()} news from Viper.ph, 
         </div>
         {page.topStories.length ? (
           <div class="top-stories__grid">
-            <ArticleCard article={page.topStories[0]} featured featuredLabel={page.slug === 'reviews' ? 'Newest from Dig.ph' : undefined} />
+            <ArticleCard article={page.topStories[0]} featured showTime={page.slug !== 'reviews'} />
             <div class="top-stories__side">
-              {page.topStories.slice(1, 3).map((article) => <ArticleCard article={article} compact />)}
+              {page.topStories.slice(1, 3).map((article) => <ArticleCard article={article} compact showTime={page.slug !== 'reviews'} />)}
             </div>
           </div>
         ) : (
@@ -69,7 +69,7 @@ const description = `The latest ${page.label.toLowerCase()} news from Viper.ph, 
           <div class="category-archive__posts">
             {pageArticles.length ? (
               <div class="category-archive__list">
-                {pageArticles.map((article) => <CategoryArticleRow article={article} />)}
+                {pageArticles.map((article) => <CategoryArticleRow article={article} showTime={page.slug !== 'reviews'} />)}
               </div>
             ) : (
               <p class="category-archive__empty">The latest three stories are currently the full published archive for this category.</p>

@@ -6,10 +6,10 @@ interface Props {
   article: Article;
   featured?: boolean;
   compact?: boolean;
-  featuredLabel?: string;
+  showTime?: boolean;
 }
 
-const { featured = false, compact = false, featuredLabel } = Astro.props;
+const { featured = false, compact = false, showTime = true } = Astro.props;
 const article = migratedStory(Astro.props.article);
 const categoryPaths: Record<string, string> = {
   'Tech News': 'tech-news',
@@ -37,9 +37,9 @@ const categoryHref = `/category/${categoryPaths[article.category] ?? 'tech-news'
     <span class="news-card__arrow" aria-hidden="true">↗</span>
   </a>
   <div class="news-card__body">
-    {featuredLabel && <div class="news-card__label">{featuredLabel}</div>}
     <div class="news-card__meta">
       <span>{article.date}</span>
+      {showTime && <span>{article.time}</span>}
     </div>
     <h2><a href={article.href}>{article.title}</a></h2>
     <a class="news-card__category" href={categoryHref}>{article.category}</a>

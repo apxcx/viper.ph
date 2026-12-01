@@ -7,15 +7,10 @@ import Footer from '../components/Footer.astro';
 import { manilaDate, postCard, posts } from '../data/posts';
 
 const homepagePosts = posts
-  .filter((post) => post.publisherStatus !== 'draft')
+  .filter((post) => post.publisherStatus !== 'draft' && post.categories.includes('PH Tech'))
   .sort((a, b) => manilaDate(b.date).getTime() - manilaDate(a.date).getTime())
   .map(postCard);
-const newestReviewPost = posts
-  .filter((post) => post.publisherStatus !== 'draft' && post.categories.includes('Reviews'))
-  .sort((a, b) => manilaDate(b.modified ?? b.date).getTime() - manilaDate(a.modified ?? a.date).getTime())[0];
-const newestReview = newestReviewPost ? postCard(newestReviewPost) : undefined;
-const supportingLeadStories = homepagePosts.filter((post) => post.href !== newestReview?.href).slice(0, 2);
-const leadStories = newestReview ? [newestReview, ...supportingLeadStories] : homepagePosts.slice(0, 3);
+const leadStories = homepagePosts.slice(0, 3);
 const leadStoryHrefs = new Set(leadStories.map((post) => post.href));
 const latestStories = homepagePosts.filter((post) => !leadStoryHrefs.has(post.href)).slice(0, 4);
 ---
