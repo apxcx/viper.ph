@@ -296,6 +296,70 @@
       "content_sha256": "51a43122a808f9f0f41ae7ea47b6858596d9e36666d27416a005e8f4beb33e57"
     },
     {
+      "slot_key": "legacy/2026-11-25/vividi-cordless-desktop-vacuum-cleaner-review-sulit-tool",
+      "idempotency_key": "legacy/2026-11-25/vividi-cordless-desktop-vacuum-cleaner-review-sulit-tool",
+      "day": "2026-11-25",
+      "slot": "legacy",
+      "slug": "vividi-cordless-desktop-vacuum-cleaner-review-sulit-tool",
+      "title": "The Ultimate Desk Saver: VIVIDI Cordless Desktop Vacuum Cleaner Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "c1362e100788e8cf8f039eaed4b5c084571ff6c5878e68c620c2b53e9049aaff"
+    },
+    {
+      "slot_key": "legacy/2026-11-25/jackery-explorer-1000-v2-review-ultimate-wfh-power-station",
+      "idempotency_key": "legacy/2026-11-25/jackery-explorer-1000-v2-review-ultimate-wfh-power-station",
+      "day": "2026-11-25",
+      "slot": "legacy",
+      "slug": "jackery-explorer-1000-v2-review-ultimate-wfh-power-station",
+      "title": "Jackery Explorer 1000 V2 Review: The Ultimate Next-Gen Portable Power Station",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "e346af4c06d9edf22fb247ad140dec160e59b552f5cfaad6011bb37581b9b1a9"
+    },
+    {
+      "slot_key": "legacy/2026-11-25/deli-desk-dust-remover-vacuum-review-sulit-wfh-gadget",
+      "idempotency_key": "legacy/2026-11-25/deli-desk-dust-remover-vacuum-review-sulit-wfh-gadget",
+      "day": "2026-11-25",
+      "slot": "legacy",
+      "slug": "deli-desk-dust-remover-vacuum-review-sulit-wfh-gadget",
+      "title": "Geek Out Your WFH Setup: A Review of the deli | Desk Dust Remover for Eraser and Pencil Shavings Desktop Vacuum Cleaner",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "9477f50fcb3b3c932579f0b67d6df510529c3f67cb2158a4d25645e8855c7eef"
+    },
+    {
+      "slot_key": "legacy/2026-11-25/aoc-u34p2c-34-inch-ultrawide-monitor-review-price",
+      "idempotency_key": "legacy/2026-11-25/aoc-u34p2c-34-inch-ultrawide-monitor-review-price",
+      "day": "2026-11-25",
+      "slot": "legacy",
+      "slug": "aoc-u34p2c-34-inch-ultrawide-monitor-review-price",
+      "title": "Comprehensive Review: Elevating Your Workspace with the AOC U34P2C Ultrawide Monitor",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "11920109aff94709b25554d4d5e8d97efd168c669f6b76741cddeadd1f96794d"
+    },
+    {
       "slot_key": "2026-11-25/10:00",
       "idempotency_key": "2026-11-25/10:00",
       "day": "2026-11-25",
@@ -1224,6 +1288,38 @@
       "content_sha256": "7f3b50e7a75fe4cb4e7d419f73cca394383d6214518d4a9c6e080908187a7199"
     },
     {
+      "slot_key": "legacy/2026-11-06/noblelyn-metal-headphone-stand-review-best-price",
+      "idempotency_key": "legacy/2026-11-06/noblelyn-metal-headphone-stand-review-best-price",
+      "day": "2026-11-06",
+      "slot": "legacy",
+      "slug": "noblelyn-metal-headphone-stand-review-best-price",
+      "title": "Ultimate Desktop Setup Upgrade: An In-Depth Review of the NOBLELYN Metal Headphone Stand",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "16e8d5f195bf1beee35cf3d30dedd89948fe728981c223edf3f4ddb53c42b014"
+    },
+    {
+      "slot_key": "legacy/2026-11-06/helloleiboo-2-in-1-keyboard-blower-vacuum-review",
+      "idempotency_key": "legacy/2026-11-06/helloleiboo-2-in-1-keyboard-blower-vacuum-review",
+      "day": "2026-11-06",
+      "slot": "legacy",
+      "slug": "helloleiboo-2-in-1-keyboard-blower-vacuum-review",
+      "title": "Game-Changer for WFH Setups: HELLOLEIBOO 2-in-1 Handheld Blower & Vacuum Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "a23de8eb3f41ee17ec12fee8ccc652e0a7f4090b3dce1303b0c7ed25bb6549b9"
+    },
+    {
       "slot_key": "legacy/2026-11-06/delux-m618c-wireless-ergonomic-vertical-mouse-the-best-rgb-statement-piece",
       "idempotency_key": "legacy/2026-11-06/delux-m618c-wireless-ergonomic-vertical-mouse-the-best-rgb-statement-piece",
       "day": "2026-11-06",
@@ -1238,6 +1334,70 @@
       "source_count": 0,
       "body_image_count": 4,
       "content_sha256": "1e84225a7ed22a106f862f470387e63a4b1e3fb68fd997ebb7700bf6571e68a4"
+    },
+    {
+      "slot_key": "legacy/2026-11-06/bluetti-elite-200-v2-review-ultimate-freelancer-power",
+      "idempotency_key": "legacy/2026-11-06/bluetti-elite-200-v2-review-ultimate-freelancer-power",
+      "day": "2026-11-06",
+      "slot": "legacy",
+      "slug": "bluetti-elite-200-v2-review-ultimate-freelancer-power",
+      "title": "Ultimate Off-Grid Power: BLUETTI Solar Generator Elite 200 V2 Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "730dc05637d05b20d5dac1f3abe2e80366236c05451bb221ac4e97befc223396"
+    },
+    {
+      "slot_key": "legacy/2026-11-06/aoc-uwqhd-curved-gaming-monitor-review-2026",
+      "idempotency_key": "legacy/2026-11-06/aoc-uwqhd-curved-gaming-monitor-review-2026",
+      "day": "2026-11-06",
+      "slot": "legacy",
+      "slug": "aoc-uwqhd-curved-gaming-monitor-review-2026",
+      "title": "Review: AOC CU34G4H 34″ UWQHD Curved Monitor",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "d5a0e64abcf6a1cb90c9914766398d7335e3f6cd274b1809a9652f362cd8328c"
+    },
+    {
+      "slot_key": "legacy/2026-11-06/allan-hdd-enclosure-2-5-review-budget-storage-solution",
+      "idempotency_key": "legacy/2026-11-06/allan-hdd-enclosure-2-5-review-budget-storage-solution",
+      "day": "2026-11-06",
+      "slot": "legacy",
+      "slug": "allan-hdd-enclosure-2-5-review-budget-storage-solution",
+      "title": "Comprehensive Review: Allan HDD Enclosure 2.5 Enclosure SDD for Portable Storage",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "8cd4c2578aa05ba20aae721e5860228be43d46f9b84d1ad014d95faded42e06e"
+    },
+    {
+      "slot_key": "legacy/2026-11-06/5-best-desktop-vacuums-for-crumb-free-keyboards-in-2026",
+      "idempotency_key": "legacy/2026-11-06/5-best-desktop-vacuums-for-crumb-free-keyboards-in-2026",
+      "day": "2026-11-06",
+      "slot": "legacy",
+      "slug": "5-best-desktop-vacuums-for-crumb-free-keyboards-in-2026",
+      "title": "5 Best Desktop Vacuums for Crumb-Free Keyboards in 2026",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 9,
+      "content_sha256": "09dc07e36a5a5d3c7303a0289dbecf931824df0136287aea19cc9467c35d1ef0"
     },
     {
       "slot_key": "2026-11-06/10:00",
@@ -1648,6 +1808,86 @@
       "content_sha256": "579ea1fa4a42dfc438d8f07772df1dbf466e2d0fdc6bc20493e44ad4becfe3aa"
     },
     {
+      "slot_key": "legacy/2026-10-29/ugreen-uno-6-in-1-usb-c-hub-review",
+      "idempotency_key": "legacy/2026-10-29/ugreen-uno-6-in-1-usb-c-hub-review",
+      "day": "2026-10-29",
+      "slot": "legacy",
+      "slug": "ugreen-uno-6-in-1-usb-c-hub-review",
+      "title": "UGREEN Uno 6-in-1 USB-C Hub: The Ultimate WFH Gear for Pinoy Techies",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "688a2711a83ecea7f84cbcb0deda2198cff8582f143a4cb893150a8978e315d1"
+    },
+    {
+      "slot_key": "legacy/2026-10-29/onetwofit-2-in-1-electric-treadmill-review",
+      "idempotency_key": "legacy/2026-10-29/onetwofit-2-in-1-electric-treadmill-review",
+      "day": "2026-10-29",
+      "slot": "legacy",
+      "slug": "onetwofit-2-in-1-electric-treadmill-review",
+      "title": "Level Up Your WFH Setup: The Ultimate OneTwoFit Treadmill Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "1b3e2250a368d110fd18565046bec2f507267cad5c717d543827df3f6afa8928"
+    },
+    {
+      "slot_key": "legacy/2026-10-29/brigii-y120-pro-mini-vacuum-review-best-wfh-gadget",
+      "idempotency_key": "legacy/2026-10-29/brigii-y120-pro-mini-vacuum-review-best-wfh-gadget",
+      "day": "2026-10-29",
+      "slot": "legacy",
+      "slug": "brigii-y120-pro-mini-vacuum-review-best-wfh-gadget",
+      "title": "The Ultimate WFH Desk Weapon: Brigii Y120 Pro Mini Vacuum Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "e027c37e66a28fe440b1bfee318f3bd2263a007fc76e732acce66955e23e7298"
+    },
+    {
+      "slot_key": "legacy/2026-10-29/bewell-l-shaped-desk-review-ultimate-pinoy-wfh-setup",
+      "idempotency_key": "legacy/2026-10-29/bewell-l-shaped-desk-review-ultimate-pinoy-wfh-setup",
+      "day": "2026-10-29",
+      "slot": "legacy",
+      "slug": "bewell-l-shaped-desk-review-ultimate-pinoy-wfh-setup",
+      "title": "Level Up Your Battlestation: Bewell L-Shaped Computer Table Office Desk Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "edeead6e944e90013618e0a7bd86d0b896f4e427f186e42126556a5f242a0061"
+    },
+    {
+      "slot_key": "legacy/2026-10-29/5-best-corner-desk-setups-for-vas-in-the-ph-2026-review",
+      "idempotency_key": "legacy/2026-10-29/5-best-corner-desk-setups-for-vas-in-the-ph-2026-review",
+      "day": "2026-10-29",
+      "slot": "legacy",
+      "slug": "5-best-corner-desk-setups-for-vas-in-the-ph-2026-review",
+      "title": "5 Best L Shaped Corner Desk Setups for VAs Managing Multiple Client Dashboards",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 8,
+      "content_sha256": "04362ca4945ad4456b395587cc4c7426b4c1648fb5e4f3cd4f0e1de4db376106"
+    },
+    {
       "slot_key": "2026-10-29/10:00",
       "idempotency_key": "2026-10-29/10:00",
       "day": "2026-10-29",
@@ -1697,6 +1937,54 @@
       "source_count": 2,
       "body_image_count": 4,
       "content_sha256": "b62f5914a475347ba9632aee79eb088cac184d44a28b7f1669bb5f828526a620"
+    },
+    {
+      "slot_key": "legacy/2026-10-28/true-vision-tiltable-foot-rest-the-best-upgrade-for-posture-and-leg-relief",
+      "idempotency_key": "legacy/2026-10-28/true-vision-tiltable-foot-rest-the-best-upgrade-for-posture-and-leg-relief",
+      "day": "2026-10-28",
+      "slot": "legacy",
+      "slug": "true-vision-tiltable-foot-rest-the-best-upgrade-for-posture-and-leg-relief",
+      "title": "True Vision Tiltable Foot Rest: The Best Upgrade for Posture and Leg Relief",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 4,
+      "content_sha256": "fc5611d1646cce62489d68666a5e682a98fa0cc453b3d51e0e184be919911b92"
+    },
+    {
+      "slot_key": "legacy/2026-10-28/transparent-drawer-organizer-acrylic-box-the-budget-friendly-drawer-divider",
+      "idempotency_key": "legacy/2026-10-28/transparent-drawer-organizer-acrylic-box-the-budget-friendly-drawer-divider",
+      "day": "2026-10-28",
+      "slot": "legacy",
+      "slug": "transparent-drawer-organizer-acrylic-box-the-budget-friendly-drawer-divider",
+      "title": "Transparent Drawer Organizer Acrylic Box: The Budget-Friendly Drawer Divider",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 4,
+      "content_sha256": "ffb7cc03e4cfb0d884a4cfb2de320b192753eb0588d1a1e351720ee472fdad34"
+    },
+    {
+      "slot_key": "legacy/2026-10-28/anker-powerexpand-7-in-1-usb-c-pd-ethernet-hub-review",
+      "idempotency_key": "legacy/2026-10-28/anker-powerexpand-7-in-1-usb-c-pd-ethernet-hub-review",
+      "day": "2026-10-28",
+      "slot": "legacy",
+      "slug": "anker-powerexpand-7-in-1-usb-c-pd-ethernet-hub-review",
+      "title": "Dongle Life No More: Anker PowerExpand+ 7-in-1 USB-C PD Ethernet Hub Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "e0b704484339a65d535961ac610252fd7aa64ddb14796690eeee88f1c54cc3b0"
     },
     {
       "slot_key": "2026-10-28/10:00",
@@ -1801,6 +2089,38 @@
       "content_sha256": "bfeb5efc8c30428ee91c8816f4b20d3f8622ae7030eb811c37bb4fb60ebf2050"
     },
     {
+      "slot_key": "legacy/2026-10-26/musso-h80-pro-review-the-best-ergonomic-mesh-office-chair",
+      "idempotency_key": "legacy/2026-10-26/musso-h80-pro-review-the-best-ergonomic-mesh-office-chair",
+      "day": "2026-10-26",
+      "slot": "legacy",
+      "slug": "musso-h80-pro-review-the-best-ergonomic-mesh-office-chair",
+      "title": "The Ultimate Upgrade: A Review of the Musso H80 Pro Mesh Office Chair",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "65ec92c7eafede8379e78158b17620e4d4c7da0450d3342ba2a4c03f2fd7c7c8"
+    },
+    {
+      "slot_key": "legacy/2026-10-26/desk-cable-management",
+      "idempotency_key": "legacy/2026-10-26/desk-cable-management",
+      "day": "2026-10-26",
+      "slot": "legacy",
+      "slug": "desk-cable-management",
+      "title": "Taming the Spaghetti Monster: A Guide to Ultimate Cable Management",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 7,
+      "content_sha256": "e7a7e2a4b54328543a73a23a8654b7e9439b93dd85ff6a8eba7b2285b35fdd53"
+    },
+    {
       "slot_key": "2026-10-26/10:00",
       "idempotency_key": "2026-10-26/10:00",
       "day": "2026-10-26",
@@ -1849,6 +2169,70 @@
       "source_count": 3,
       "body_image_count": 4,
       "content_sha256": "36736745bd6100e86dabec0aa93524e5385f69d53a27df0d83b4516b8578c33c"
+    },
+    {
+      "slot_key": "legacy/2026-10-25/stance-ergostep-footrest-the-best-upgrade-for-leg-and-lower-back-relief",
+      "idempotency_key": "legacy/2026-10-25/stance-ergostep-footrest-the-best-upgrade-for-leg-and-lower-back-relief",
+      "day": "2026-10-25",
+      "slot": "legacy",
+      "slug": "stance-ergostep-footrest-the-best-upgrade-for-leg-and-lower-back-relief",
+      "title": "Stance ErgoStep Footrest: The Best Upgrade for Leg and Lower Back Relief",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 4,
+      "content_sha256": "96bfd62690ebb2812a17e96336430ca3fd43bfc9ca38a58aa914acfd41beccf3"
+    },
+    {
+      "slot_key": "legacy/2026-10-25/rapoo-ev250-silent-wireless-ergonomic-mouse-the-ultimate-budget-entry-point",
+      "idempotency_key": "legacy/2026-10-25/rapoo-ev250-silent-wireless-ergonomic-mouse-the-ultimate-budget-entry-point",
+      "day": "2026-10-25",
+      "slot": "legacy",
+      "slug": "rapoo-ev250-silent-wireless-ergonomic-mouse-the-ultimate-budget-entry-point",
+      "title": "Rapoo EV250 Silent Wireless Ergonomic Mouse: The Ultimate Budget Entry Point",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 4,
+      "content_sha256": "35e1b779f4cf06b70b4a3a626a5c0ed6dc24e6dcd10165bcd7095202289da875"
+    },
+    {
+      "slot_key": "legacy/2026-10-25/japan-style-minimalist-desk-wooden-drawer-the-cozy-wooden-aesthetic",
+      "idempotency_key": "legacy/2026-10-25/japan-style-minimalist-desk-wooden-drawer-the-cozy-wooden-aesthetic",
+      "day": "2026-10-25",
+      "slot": "legacy",
+      "slug": "japan-style-minimalist-desk-wooden-drawer-the-cozy-wooden-aesthetic",
+      "title": "Japan Style Minimalist Desk Wooden Drawer: The Cozy Wooden Aesthetic",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 4,
+      "content_sha256": "0d4f48371bc7b09cabadf580b50ac9dbb5fdf6601f45bda09af2f5d4c0933253"
+    },
+    {
+      "slot_key": "legacy/2026-10-25/breathable-orthopedic-support-chair-pad-the-best-cool-comfort-upgrade-for-wfh",
+      "idempotency_key": "legacy/2026-10-25/breathable-orthopedic-support-chair-pad-the-best-cool-comfort-upgrade-for-wfh",
+      "day": "2026-10-25",
+      "slot": "legacy",
+      "slug": "breathable-orthopedic-support-chair-pad-the-best-cool-comfort-upgrade-for-wfh",
+      "title": "Breathable Orthopedic Support Chair Pad: The Best Cool Comfort Upgrade for WFH",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 4,
+      "content_sha256": "bd822bca75efbafffa7b844cc1e94b7a803f390b7b0c6125bdcdc7ac328bb493"
     },
     {
       "slot_key": "2026-10-25/10:00",
@@ -2139,6 +2523,102 @@
       "content_sha256": "10096c4ae3f1c84cc2fed9ce26173110c63aaf691b9236db6ff28a38ddc9229f"
     },
     {
+      "slot_key": "legacy/2026-10-19/sonos-era-100-review-powerful-sound-smart-features",
+      "idempotency_key": "legacy/2026-10-19/sonos-era-100-review-powerful-sound-smart-features",
+      "day": "2026-10-19",
+      "slot": "legacy",
+      "slug": "sonos-era-100-review-powerful-sound-smart-features",
+      "title": "Elevate Your Listening Experience: A Comprehensive Look at the Sonos Era 100",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "fcacc72e57541f52e74e3af491ce77ea9278a862df82addff71caa15a163ce07"
+    },
+    {
+      "slot_key": "legacy/2026-10-19/hagibis-vertical-laptop-stand-review-sleek-transparent",
+      "idempotency_key": "legacy/2026-10-19/hagibis-vertical-laptop-stand-review-sleek-transparent",
+      "day": "2026-10-19",
+      "slot": "legacy",
+      "slug": "hagibis-vertical-laptop-stand-review-sleek-transparent",
+      "title": "Desk Organization Meets Elegance: A Review of the Hagibis Vertical Laptop Stand",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "012865d4320e7ef87b8071a316d3383a0ea8167df3be1acf7b91d2e0a83d3a2f"
+    },
+    {
+      "slot_key": "legacy/2026-10-19/glorious-gpbt-aura-v2-keycaps-review-price-ph",
+      "idempotency_key": "legacy/2026-10-19/glorious-gpbt-aura-v2-keycaps-review-price-ph",
+      "day": "2026-10-19",
+      "slot": "legacy",
+      "slug": "glorious-gpbt-aura-v2-keycaps-review-price-ph",
+      "title": "Level Up Your Setup: A Comprehensive Review of the Glorious GPBT Aura V2 Keycaps",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "a0187fe04ed3f62390c925e5d6a7d175dda558600b14a7716b8a9456c9331c6f"
+    },
+    {
+      "slot_key": "legacy/2026-10-19/fursys-t50-ergonomic-chair-review-is-it-worth-buying",
+      "idempotency_key": "legacy/2026-10-19/fursys-t50-ergonomic-chair-review-is-it-worth-buying",
+      "day": "2026-10-19",
+      "slot": "legacy",
+      "slug": "fursys-t50-ergonomic-chair-review-is-it-worth-buying",
+      "title": "Fursys T50 Ergonomic Chair Review: Elevate Your Workspace Comfort",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "aa6704303842c7a02f6035689ccf17c7bd032a4e1e51b284ee159a976cb3d076"
+    },
+    {
+      "slot_key": "legacy/2026-10-19/best-desk-pegboards-maximize-workspace-without-drilling",
+      "idempotency_key": "legacy/2026-10-19/best-desk-pegboards-maximize-workspace-without-drilling",
+      "day": "2026-10-19",
+      "slot": "legacy",
+      "slug": "best-desk-pegboards-maximize-workspace-without-drilling",
+      "title": "Best Desk Pegboards of 2026: Maximize Your Workspace Without Drilling Walls",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 8,
+      "content_sha256": "ea66e1625e175f4da34aa0818ac44ce1ff7e9e40a3256b2a81c6def05e087e05"
+    },
+    {
+      "slot_key": "legacy/2026-10-19/anker-powerconf-c300-review-the-ultimate-smart-ai-webcam",
+      "idempotency_key": "legacy/2026-10-19/anker-powerconf-c300-review-the-ultimate-smart-ai-webcam",
+      "day": "2026-10-19",
+      "slot": "legacy",
+      "slug": "anker-powerconf-c300-review-the-ultimate-smart-ai-webcam",
+      "title": "Crystal Clear Communication: The Ultimate Anker PowerConf C300 Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "3037a08e9b0b11485361c4020ffbd4451ba60e25e219346a2bdfcb4f8619440c"
+    },
+    {
       "slot_key": "2026-10-19/10:00",
       "idempotency_key": "2026-10-19/10:00",
       "day": "2026-10-19",
@@ -2185,6 +2665,22 @@
       "source_count": 0,
       "body_image_count": 0,
       "content_sha256": "a5a5fff5b45a5bb8d66ed88b00e1497f0d2cafb296caa0775495c52a442a2702"
+    },
+    {
+      "slot_key": "legacy/2026-10-18/sennheiser-momentum-4-wireless-review-unmatched-audio",
+      "idempotency_key": "legacy/2026-10-18/sennheiser-momentum-4-wireless-review-unmatched-audio",
+      "day": "2026-10-18",
+      "slot": "legacy",
+      "slug": "sennheiser-momentum-4-wireless-review-unmatched-audio",
+      "title": "Sennheiser Momentum 4 Wireless Review: The Ultimate Blend of Sound and Stamina",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "70b74112e8e1be95f70000dc3bbbaa6aa7f95201cf605bb6826a10586a6ce052"
     },
     {
       "slot_key": "2026-10-18/10:00",
@@ -2379,6 +2875,22 @@
       "content_sha256": "94efdb4a9907d6a1baf991d99a020a15e0b3166b79a57dfac54986b0fce80808"
     },
     {
+      "slot_key": "legacy/2026-10-14/eaget-se302n-m-2-nvme-ssd-enclosure-review-specs",
+      "idempotency_key": "legacy/2026-10-14/eaget-se302n-m-2-nvme-ssd-enclosure-review-specs",
+      "day": "2026-10-14",
+      "slot": "legacy",
+      "slug": "eaget-se302n-m-2-nvme-ssd-enclosure-review-specs",
+      "title": "Unleashing Maximum Storage Speeds: A Comprehensive Review of the EAGET SE302N M.2 NVMe SSD Enclosure",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "2797be114e27c3468ab4c2a2948784946e1773c501e7328958450f57d5222120"
+    },
+    {
       "slot_key": "2026-10-14/10:00",
       "idempotency_key": "2026-10-14/10:00",
       "day": "2026-10-14",
@@ -2473,6 +2985,54 @@
       "source_count": 0,
       "body_image_count": 0,
       "content_sha256": "d04504ba75916ab8d31d90a892a0f9a6ce6cd8b0076ce47b40db0c97b2e29469"
+    },
+    {
+      "slot_key": "legacy/2026-10-12/cross-line-aluminum-vertical-laptop-stand-review",
+      "idempotency_key": "legacy/2026-10-12/cross-line-aluminum-vertical-laptop-stand-review",
+      "day": "2026-10-12",
+      "slot": "legacy",
+      "slug": "cross-line-aluminum-vertical-laptop-stand-review",
+      "title": "Maximizing Desk Space with the CROSS LINE Aluminum Vertical Laptop Stand: A Complete Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "1c0e76820523c9c33d7a092e57a3c2f4c55c4769fa8f35bed089257e9312ba9c"
+    },
+    {
+      "slot_key": "legacy/2026-10-12/beyond-the-qwerty-slump-why-you-should-switch-keyboards",
+      "idempotency_key": "legacy/2026-10-12/beyond-the-qwerty-slump-why-you-should-switch-keyboards",
+      "day": "2026-10-12",
+      "slot": "legacy",
+      "slug": "beyond-the-qwerty-slump-why-you-should-switch-keyboards",
+      "title": "Beyond the QWERTY Slump: Why Your Wrists Are Begging You to Switch",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 7,
+      "content_sha256": "66d38244863055b66d2361fbe2b826f1a784e22d3c550ce5983e18bf66cc2f80"
+    },
+    {
+      "slot_key": "legacy/2026-10-12/baseus-7-port-usb-charging-station-review-price",
+      "idempotency_key": "legacy/2026-10-12/baseus-7-port-usb-charging-station-review-price",
+      "day": "2026-10-12",
+      "slot": "legacy",
+      "slug": "baseus-7-port-usb-charging-station-review-price",
+      "title": "Review: Baseus Multi USB Charging Station HUB 7-Port Dock",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "b2b69f10937f002abfc73e12b55b97e0cd325766b0f6d32d57ef8158a4ea8512"
     },
     {
       "slot_key": "2026-10-12/10:00",
@@ -2571,6 +3131,54 @@
       "content_sha256": "59fc89ce05e3159ce8ed99bd667bf82c1ee15cfb786fc97871b918702ad353c3"
     },
     {
+      "slot_key": "legacy/2026-10-10/multi-functional-drawer-style-clear-desk-organizer-the-premium-acrylic-showcase",
+      "idempotency_key": "legacy/2026-10-10/multi-functional-drawer-style-clear-desk-organizer-the-premium-acrylic-showcase",
+      "day": "2026-10-10",
+      "slot": "legacy",
+      "slug": "multi-functional-drawer-style-clear-desk-organizer-the-premium-acrylic-showcase",
+      "title": "Multi-Functional Drawer-style Clear Desk Organizer: The Premium Acrylic Showcase",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 4,
+      "content_sha256": "099f6db42c4e9b75ec627470d1cb208501f804e72352a4bbdefa6bbe14ae0086"
+    },
+    {
+      "slot_key": "legacy/2026-10-10/logitech-mx-master-3s-the-ultimate-productivity-powerhouse",
+      "idempotency_key": "legacy/2026-10-10/logitech-mx-master-3s-the-ultimate-productivity-powerhouse",
+      "day": "2026-10-10",
+      "slot": "legacy",
+      "slug": "logitech-mx-master-3s-the-ultimate-productivity-powerhouse",
+      "title": "Logitech MX Master 3S: The Ultimate Productivity Powerhouse",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 4,
+      "content_sha256": "d84fc2c9f87f939152054d6724f0649f149cd5aff39c0c5c1ebc21c7d20e8ccb"
+    },
+    {
+      "slot_key": "legacy/2026-10-10/ergonomic-memory-foam-seat-cushion-set-the-best-complete-upgrade-for-wfh-back-relief",
+      "idempotency_key": "legacy/2026-10-10/ergonomic-memory-foam-seat-cushion-set-the-best-complete-upgrade-for-wfh-back-relief",
+      "day": "2026-10-10",
+      "slot": "legacy",
+      "slug": "ergonomic-memory-foam-seat-cushion-set-the-best-complete-upgrade-for-wfh-back-relief",
+      "title": "Ergonomic Memory Foam Seat Cushion Set: The Best Complete Upgrade for WFH Back Relief",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 4,
+      "content_sha256": "45cc21ae49e5b746201371cc54f7785f069893ecef434606025f7d7918dba62b"
+    },
+    {
       "slot_key": "2026-10-10/10:00",
       "idempotency_key": "2026-10-10/10:00",
       "day": "2026-10-10",
@@ -2617,6 +3225,422 @@
       "source_count": 0,
       "body_image_count": 0,
       "content_sha256": "647579114a9f60eb99192e02f947c7ffda0bdfb7fd6a4852063ab46deb10f9a4"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/ziinlife-pegboard-wall-organizer-review-guide",
+      "idempotency_key": "legacy/2026-10-09/ziinlife-pegboard-wall-organizer-review-guide",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "ziinlife-pegboard-wall-organizer-review-guide",
+      "title": "Maximizing Your Space: An In-Depth Review of the Ziinlife Pegboard Wall Organizer",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "598bb5007e5c2cffc35d153390f23e824d1a8523170ee24e541f40b4963afa95"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/xiaomi-mi-led-desk-lamp-1s-review-smart-sleek",
+      "idempotency_key": "legacy/2026-10-09/xiaomi-mi-led-desk-lamp-1s-review-smart-sleek",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "xiaomi-mi-led-desk-lamp-1s-review-smart-sleek",
+      "title": "A Brilliant Addition to Your Workspace: Xiaomi Mi LED Desk Lamp 1S Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "8123fd0701265f1b21474c88f0f56107f584c617b75cc09755f3b8a4740a6bd7"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/ultimate-guide-to-the-insta360-link-2-pro",
+      "idempotency_key": "legacy/2026-10-09/ultimate-guide-to-the-insta360-link-2-pro",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "ultimate-guide-to-the-insta360-link-2-pro",
+      "title": "Elevate Your Content: The Ultimate Guide to the Insta360 Link 2 Pro",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "c4c07cccf9c856546f10d309fe946c9695ed085a5221a81a116fdb0ce76a4bb6"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/ugreen-multi-mode-vertical-mouse-the-best-value-ergonomic-pick",
+      "idempotency_key": "legacy/2026-10-09/ugreen-multi-mode-vertical-mouse-the-best-value-ergonomic-pick",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "ugreen-multi-mode-vertical-mouse-the-best-value-ergonomic-pick",
+      "title": "Ugreen Multi-mode Vertical Mouse: The #1 Best Value Ergonomic Pick",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 7,
+      "content_sha256": "28980f97579c47775c79080f5deffc6417113dc7b1bffe6ca64cb93bd12bf6ee"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/ugreen-dual-vertical-laptop-stand-review",
+      "idempotency_key": "legacy/2026-10-09/ugreen-dual-vertical-laptop-stand-review",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "ugreen-dual-vertical-laptop-stand-review",
+      "title": "Streamline Your Workspace: A Review of the Ugreen Aluminum Vertical Laptop Stand",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "bf92f40836547bcde585572a701db83d98b636d10c24c87692f488d51d09a559"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/tri-town-vertical-laptop-stand-review-best-pvc-stand",
+      "idempotency_key": "legacy/2026-10-09/tri-town-vertical-laptop-stand-review-best-pvc-stand",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "tri-town-vertical-laptop-stand-review-best-pvc-stand",
+      "title": "Maximizing Your Workspace Efficiency with the Tri-Town Stand",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "3aec1d276957961bc9aa22071143d0572e18c9209b1710f4d882da40dfaa59a7"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/synboard-pegboard-noir-set-review-no-drill-wall-storage",
+      "idempotency_key": "legacy/2026-10-09/synboard-pegboard-noir-set-review-no-drill-wall-storage",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "synboard-pegboard-noir-set-review-no-drill-wall-storage",
+      "title": "Elevate Your Workspace: A Review of the SYNBOARD Pegboard NOIR Set",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "2247ec0dbeac0055d7d9bd275f11fd837d9514141632fb08874949f9d8dd1ee4"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/stance-executive-v3-standing-desk-review-wfh-sulit",
+      "idempotency_key": "legacy/2026-10-09/stance-executive-v3-standing-desk-review-wfh-sulit",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "stance-executive-v3-standing-desk-review-wfh-sulit",
+      "title": "The Ultimate WFH Upgrade: Stance Executive Manual Standing Desk V3 Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "2556a22cd7c70229838c02ae9a2eb87847f7542a96d6edb069949bfd07940918"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/someday-8-piece-drawer-organizer-review",
+      "idempotency_key": "legacy/2026-10-09/someday-8-piece-drawer-organizer-review",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "someday-8-piece-drawer-organizer-review",
+      "title": "Someday 8-Piece Drawer Organizer Review: Turn Drawer Chaos Into Order",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "252c6e07adf4c1d24d681681ea6f492085269c26b6e54fd723ae0d7f82ab3884"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/orico-5-port-smart-desktop-usb-charging-station-review",
+      "idempotency_key": "legacy/2026-10-09/orico-5-port-smart-desktop-usb-charging-station-review",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "orico-5-port-smart-desktop-usb-charging-station-review",
+      "title": "Taming Tech Clutter: A Comprehensive Review of the Orico 5-Port Smart Desktop USB Charging Station",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "3dfa4a14ba8cf97f5164cfbac6af2fb02695631eff07a901bfa8a64385511036"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/orico-4-port-usb-3-0-hub-review-specs-speed-price",
+      "idempotency_key": "legacy/2026-10-09/orico-4-port-usb-3-0-hub-review-specs-speed-price",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "orico-4-port-usb-3-0-hub-review-specs-speed-price",
+      "title": "Comprehensive Review: Expanding Your Workstation Connectivity with the ORICO Portable 5GBPS 4-Port USB 3.0 Hub Adapter",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "8d39f5e7955509ca5d9d44c6f875865dd5bd52791eeba7513111a38dc82afe7a"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/mugg-multifunctional-wooden-monitor-riser-review-guide",
+      "idempotency_key": "legacy/2026-10-09/mugg-multifunctional-wooden-monitor-riser-review-guide",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "mugg-multifunctional-wooden-monitor-riser-review-guide",
+      "title": "Elevate Your Workspace: An In-Depth Review of the MUGG Multifunctional Wooden Monitor Riser",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "b13aa24607627c1a24f96f665a63da2606ace918169e37d8ef4ba5b709c4de63"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/logitech-lift-vertical-ergonomic-wireless-mouse",
+      "idempotency_key": "legacy/2026-10-09/logitech-lift-vertical-ergonomic-wireless-mouse",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "logitech-lift-vertical-ergonomic-wireless-mouse",
+      "title": "Logitech Lift Review: A Vertical Wireless Mouse for Better Desk Comfort",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 7,
+      "content_sha256": "9f454195b9981753183cf16f8497b3450ce0d388c39ba0d010c9f564b93ad51e"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/jasoz-10-port-usb-3-0-hub-review-features-price",
+      "idempotency_key": "legacy/2026-10-09/jasoz-10-port-usb-3-0-hub-review-features-price",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "jasoz-10-port-usb-3-0-hub-review-features-price",
+      "title": "Expanding Your Connectivity: A Comprehensive Review of the Jasoz USB-A 3.0 Hub 10-Port Docking Station",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "b2579a46b63d142bb722223533d39f8235d215400e0031ddb94fb356311ee230"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/humanex-under-desk-cable-management-box-review",
+      "idempotency_key": "legacy/2026-10-09/humanex-under-desk-cable-management-box-review",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "humanex-under-desk-cable-management-box-review",
+      "title": "Transforming Workspace Clutter: A Review of the HumaneX Under-Desk Cable Management Box",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "45d388188512fe450dce198be6524167f5c14716a8f5293a8d9aae6a3d27b351"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/hetee-reusable-pegboard-organizer-review-guide",
+      "idempotency_key": "legacy/2026-10-09/hetee-reusable-pegboard-organizer-review-guide",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "hetee-reusable-pegboard-organizer-review-guide",
+      "title": "Transforming Your Space: A Comprehensive Review of the HETEE Reusable Pegboard Wall Organizer Kit",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "efe9c75e9931022b64176b4091a94a5cbb714b180da1045422a21d0be9e7b03d"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/google-nest-audio-review-specs-sound-price",
+      "idempotency_key": "legacy/2026-10-09/google-nest-audio-review-specs-sound-price",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "google-nest-audio-review-specs-sound-price",
+      "title": "Comprehensive Review: Google Nest Audio Smart Speaker",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "d6dd26a675c9667d62b63caa35d9c5f9862daff6efb00cc2f42cd0b816bbf3c7"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/elevate-your-desk-setup-the-vention-screen-light-bar-review",
+      "idempotency_key": "legacy/2026-10-09/elevate-your-desk-setup-the-vention-screen-light-bar-review",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "elevate-your-desk-setup-the-vention-screen-light-bar-review",
+      "title": "Elevate Your Desk Setup: The Vention Screen Light Bar Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "99e8c0a45df81bdb5210e0ec8c5868951f570f0b696eff1dcf06efd620911b2d"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/corne-split-keyboard-review-features-price-performance",
+      "idempotency_key": "legacy/2026-10-09/corne-split-keyboard-review-features-price-performance",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "corne-split-keyboard-review-features-price-performance",
+      "title": "Mastering Ergonomics: A Comprehensive Review of the Corne (CRK) Custom Split Keyboard",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "664c90d783d324174bdfcafbb64b97822a0afcaa321e347e039463eaba806cfb"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/best-drawer-organizers-in-the-philippines-2026-declutter-your-wfh-setup",
+      "idempotency_key": "legacy/2026-10-09/best-drawer-organizers-in-the-philippines-2026-declutter-your-wfh-setup",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "best-drawer-organizers-in-the-philippines-2026-declutter-your-wfh-setup",
+      "title": "Best Drawer Organizers in the Philippines (2026): Declutter Your WFH Setup",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 14,
+      "content_sha256": "316705010adcb6faa720a8a06ff82c95bd60aa1012ed314c914e74cd218a73b6"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/baseus-peas-cable-clip-review-best-desk-organizer",
+      "idempotency_key": "legacy/2026-10-09/baseus-peas-cable-clip-review-best-desk-organizer",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "baseus-peas-cable-clip-review-best-desk-organizer",
+      "title": "Baseus Peas Cable Clip Review: The Ultimate Desk Organization Solution",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "ed7ab09121db6ad2a3f6180047d1c1187e940bdebc1de846843c976978cf0c43"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/aula-universal-headset-stand-review-durable-desk-rack",
+      "idempotency_key": "legacy/2026-10-09/aula-universal-headset-stand-review-durable-desk-rack",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "aula-universal-headset-stand-review-durable-desk-rack",
+      "title": "Review: Elevating Your Desk Setup with the AULA Universal Headset Stand Desktop Metal Rack",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "15dbd75d5f9cac62ca8330a9e097b001480c76753223a10042bf74835b5c0795"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/aula-crystal-jelly-translucent-keycaps-review-specs",
+      "idempotency_key": "legacy/2026-10-09/aula-crystal-jelly-translucent-keycaps-review-specs",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "aula-crystal-jelly-translucent-keycaps-review-specs",
+      "title": "Typing Nirvana: Why AULA Crystal Jelly Translucent Keycaps Transform Your Desktop Setup",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "7669e1a579f73e546a3f4167ade70bccbf480378783f8351d1f041913598ed86"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/audio-technica-ath-m50xbt2-wireless-headphones-for-vas",
+      "idempotency_key": "legacy/2026-10-09/audio-technica-ath-m50xbt2-wireless-headphones-for-vas",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "audio-technica-ath-m50xbt2-wireless-headphones-for-vas",
+      "title": "The Editor’s Holy Grail: Audio-Technica ATH-M50xBT2",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "17140db4413133ce868db59ca883eea5df5e3125dac441e8e9f8e937c45d8e78"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/asus-rog-strix-arion-white-m-2-ssd-enclosure-review",
+      "idempotency_key": "legacy/2026-10-09/asus-rog-strix-arion-white-m-2-ssd-enclosure-review",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "asus-rog-strix-arion-white-m-2-ssd-enclosure-review",
+      "title": "Level Up Your Portable Storage: An In-Depth Review of the Asus ROG Strix Arion M.2 SSD Enclosure White",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "c2f0d1d9cce831a0486a2648d2b15eb401dd7921707fdbb33a3035e615def9eb"
+    },
+    {
+      "slot_key": "legacy/2026-10-09/amazon-echo-dot-5th-gen-review-sound-features",
+      "idempotency_key": "legacy/2026-10-09/amazon-echo-dot-5th-gen-review-sound-features",
+      "day": "2026-10-09",
+      "slot": "legacy",
+      "slug": "amazon-echo-dot-5th-gen-review-sound-features",
+      "title": "Review: Elevating Smart Living with the Amazon Echo Dot (5th Gen)",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "2343cebdbe930db284cd1a266822fb2cd21080438c4226a7dba3d85e0337deb2"
     },
     {
       "slot_key": "2026-10-09/10:00",
@@ -2809,6 +3833,38 @@
       "source_count": 0,
       "body_image_count": 0,
       "content_sha256": "36f8c8be729f591da0952b446d8a6926ea19306875a9eaab0888f533f4a9bc9e"
+    },
+    {
+      "slot_key": "legacy/2026-10-05/minimalist-desk-table-organizer-stackable-drawer-the-ultimate-aesthetic-wfh-hack",
+      "idempotency_key": "legacy/2026-10-05/minimalist-desk-table-organizer-stackable-drawer-the-ultimate-aesthetic-wfh-hack",
+      "day": "2026-10-05",
+      "slot": "legacy",
+      "slug": "minimalist-desk-table-organizer-stackable-drawer-the-ultimate-aesthetic-wfh-hack",
+      "title": "Minimalist Desk Table Organizer Stackable Drawer: The Ultimate Aesthetic WFH Hack",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 4,
+      "content_sha256": "966f4ab9d2072b1a6a883c8c74904875fde00c6415337b2930089166f099a2dd"
+    },
+    {
+      "slot_key": "legacy/2026-10-05/corporate-chic-high-fidelity-head-phones-for-work",
+      "idempotency_key": "legacy/2026-10-05/corporate-chic-high-fidelity-head-phones-for-work",
+      "day": "2026-10-05",
+      "slot": "legacy",
+      "slug": "corporate-chic-high-fidelity-head-phones-for-work",
+      "title": "Corporate Chic Meets High Fidelity: Stylish Head Phones for the Modern Professional",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 7,
+      "content_sha256": "8fb724db6969b578c2002b215b236b9f684adac9bc14579d94216b301a9455d0"
     },
     {
       "slot_key": "2026-10-05/10:00",
@@ -3483,6 +4539,22 @@
       "content_sha256": "8385989ce89334be5173788d244e9542a7a36bc12a8a281257c5349a90ee53be"
     },
     {
+      "slot_key": "legacy/2026-09-21/top-5-best-external-ssd-enclosures-for-freelancers-in-2026",
+      "idempotency_key": "legacy/2026-09-21/top-5-best-external-ssd-enclosures-for-freelancers-in-2026",
+      "day": "2026-09-21",
+      "slot": "legacy",
+      "slug": "top-5-best-external-ssd-enclosures-for-freelancers-in-2026",
+      "title": "Top 5 Best External SSD Enclosures for Lightning-Fast Storage in 2026",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 9,
+      "content_sha256": "b17ea87648823c9d21f6bfd39d62b6778e01808c49f2fb14cdaa2dc9b147470b"
+    },
+    {
       "slot_key": "2026-09-21/10:00",
       "idempotency_key": "2026-09-21/10:00",
       "day": "2026-09-21",
@@ -3721,6 +4793,22 @@
       "source_count": 0,
       "body_image_count": 0,
       "content_sha256": "174540524083547b16f618dee99ca0d2445a056ab7b7d9a024d7a6692c0f7935"
+    },
+    {
+      "slot_key": "legacy/2026-09-16/beyond-the-bulb-smart-desk-lamp",
+      "idempotency_key": "legacy/2026-09-16/beyond-the-bulb-smart-desk-lamp",
+      "day": "2026-09-16",
+      "slot": "legacy",
+      "slug": "beyond-the-bulb-smart-desk-lamp",
+      "title": "Beyond the Bulb: The Rise of the Smart Desk Lamp",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 7,
+      "content_sha256": "4aa0c293684c2f89731e6fe5fac623e96f42b58b8c98a05bdc5934ffca39b1f1"
     },
     {
       "slot_key": "2026-09-16/10:00",
@@ -3963,6 +5051,22 @@
       "content_sha256": "af66303fc9bbd7198f82f7f1bee585dd8105a7b265cb760a795ae809f089ac00"
     },
     {
+      "slot_key": "legacy/2026-09-11/the-top-custom-keycap-sets-and-board-enhancements-for-2026",
+      "idempotency_key": "legacy/2026-09-11/the-top-custom-keycap-sets-and-board-enhancements-for-2026",
+      "day": "2026-09-11",
+      "slot": "legacy",
+      "slug": "the-top-custom-keycap-sets-and-board-enhancements-for-2026",
+      "title": "Mix and Match: The Top Custom Keycap Sets and Board Enhancements for 2026",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 8,
+      "content_sha256": "b79b184494b78970b0a1307101c832253f8b321fd5b9217b48f79556e25a9ea8"
+    },
+    {
       "slot_key": "2026-09-11/10:00",
       "idempotency_key": "2026-09-11/10:00",
       "day": "2026-09-11",
@@ -4009,6 +5113,150 @@
       "source_count": 0,
       "body_image_count": 0,
       "content_sha256": "f331367dd87bb8cb70884add26821bdac6bfcf43a2d1185f8725f9c15b5b094f"
+    },
+    {
+      "slot_key": "legacy/2026-09-10/xda-profile-minimalist-pbt-keycaps-review-where-to-buy",
+      "idempotency_key": "legacy/2026-09-10/xda-profile-minimalist-pbt-keycaps-review-where-to-buy",
+      "day": "2026-09-10",
+      "slot": "legacy",
+      "slug": "xda-profile-minimalist-pbt-keycaps-review-where-to-buy",
+      "title": "Soft Aesthetics Meet Durability: A Review of XDA Profile Minimalist PBT Keycaps",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "46229083dd6454da0442fc4ba1d01fea4a701db9c2496b41ddaad6d868ecb81d"
+    },
+    {
+      "slot_key": "legacy/2026-09-10/ugreen-7clips-cable-organizer-silicone-usb-cable-winder",
+      "idempotency_key": "legacy/2026-09-10/ugreen-7clips-cable-organizer-silicone-usb-cable-winder",
+      "day": "2026-09-10",
+      "slot": "legacy",
+      "slug": "ugreen-7clips-cable-organizer-silicone-usb-cable-winder",
+      "title": "UGREEN 7Clips Cable Organizer Silicone USB Cable Winder: The Ultimate Desk Upgrade",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "ee0fc553b92255fd98c79e51808b289418d2f1b502631f08c730bf4fb51ae67a"
+    },
+    {
+      "slot_key": "legacy/2026-09-10/ugreen-40gbps-usb4-0-m-2-nvme-ssd-enclosure-review",
+      "idempotency_key": "legacy/2026-09-10/ugreen-40gbps-usb4-0-m-2-nvme-ssd-enclosure-review",
+      "day": "2026-09-10",
+      "slot": "legacy",
+      "slug": "ugreen-40gbps-usb4-0-m-2-nvme-ssd-enclosure-review",
+      "title": "Unlocking Blazing Speeds: A Comprehensive Review of the UGREEN 40Gbps USB4.0 M.2 NVMe SSD Enclosure",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "715432d2922b3664350f12fba8a5c2150a5ab3b17c7b26352ddd92f7b5bddcb9"
+    },
+    {
+      "slot_key": "legacy/2026-09-10/razer-kiyo-pro-review-streaming-webcam-guide",
+      "idempotency_key": "legacy/2026-09-10/razer-kiyo-pro-review-streaming-webcam-guide",
+      "day": "2026-09-10",
+      "slot": "legacy",
+      "slug": "razer-kiyo-pro-review-streaming-webcam-guide",
+      "title": "Unleashing Pro-Grade Visuals: A Comprehensive Review of the Razer Kiyo Pro Webcam",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "a66b9d4b23653711ce71e4a39c191b2c939025c4a9839c1cd6761b8fc6c9e072"
+    },
+    {
+      "slot_key": "legacy/2026-09-10/keychron-q11-review-split-mechanical-keyboard-specs",
+      "idempotency_key": "legacy/2026-09-10/keychron-q11-review-split-mechanical-keyboard-specs",
+      "day": "2026-09-10",
+      "slot": "legacy",
+      "slug": "keychron-q11-review-split-mechanical-keyboard-specs",
+      "title": "Elevate Your Workspace: An In-Depth Review of the Keychron Q11 QMK Custom Mechanical Keyboard",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "bd4492fd4dd03feebc1414eab3d3e9e70ee78e2f82b97d53c1f73366f7262967"
+    },
+    {
+      "slot_key": "legacy/2026-09-10/jbl-authentics-200-smart-speaker-sound-feature-review",
+      "idempotency_key": "legacy/2026-09-10/jbl-authentics-200-smart-speaker-sound-feature-review",
+      "day": "2026-09-10",
+      "slot": "legacy",
+      "slug": "jbl-authentics-200-smart-speaker-sound-feature-review",
+      "title": "JBL Authentics 200 Review: Retro Elegance Meets Cutting-Edge Audio",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "8689b93ebbe0125e668e0e575dbd9cf37fd9d29a9739cc10d1dd0f9705829f58"
+    },
+    {
+      "slot_key": "legacy/2026-09-10/evesigar-monitor-stand-with-drawer-review-price",
+      "idempotency_key": "legacy/2026-09-10/evesigar-monitor-stand-with-drawer-review-price",
+      "day": "2026-09-10",
+      "slot": "legacy",
+      "slug": "evesigar-monitor-stand-with-drawer-review-price",
+      "title": "Elevate Your Workspace: An In-Depth Review of the Evesigar Height Adjustable Monitor Stand",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "981ae4428699ebf6d364121fd6be8a8b10dbb18992916030fa81b156733f72e1"
+    },
+    {
+      "slot_key": "legacy/2026-09-10/elevate-your-workspace-a-review-of-the-tt-airflex-ergochair",
+      "idempotency_key": "legacy/2026-09-10/elevate-your-workspace-a-review-of-the-tt-airflex-ergochair",
+      "day": "2026-09-10",
+      "slot": "legacy",
+      "slug": "elevate-your-workspace-a-review-of-the-tt-airflex-ergochair",
+      "title": "Elevate Your Workspace: A Review of the TT Airflex Ergochair",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "11c2d86ed1ded7bc8bccbb271fb2714f3466c590e4de1b678b0b6a23455e43e4"
+    },
+    {
+      "slot_key": "legacy/2026-09-10/anker-525-charging-station-price-specs-review",
+      "idempotency_key": "legacy/2026-09-10/anker-525-charging-station-price-specs-review",
+      "day": "2026-09-10",
+      "slot": "legacy",
+      "slug": "anker-525-charging-station-price-specs-review",
+      "title": "Power Up Your Desk: An In-Depth Review of the Anker 525 Charging Station",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "d9b1ab53e0469c433afd4d92f914332945bc15345be60d01a8e1250588731f2a"
     },
     {
       "slot_key": "2026-09-10/10:00",
@@ -4059,6 +5307,22 @@
       "content_sha256": "8c8afa1b078f10e6e69204bf9eafe64e4363e6a294f9905191ac836d1cd5f487"
     },
     {
+      "slot_key": "legacy/2026-09-09/5-ergonomic-chairs-transform-your-work-from-home-setup",
+      "idempotency_key": "legacy/2026-09-09/5-ergonomic-chairs-transform-your-work-from-home-setup",
+      "day": "2026-09-09",
+      "slot": "legacy",
+      "slug": "5-ergonomic-chairs-transform-your-work-from-home-setup",
+      "title": "The Top 6 Ergonomic Chairs That Will Transform Your Work-from-Home Setup",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 10,
+      "content_sha256": "898aa3a085f9df28c8ff3461d7fd7e39e50ebb4d3b849c008d28ce099a5023d9"
+    },
+    {
       "slot_key": "2026-09-09/10:00",
       "idempotency_key": "2026-09-09/10:00",
       "day": "2026-09-09",
@@ -4105,6 +5369,22 @@
       "source_count": 0,
       "body_image_count": 0,
       "content_sha256": "7efe12714a26ccaf0df679d31208edc529b863c2192fb4f3b0d55cb2b3582bb2"
+    },
+    {
+      "slot_key": "legacy/2026-09-08/feker-alice-80-ergonomic-keyboard-review",
+      "idempotency_key": "legacy/2026-09-08/feker-alice-80-ergonomic-keyboard-review",
+      "day": "2026-09-08",
+      "slot": "legacy",
+      "slug": "feker-alice-80-ergonomic-keyboard-review",
+      "title": "Ultimate Ergonomic Typing: A Comprehensive Review of the Feker Alice 80",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "9b4c23806a8eaf35687b4041170617cf3b28f34ba07e472f9540e2573d9046c1"
     },
     {
       "slot_key": "2026-09-08/10:00",
@@ -4202,6 +5482,22 @@
       "source_count": 0,
       "body_image_count": 0,
       "content_sha256": "55b56333c36cf214b31a977b16c882eaafb4148bc18737516162b679091b4b6b"
+    },
+    {
+      "slot_key": "legacy/2026-09-06/how-the-modern-web-cam-keeps-remote-work-connected",
+      "idempotency_key": "legacy/2026-09-06/how-the-modern-web-cam-keeps-remote-work-connected",
+      "day": "2026-09-06",
+      "slot": "legacy",
+      "slug": "how-the-modern-web-cam-keeps-remote-work-connected",
+      "title": "Face to Screen: How the Modern Web Cam Keeps Remote Work Connected",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 11,
+      "content_sha256": "36df63742a9aadb458d9b66281bd7d336ab3cf44fc39bab65f3783a2a5a8eb2a"
     },
     {
       "slot_key": "2026-09-06/10:00",
@@ -4591,6 +5887,118 @@
       "source_count": 0,
       "body_image_count": 0,
       "content_sha256": "825d9c895f7f3b8bbeec3a0dc0bcbb8f3af2391ead64e2ba573b69c82f46d313"
+    },
+    {
+      "slot_key": "legacy/2026-08-28/xiaomi-mi-smart-led-desk-lamp-pro-review",
+      "idempotency_key": "legacy/2026-08-28/xiaomi-mi-smart-led-desk-lamp-pro-review",
+      "day": "2026-08-28",
+      "slot": "legacy",
+      "slug": "xiaomi-mi-smart-led-desk-lamp-pro-review",
+      "title": "Xiaomi Mi Smart LED Desk Lamp Pro Review: Illuminating Your Workspace",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "1362878aa80859da6b28007288e2fc6ee6356ebb58450cdc41a7211d038d1694"
+    },
+    {
+      "slot_key": "legacy/2026-08-28/ultimate-comfort-awaits-a-review-of-the-sihoo-m57",
+      "idempotency_key": "legacy/2026-08-28/ultimate-comfort-awaits-a-review-of-the-sihoo-m57",
+      "day": "2026-08-28",
+      "slot": "legacy",
+      "slug": "ultimate-comfort-awaits-a-review-of-the-sihoo-m57",
+      "title": "Ultimate Comfort Awaits: A Review of the Sihoo M57",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "8f766725973a26072b6be049f5995f20fb56bf30cbadf60366a21d3336939e81"
+    },
+    {
+      "slot_key": "legacy/2026-08-28/top-5-smart-speakers-for-2026-what-to-buy-and-what-to-skip",
+      "idempotency_key": "legacy/2026-08-28/top-5-smart-speakers-for-2026-what-to-buy-and-what-to-skip",
+      "day": "2026-08-28",
+      "slot": "legacy",
+      "slug": "top-5-smart-speakers-for-2026-what-to-buy-and-what-to-skip",
+      "title": "The Top 5 Smart Speakers for 2026: What to Buy and What to Skip",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 9,
+      "content_sha256": "259fecd8835f26e11ff426f1581e0dfa047c61051334a41cb56f28b2c19a24f0"
+    },
+    {
+      "slot_key": "legacy/2026-08-28/the-pambansang-webcam-logitech-c922-pro-stream-review",
+      "idempotency_key": "legacy/2026-08-28/the-pambansang-webcam-logitech-c922-pro-stream-review",
+      "day": "2026-08-28",
+      "slot": "legacy",
+      "slug": "the-pambansang-webcam-logitech-c922-pro-stream-review",
+      "title": "The “Pambansang Webcam”: Logitech C922 Pro Stream Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "1e563282f3890141afdfa8b72fb800248a3873db909916fa2567073d141788dc"
+    },
+    {
+      "slot_key": "legacy/2026-08-28/sony-wh-xb910n-review-unleashing-deep-bass-and-immersion",
+      "idempotency_key": "legacy/2026-08-28/sony-wh-xb910n-review-unleashing-deep-bass-and-immersion",
+      "day": "2026-08-28",
+      "slot": "legacy",
+      "slug": "sony-wh-xb910n-review-unleashing-deep-bass-and-immersion",
+      "title": "Sony WH-XB910N Review: Unleashing Deep Bass and Immersion",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "ee6af085902d557ddc6573ab9fe7f54f1778b81090d65cfdf86cd2c5bfe1ea98"
+    },
+    {
+      "slot_key": "legacy/2026-08-28/logitech-ergo-k860-review-the-ultimate-typing-comfort",
+      "idempotency_key": "legacy/2026-08-28/logitech-ergo-k860-review-the-ultimate-typing-comfort",
+      "day": "2026-08-28",
+      "slot": "legacy",
+      "slug": "logitech-ergo-k860-review-the-ultimate-typing-comfort",
+      "title": "Logitech ERGO K860 Review: A True Upgrade for Workplace Comfort",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "abf233d90f707cf3e5b44fb41b2b27dc851664094c42f7026373e88290c5ca46"
+    },
+    {
+      "slot_key": "legacy/2026-08-28/flexispot-oc19-lite-ergonomic-chair-review",
+      "idempotency_key": "legacy/2026-08-28/flexispot-oc19-lite-ergonomic-chair-review",
+      "day": "2026-08-28",
+      "slot": "legacy",
+      "slug": "flexispot-oc19-lite-ergonomic-chair-review",
+      "title": "The Ultimate Upgrade: A Deep Dive into the Flexispot OC19 LITE Ergonomic Chair",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 6,
+      "content_sha256": "243336c604cbcbd879dafb57f39c3a736ebf277e509a14252f901b16454a2f6f"
     },
     {
       "slot_key": "2026-08-28/10:00",
@@ -5417,6 +6825,26 @@
       }
     },
     "2026-11-25": {
+      "legacy/2026-11-25/vividi-cordless-desktop-vacuum-cleaner-review-sulit-tool": {
+        "slug": "vividi-cordless-desktop-vacuum-cleaner-review-sulit-tool",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-11-25/jackery-explorer-1000-v2-review-ultimate-wfh-power-station": {
+        "slug": "jackery-explorer-1000-v2-review-ultimate-wfh-power-station",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-11-25/deli-desk-dust-remover-vacuum-review-sulit-wfh-gadget": {
+        "slug": "deli-desk-dust-remover-vacuum-review-sulit-wfh-gadget",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-11-25/aoc-u34p2c-34-inch-ultrawide-monitor-review-price": {
+        "slug": "aoc-u34p2c-34-inch-ultrawide-monitor-review-price",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-11-25/10:00": {
         "slug": "ming-yang-wind-energy-hub-philippines",
         "status": "published",
@@ -5740,8 +7168,38 @@
       }
     },
     "2026-11-06": {
+      "legacy/2026-11-06/noblelyn-metal-headphone-stand-review-best-price": {
+        "slug": "noblelyn-metal-headphone-stand-review-best-price",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-11-06/helloleiboo-2-in-1-keyboard-blower-vacuum-review": {
+        "slug": "helloleiboo-2-in-1-keyboard-blower-vacuum-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "legacy/2026-11-06/delux-m618c-wireless-ergonomic-vertical-mouse-the-best-rgb-statement-piece": {
         "slug": "delux-m618c-wireless-ergonomic-vertical-mouse-the-best-rgb-statement-piece",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-11-06/bluetti-elite-200-v2-review-ultimate-freelancer-power": {
+        "slug": "bluetti-elite-200-v2-review-ultimate-freelancer-power",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-11-06/aoc-uwqhd-curved-gaming-monitor-review-2026": {
+        "slug": "aoc-uwqhd-curved-gaming-monitor-review-2026",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-11-06/allan-hdd-enclosure-2-5-review-budget-storage-solution": {
+        "slug": "allan-hdd-enclosure-2-5-review-budget-storage-solution",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-11-06/5-best-desktop-vacuums-for-crumb-free-keyboards-in-2026": {
+        "slug": "5-best-desktop-vacuums-for-crumb-free-keyboards-in-2026",
         "status": "legacy-migrated",
         "managed": false
       },
@@ -5881,6 +7339,31 @@
       }
     },
     "2026-10-29": {
+      "legacy/2026-10-29/ugreen-uno-6-in-1-usb-c-hub-review": {
+        "slug": "ugreen-uno-6-in-1-usb-c-hub-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-29/onetwofit-2-in-1-electric-treadmill-review": {
+        "slug": "onetwofit-2-in-1-electric-treadmill-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-29/brigii-y120-pro-mini-vacuum-review-best-wfh-gadget": {
+        "slug": "brigii-y120-pro-mini-vacuum-review-best-wfh-gadget",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-29/bewell-l-shaped-desk-review-ultimate-pinoy-wfh-setup": {
+        "slug": "bewell-l-shaped-desk-review-ultimate-pinoy-wfh-setup",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-29/5-best-corner-desk-setups-for-vas-in-the-ph-2026-review": {
+        "slug": "5-best-corner-desk-setups-for-vas-in-the-ph-2026-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-10-29/10:00": {
         "slug": "gbf-class-builder-stem-learning-philippines",
         "status": "published",
@@ -5898,6 +7381,21 @@
       }
     },
     "2026-10-28": {
+      "legacy/2026-10-28/true-vision-tiltable-foot-rest-the-best-upgrade-for-posture-and-leg-relief": {
+        "slug": "true-vision-tiltable-foot-rest-the-best-upgrade-for-posture-and-leg-relief",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-28/transparent-drawer-organizer-acrylic-box-the-budget-friendly-drawer-divider": {
+        "slug": "transparent-drawer-organizer-acrylic-box-the-budget-friendly-drawer-divider",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-28/anker-powerexpand-7-in-1-usb-c-pd-ethernet-hub-review": {
+        "slug": "anker-powerexpand-7-in-1-usb-c-pd-ethernet-hub-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-10-28/10:00": {
         "slug": "ai-election-content-philippine-guardrails",
         "status": "published",
@@ -5932,6 +7430,16 @@
       }
     },
     "2026-10-26": {
+      "legacy/2026-10-26/musso-h80-pro-review-the-best-ergonomic-mesh-office-chair": {
+        "slug": "musso-h80-pro-review-the-best-ergonomic-mesh-office-chair",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-26/desk-cable-management": {
+        "slug": "desk-cable-management",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-10-26/10:00": {
         "slug": "unionbank-uniondigital-ubx-integration",
         "status": "published",
@@ -5949,6 +7457,26 @@
       }
     },
     "2026-10-25": {
+      "legacy/2026-10-25/stance-ergostep-footrest-the-best-upgrade-for-leg-and-lower-back-relief": {
+        "slug": "stance-ergostep-footrest-the-best-upgrade-for-leg-and-lower-back-relief",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-25/rapoo-ev250-silent-wireless-ergonomic-mouse-the-ultimate-budget-entry-point": {
+        "slug": "rapoo-ev250-silent-wireless-ergonomic-mouse-the-ultimate-budget-entry-point",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-25/japan-style-minimalist-desk-wooden-drawer-the-cozy-wooden-aesthetic": {
+        "slug": "japan-style-minimalist-desk-wooden-drawer-the-cozy-wooden-aesthetic",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-25/breathable-orthopedic-support-chair-pad-the-best-cool-comfort-upgrade-for-wfh": {
+        "slug": "breathable-orthopedic-support-chair-pad-the-best-cool-comfort-upgrade-for-wfh",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-10-25/10:00": {
         "slug": "uk-commits-800-million-ai-security",
         "status": "legacy-migrated",
@@ -6051,6 +7579,36 @@
       }
     },
     "2026-10-19": {
+      "legacy/2026-10-19/sonos-era-100-review-powerful-sound-smart-features": {
+        "slug": "sonos-era-100-review-powerful-sound-smart-features",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-19/hagibis-vertical-laptop-stand-review-sleek-transparent": {
+        "slug": "hagibis-vertical-laptop-stand-review-sleek-transparent",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-19/glorious-gpbt-aura-v2-keycaps-review-price-ph": {
+        "slug": "glorious-gpbt-aura-v2-keycaps-review-price-ph",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-19/fursys-t50-ergonomic-chair-review-is-it-worth-buying": {
+        "slug": "fursys-t50-ergonomic-chair-review-is-it-worth-buying",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-19/best-desk-pegboards-maximize-workspace-without-drilling": {
+        "slug": "best-desk-pegboards-maximize-workspace-without-drilling",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-19/anker-powerconf-c300-review-the-ultimate-smart-ai-webcam": {
+        "slug": "anker-powerconf-c300-review-the-ultimate-smart-ai-webcam",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-10-19/10:00": {
         "slug": "byd-zero-tariff-ev-policy-2040",
         "status": "legacy-migrated",
@@ -6068,6 +7626,11 @@
       }
     },
     "2026-10-18": {
+      "legacy/2026-10-18/sennheiser-momentum-4-wireless-review-unmatched-audio": {
+        "slug": "sennheiser-momentum-4-wireless-review-unmatched-audio",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-10-18/10:00": {
         "slug": "philippine-ev-summit-2026-october-22-24",
         "status": "legacy-migrated",
@@ -6136,6 +7699,11 @@
       }
     },
     "2026-10-14": {
+      "legacy/2026-10-14/eaget-se302n-m-2-nvme-ssd-enclosure-review-specs": {
+        "slug": "eaget-se302n-m-2-nvme-ssd-enclosure-review-specs",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-10-14/10:00": {
         "slug": "microsoft-scales-maia-ai-chip-plan",
         "status": "legacy-migrated",
@@ -6170,6 +7738,21 @@
       }
     },
     "2026-10-12": {
+      "legacy/2026-10-12/cross-line-aluminum-vertical-laptop-stand-review": {
+        "slug": "cross-line-aluminum-vertical-laptop-stand-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-12/beyond-the-qwerty-slump-why-you-should-switch-keyboards": {
+        "slug": "beyond-the-qwerty-slump-why-you-should-switch-keyboards",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-12/baseus-7-port-usb-charging-station-review-price": {
+        "slug": "baseus-7-port-usb-charging-station-review-price",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-10-12/10:00": {
         "slug": "batang-ligtas-act-platform-safety-rules",
         "status": "legacy-migrated",
@@ -6204,6 +7787,21 @@
       }
     },
     "2026-10-10": {
+      "legacy/2026-10-10/multi-functional-drawer-style-clear-desk-organizer-the-premium-acrylic-showcase": {
+        "slug": "multi-functional-drawer-style-clear-desk-organizer-the-premium-acrylic-showcase",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-10/logitech-mx-master-3s-the-ultimate-productivity-powerhouse": {
+        "slug": "logitech-mx-master-3s-the-ultimate-productivity-powerhouse",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-10/ergonomic-memory-foam-seat-cushion-set-the-best-complete-upgrade-for-wfh-back-relief": {
+        "slug": "ergonomic-memory-foam-seat-cushion-set-the-best-complete-upgrade-for-wfh-back-relief",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-10-10/10:00": {
         "slug": "ai-biology-race-data-bottleneck",
         "status": "legacy-migrated",
@@ -6221,6 +7819,136 @@
       }
     },
     "2026-10-09": {
+      "legacy/2026-10-09/ziinlife-pegboard-wall-organizer-review-guide": {
+        "slug": "ziinlife-pegboard-wall-organizer-review-guide",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/xiaomi-mi-led-desk-lamp-1s-review-smart-sleek": {
+        "slug": "xiaomi-mi-led-desk-lamp-1s-review-smart-sleek",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/ultimate-guide-to-the-insta360-link-2-pro": {
+        "slug": "ultimate-guide-to-the-insta360-link-2-pro",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/ugreen-multi-mode-vertical-mouse-the-best-value-ergonomic-pick": {
+        "slug": "ugreen-multi-mode-vertical-mouse-the-best-value-ergonomic-pick",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/ugreen-dual-vertical-laptop-stand-review": {
+        "slug": "ugreen-dual-vertical-laptop-stand-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/tri-town-vertical-laptop-stand-review-best-pvc-stand": {
+        "slug": "tri-town-vertical-laptop-stand-review-best-pvc-stand",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/synboard-pegboard-noir-set-review-no-drill-wall-storage": {
+        "slug": "synboard-pegboard-noir-set-review-no-drill-wall-storage",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/stance-executive-v3-standing-desk-review-wfh-sulit": {
+        "slug": "stance-executive-v3-standing-desk-review-wfh-sulit",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/someday-8-piece-drawer-organizer-review": {
+        "slug": "someday-8-piece-drawer-organizer-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/orico-5-port-smart-desktop-usb-charging-station-review": {
+        "slug": "orico-5-port-smart-desktop-usb-charging-station-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/orico-4-port-usb-3-0-hub-review-specs-speed-price": {
+        "slug": "orico-4-port-usb-3-0-hub-review-specs-speed-price",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/mugg-multifunctional-wooden-monitor-riser-review-guide": {
+        "slug": "mugg-multifunctional-wooden-monitor-riser-review-guide",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/logitech-lift-vertical-ergonomic-wireless-mouse": {
+        "slug": "logitech-lift-vertical-ergonomic-wireless-mouse",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/jasoz-10-port-usb-3-0-hub-review-features-price": {
+        "slug": "jasoz-10-port-usb-3-0-hub-review-features-price",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/humanex-under-desk-cable-management-box-review": {
+        "slug": "humanex-under-desk-cable-management-box-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/hetee-reusable-pegboard-organizer-review-guide": {
+        "slug": "hetee-reusable-pegboard-organizer-review-guide",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/google-nest-audio-review-specs-sound-price": {
+        "slug": "google-nest-audio-review-specs-sound-price",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/elevate-your-desk-setup-the-vention-screen-light-bar-review": {
+        "slug": "elevate-your-desk-setup-the-vention-screen-light-bar-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/corne-split-keyboard-review-features-price-performance": {
+        "slug": "corne-split-keyboard-review-features-price-performance",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/best-drawer-organizers-in-the-philippines-2026-declutter-your-wfh-setup": {
+        "slug": "best-drawer-organizers-in-the-philippines-2026-declutter-your-wfh-setup",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/baseus-peas-cable-clip-review-best-desk-organizer": {
+        "slug": "baseus-peas-cable-clip-review-best-desk-organizer",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/aula-universal-headset-stand-review-durable-desk-rack": {
+        "slug": "aula-universal-headset-stand-review-durable-desk-rack",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/aula-crystal-jelly-translucent-keycaps-review-specs": {
+        "slug": "aula-crystal-jelly-translucent-keycaps-review-specs",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/audio-technica-ath-m50xbt2-wireless-headphones-for-vas": {
+        "slug": "audio-technica-ath-m50xbt2-wireless-headphones-for-vas",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/asus-rog-strix-arion-white-m-2-ssd-enclosure-review": {
+        "slug": "asus-rog-strix-arion-white-m-2-ssd-enclosure-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-09/amazon-echo-dot-5th-gen-review-sound-features": {
+        "slug": "amazon-echo-dot-5th-gen-review-sound-features",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-10-09/10:00": {
         "slug": "oppo-find-x10-global-launch-october-21",
         "status": "legacy-migrated",
@@ -6289,6 +8017,16 @@
       }
     },
     "2026-10-05": {
+      "legacy/2026-10-05/minimalist-desk-table-organizer-stackable-drawer-the-ultimate-aesthetic-wfh-hack": {
+        "slug": "minimalist-desk-table-organizer-stackable-drawer-the-ultimate-aesthetic-wfh-hack",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-10-05/corporate-chic-high-fidelity-head-phones-for-work": {
+        "slug": "corporate-chic-high-fidelity-head-phones-for-work",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-10-05/10:00": {
         "slug": "google-begins-gemini-skills-workspace-rollout",
         "status": "legacy-migrated",
@@ -6527,6 +8265,11 @@
       }
     },
     "2026-09-21": {
+      "legacy/2026-09-21/top-5-best-external-ssd-enclosures-for-freelancers-in-2026": {
+        "slug": "top-5-best-external-ssd-enclosures-for-freelancers-in-2026",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-09-21/10:00": {
         "slug": "ai-firms-lawsuit-alleged-slowdown-deal",
         "status": "legacy-migrated",
@@ -6612,6 +8355,11 @@
       }
     },
     "2026-09-16": {
+      "legacy/2026-09-16/beyond-the-bulb-smart-desk-lamp": {
+        "slug": "beyond-the-bulb-smart-desk-lamp",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-09-16/10:00": {
         "slug": "hp-zbook-ultra-g3a-local-ai",
         "status": "legacy-migrated",
@@ -6697,6 +8445,11 @@
       }
     },
     "2026-09-11": {
+      "legacy/2026-09-11/the-top-custom-keycap-sets-and-board-enhancements-for-2026": {
+        "slug": "the-top-custom-keycap-sets-and-board-enhancements-for-2026",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-09-11/10:00": {
         "slug": "apple-watch-series-12-health-sensing-system",
         "status": "legacy-migrated",
@@ -6714,6 +8467,51 @@
       }
     },
     "2026-09-10": {
+      "legacy/2026-09-10/xda-profile-minimalist-pbt-keycaps-review-where-to-buy": {
+        "slug": "xda-profile-minimalist-pbt-keycaps-review-where-to-buy",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-09-10/ugreen-7clips-cable-organizer-silicone-usb-cable-winder": {
+        "slug": "ugreen-7clips-cable-organizer-silicone-usb-cable-winder",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-09-10/ugreen-40gbps-usb4-0-m-2-nvme-ssd-enclosure-review": {
+        "slug": "ugreen-40gbps-usb4-0-m-2-nvme-ssd-enclosure-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-09-10/razer-kiyo-pro-review-streaming-webcam-guide": {
+        "slug": "razer-kiyo-pro-review-streaming-webcam-guide",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-09-10/keychron-q11-review-split-mechanical-keyboard-specs": {
+        "slug": "keychron-q11-review-split-mechanical-keyboard-specs",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-09-10/jbl-authentics-200-smart-speaker-sound-feature-review": {
+        "slug": "jbl-authentics-200-smart-speaker-sound-feature-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-09-10/evesigar-monitor-stand-with-drawer-review-price": {
+        "slug": "evesigar-monitor-stand-with-drawer-review-price",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-09-10/elevate-your-workspace-a-review-of-the-tt-airflex-ergochair": {
+        "slug": "elevate-your-workspace-a-review-of-the-tt-airflex-ergochair",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-09-10/anker-525-charging-station-price-specs-review": {
+        "slug": "anker-525-charging-station-price-specs-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-09-10/10:00": {
         "slug": "whoscall-anti-scam-business-alliance-philippines",
         "status": "legacy-migrated",
@@ -6731,6 +8529,11 @@
       }
     },
     "2026-09-09": {
+      "legacy/2026-09-09/5-ergonomic-chairs-transform-your-work-from-home-setup": {
+        "slug": "5-ergonomic-chairs-transform-your-work-from-home-setup",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-09-09/10:00": {
         "slug": "philippines-ai-masterplan-34-4-billion-investment",
         "status": "legacy-migrated",
@@ -6748,6 +8551,11 @@
       }
     },
     "2026-09-08": {
+      "legacy/2026-09-08/feker-alice-80-ergonomic-keyboard-review": {
+        "slug": "feker-alice-80-ergonomic-keyboard-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-09-08/10:00": {
         "slug": "lenovo-legion-quiccs-collectible-promo-philippines",
         "status": "legacy-migrated",
@@ -6782,6 +8590,11 @@
       }
     },
     "2026-09-06": {
+      "legacy/2026-09-06/how-the-modern-web-cam-keeps-remote-work-connected": {
+        "slug": "how-the-modern-web-cam-keeps-remote-work-connected",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-09-06/10:00": {
         "slug": "google-ai-plus-free-philippine-students",
         "status": "legacy-migrated",
@@ -6918,6 +8731,41 @@
       }
     },
     "2026-08-28": {
+      "legacy/2026-08-28/xiaomi-mi-smart-led-desk-lamp-pro-review": {
+        "slug": "xiaomi-mi-smart-led-desk-lamp-pro-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-08-28/ultimate-comfort-awaits-a-review-of-the-sihoo-m57": {
+        "slug": "ultimate-comfort-awaits-a-review-of-the-sihoo-m57",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-08-28/top-5-smart-speakers-for-2026-what-to-buy-and-what-to-skip": {
+        "slug": "top-5-smart-speakers-for-2026-what-to-buy-and-what-to-skip",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-08-28/the-pambansang-webcam-logitech-c922-pro-stream-review": {
+        "slug": "the-pambansang-webcam-logitech-c922-pro-stream-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-08-28/sony-wh-xb910n-review-unleashing-deep-bass-and-immersion": {
+        "slug": "sony-wh-xb910n-review-unleashing-deep-bass-and-immersion",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-08-28/logitech-ergo-k860-review-the-ultimate-typing-comfort": {
+        "slug": "logitech-ergo-k860-review-the-ultimate-typing-comfort",
+        "status": "legacy-migrated",
+        "managed": false
+      },
+      "legacy/2026-08-28/flexispot-oc19-lite-ergonomic-chair-review": {
+        "slug": "flexispot-oc19-lite-ergonomic-chair-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-08-28/10:00": {
         "slug": "samsung-galaxy-s26-fe-philippines-price",
         "status": "legacy-migrated",

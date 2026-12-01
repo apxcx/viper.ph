@@ -19,6 +19,7 @@ category_definitions = [
     ('International Tech', 'international-tech', ['International Tech']),
     ('Tech Events', 'tech-events', ['Tech Events']),
     ('Electric Vehicles', 'electric-vehicles', ['Electric Vehicles']),
+    ('Reviews', 'reviews', ['Reviews']),
     ('Tech News', 'tech-news', ['Tech News']),
     ('Products', 'products', ['Products']),
     ('E-Commerce', 'e-commerce-legacy', ['E-Commerce']),
