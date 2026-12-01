@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-01/08:00",
+      "idempotency_key": "2026-12-01/08:00",
+      "day": "2026-12-01",
+      "slot": "08:00",
+      "slug": "security-bank-ai-agents",
+      "title": "Security Bank Builds 3,100 AI Agents",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "AI"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "8a252fce51dd99859b111e678a4dcbdf73f12a97f33b9f8313123bd1759f94f2"
+    },
+    {
       "slot_key": "2026-12-01/06:00",
       "idempotency_key": "2026-12-01/06:00",
       "day": "2026-12-01",
@@ -5267,6 +5283,11 @@
   ],
   "days": {
     "2026-12-01": {
+      "2026-12-01/08:00": {
+        "slug": "security-bank-ai-agents",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-01/06:00": {
         "slug": "dbp-digital-aid-payments-manila",
         "status": "published",

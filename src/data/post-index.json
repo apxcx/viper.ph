@@ -1,5 +1,32 @@
 [
   {
+    "slug": "security-bank-ai-agents",
+    "title": "Security Bank Builds 3,100 AI Agents",
+    "date": "2026-12-01T08:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "AI"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/security-bank-ai-agents/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/security-bank-ai-agents/image-1.webp?v=202612010800",
+      "articles/2026/12/security-bank-ai-agents/image-2.webp?v=202612010800",
+      "articles/2026/12/security-bank-ai-agents/image-3.webp?v=202612010800",
+      "articles/2026/12/security-bank-ai-agents/image-4.webp?v=202612010800"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/security-bank-ai-agents/featured.webp?v=202612010800",
+    "imageAlt": "Artificial intelligence circuit board representing banking systems",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/security-bank-ai-agents/",
+    "description": "Security Bank has built 3,100 internal AI agents and trained 1,500 staff, framing automation as a human-led tool for responsive customer banking service.",
+    "bodySha256": "8a252fce51dd99859b111e678a4dcbdf73f12a97f33b9f8313123bd1759f94f2",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "dbp-digital-aid-payments-manila",
     "title": "DBP to Digitize Manila Aid Payments",
     "date": "2026-12-01T06:00:00+08:00",
