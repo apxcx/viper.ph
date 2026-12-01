@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-01/10:00",
+      "idempotency_key": "2026-12-01/10:00",
+      "day": "2026-12-01",
+      "slot": "10:00",
+      "slug": "nvidia-export-controls",
+      "title": "NVIDIA Tightens AI Chip Export Controls",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "International Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "d8812fe92b2ab340d04bc540aee3cc4f9244cc928d32810feb3a8a8dfa89cdb5"
+    },
+    {
       "slot_key": "2026-12-01/08:00",
       "idempotency_key": "2026-12-01/08:00",
       "day": "2026-12-01",
@@ -5283,6 +5299,11 @@
   ],
   "days": {
     "2026-12-01": {
+      "2026-12-01/10:00": {
+        "slug": "nvidia-export-controls",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-01/08:00": {
         "slug": "security-bank-ai-agents",
         "status": "published",
