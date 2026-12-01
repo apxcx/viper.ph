@@ -11,18 +11,18 @@
     "tags": [],
     "imageKey": "articles/2026/12/nvidia-export-controls/featured.webp",
     "imageKeys": [
-      "articles/2026/12/nvidia-export-controls/image-1.webp?v=202612011000",
-      "articles/2026/12/nvidia-export-controls/image-2.webp?v=202612011000",
-      "articles/2026/12/nvidia-export-controls/image-3.webp?v=202612011000",
-      "articles/2026/12/nvidia-export-controls/image-4.webp?v=202612011000"
+      "articles/2026/12/nvidia-export-controls/image-1.webp?v=202612010842",
+      "articles/2026/12/nvidia-export-controls/image-2.webp?v=202612010842",
+      "articles/2026/12/nvidia-export-controls/image-3.webp?v=202612010842",
+      "articles/2026/12/nvidia-export-controls/image-4.webp?v=202612010842"
     ],
-    "image": "https://viper.ph/api/media/articles/2026/12/nvidia-export-controls/featured.webp?v=202612011000",
-    "imageAlt": "AI server hardware and circuit board technology",
+    "image": "https://viper.ph/api/media/articles/2026/12/nvidia-export-controls/featured.webp?v=202612010842",
+    "imageAlt": "NVIDIA headquarters sign at the company campus",
     "imageWidth": 1280,
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/nvidia-export-controls/",
     "description": "NVIDIA is expanding AI-chip export safeguards with fleet tracking, post-shipment checks, worldwide remote-access rules, and new security leadership roles.",
-    "bodySha256": "d8812fe92b2ab340d04bc540aee3cc4f9244cc928d32810feb3a8a8dfa89cdb5",
+    "bodySha256": "95cb0d1076800af1c3070e74d9ed14dac4aa48bdf701f43c5766d94bf79b36dc",
     "publisherStatus": "published",
     "publicationSlot": "10:00"
   },
