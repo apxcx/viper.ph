@@ -6,15 +6,21 @@ import BriefingSidebar from '../components/BriefingSidebar.astro';
 import Footer from '../components/Footer.astro';
 import { manilaDate, postCard, posts } from '../data/posts';
 
+const publicationTimestamp = (post: (typeof posts)[number]) => manilaDate(post.date).getTime();
 const publishedDailyPosts = posts
   .filter((post) => post.publisherStatus === 'published' && !post.categories.includes('Reviews'))
-  .sort((a, b) => manilaDate(b.date).getTime() - manilaDate(a.date).getTime())
-  .map(postCard);
-const leadStories = publishedDailyPosts.slice(0, 3);
+  .sort((a, b) => publicationTimestamp(b) - publicationTimestamp(a) || b.slug.localeCompare(a.slug));
+const newestPublicationDay = publishedDailyPosts[0]?.date.slice(0, 10);
+const newestDayPosts = publishedDailyPosts.filter((post) => post.date.slice(0, 10) === newestPublicationDay);
+const phTechFallbackPosts = publishedDailyPosts.filter((post) => post.categories.includes('PH Tech'));
+const leadPosts = [...newestDayPosts, ...phTechFallbackPosts.filter((post) => !newestDayPosts.includes(post))]
+  .slice(0, 3);
+const leadStories = leadPosts.map(postCard);
 const leadStoryHrefs = new Set(leadStories.map((post) => post.href));
 const latestStories = publishedDailyPosts
-  .filter((post) => !leadStoryHrefs.has(post.href))
+  .filter((post) => !leadStoryHrefs.has(`/${post.slug}/`))
   .slice(0, 4)
+  .map(postCard);
 ---
 
 <BaseLayout>
