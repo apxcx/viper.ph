@@ -6,8 +6,10 @@ import BriefingSidebar from '../components/BriefingSidebar.astro';
 import Footer from '../components/Footer.astro';
 import { manilaDate, postCard, posts } from '../data/posts';
 
-const homepagePosts = posts
-  .filter((post) => post.publisherStatus !== 'draft' && post.categories.includes('PH Tech'))
+const publishedPosts = posts.filter((post) => post.publisherStatus !== 'draft');
+const latestPublishedDate = publishedPosts[0]?.date.slice(0, 10);
+const homepagePosts = publishedPosts
+  .filter((post) => post.date.startsWith(latestPublishedDate ?? '') || post.categories.includes('PH Tech'))
   .sort((a, b) => manilaDate(b.date).getTime() - manilaDate(a.date).getTime())
   .map(postCard);
 const leadStories = homepagePosts.slice(0, 3);
