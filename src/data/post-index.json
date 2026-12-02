@@ -1,5 +1,32 @@
 [
   {
+    "slug": "nvidia-israel-ai-buildout",
+    "title": "NVIDIA Plans 200,000-GPU Israel AI Buildout",
+    "date": "2026-12-02T10:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "International Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/nvidia-israel-ai-buildout/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/nvidia-israel-ai-buildout/image-1.webp?v=202612021000",
+      "articles/2026/12/nvidia-israel-ai-buildout/image-2.webp?v=202612021000",
+      "articles/2026/12/nvidia-israel-ai-buildout/image-3.webp?v=202612021000",
+      "articles/2026/12/nvidia-israel-ai-buildout/image-4.webp?v=202612021000"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/nvidia-israel-ai-buildout/featured.webp?v=202612021000",
+    "imageAlt": "NVIDIA GPU server infrastructure for artificial intelligence",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/nvidia-israel-ai-buildout/",
+    "description": "NVIDIA and four partners plan more than 200,000 Blackwell and Rubin GPUs for Israeli AI factories coming online through 2030, expanding local capacity.",
+    "bodySha256": "70759e18e2aea593ac4ac197107702a7f0262013915e85622c016844c859bc5c",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "crowdstrike-aws-secure-ai",
     "title": "CrowdStrike and AWS Expand AI Security Pact",
     "date": "2026-12-02T08:00:00+08:00",

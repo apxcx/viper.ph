@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-02/10:00",
+      "idempotency_key": "2026-12-02/10:00",
+      "day": "2026-12-02",
+      "slot": "10:00",
+      "slug": "nvidia-israel-ai-buildout",
+      "title": "NVIDIA Plans 200,000-GPU Israel AI Buildout",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "International Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "70759e18e2aea593ac4ac197107702a7f0262013915e85622c016844c859bc5c"
+    },
+    {
       "slot_key": "2026-12-02/08:00",
       "idempotency_key": "2026-12-02/08:00",
       "day": "2026-12-02",
@@ -6947,6 +6963,11 @@
   ],
   "days": {
     "2026-12-02": {
+      "2026-12-02/10:00": {
+        "slug": "nvidia-israel-ai-buildout",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-02/08:00": {
         "slug": "crowdstrike-aws-secure-ai",
         "status": "published",
