@@ -6,13 +6,13 @@ import BriefingSidebar from '../components/BriefingSidebar.astro';
 import Footer from '../components/Footer.astro';
 import { manilaDate, postCard, posts } from '../data/posts';
 
-const publishedPhTechPosts = posts
-  .filter((post) => post.publisherStatus !== 'draft' && post.categories.includes('PH Tech'))
+const publishedDailyPosts = posts
+  .filter((post) => post.publisherStatus === 'published' && !post.categories.includes('Reviews'))
   .sort((a, b) => manilaDate(b.date).getTime() - manilaDate(a.date).getTime())
   .map(postCard);
-const leadStories = publishedPhTechPosts.slice(0, 3);
+const leadStories = publishedDailyPosts.slice(0, 3);
 const leadStoryHrefs = new Set(leadStories.map((post) => post.href));
-const latestStories = publishedPhTechPosts
+const latestStories = publishedDailyPosts
   .filter((post) => !leadStoryHrefs.has(post.href))
   .slice(0, 4)
 ---
