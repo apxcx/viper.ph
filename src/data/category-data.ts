@@ -1,5 +1,5 @@
 import type { Article } from './articles';
-import { posts, postCard } from './posts';
+import { manilaDate, posts, postCard } from './posts';
 
 export type CategoryPage = {
   label: string;
@@ -10,8 +10,8 @@ export type CategoryPage = {
 
 export const CATEGORY_ARCHIVE_PAGE_SIZE = 10;
 
-const archiveTimestamp = (post: (typeof posts)[number]) =>
-  new Date(post.modified ?? post.date).getTime();
+const publicationTimestamp = (post: (typeof posts)[number]) =>
+  manilaDate(post.date).getTime();
 
 const categories = [
   { label: 'PH Tech', slug: 'ph-tech', matches: ['PH Tech', 'Tech News'] },
@@ -32,12 +32,18 @@ const categories = [
 ];
 
 export const categoryPages: CategoryPage[] = categories.map(({ matches, ...category }) => {
-  const matchingPosts = posts.filter((post) => matches.some((label) => post.categories.includes(label)));
+  const matchingPosts = posts.filter((post) =>
+    post.publisherStatus !== 'draft' && matches.some((label) => post.categories.includes(label)),
+  );
   const orderedPosts = category.slug === 'reviews'
-    ? [...matchingPosts].sort((a, b) => archiveTimestamp(b) - archiveTimestamp(a))
+    ? [...matchingPosts].sort((a, b) => publicationTimestamp(b) - publicationTimestamp(a) || b.slug.localeCompare(a.slug))
     : matchingPosts;
   const articles = orderedPosts.map(postCard);
-  return { ...category, topStories: articles.slice(0, 3), moreStories: articles.slice(3) };
+  return {
+    ...category,
+    topStories: category.slug === 'reviews' ? articles.slice(0, 1) : articles.slice(0, 3),
+    moreStories: category.slug === 'reviews' ? articles.slice(1) : articles.slice(3),
+  };
 });
 
 export const categoryPageMap: Record<string, CategoryPage> = Object.fromEntries(
