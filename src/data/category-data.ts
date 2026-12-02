@@ -41,8 +41,8 @@ export const categoryPages: CategoryPage[] = categories.map(({ matches, ...categ
   const articles = orderedPosts.map(postCard);
   return {
     ...category,
-    topStories: category.slug === 'reviews' ? articles.slice(0, 1) : articles.slice(0, 3),
-    moreStories: category.slug === 'reviews' ? articles.slice(1) : articles.slice(3),
+    topStories: articles.slice(0, 3),
+    moreStories: articles.slice(3),
   };
 });
 

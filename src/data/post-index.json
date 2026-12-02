@@ -27,6 +27,31 @@
     "publicationSlot": "10:00"
   },
   {
+    "slug": "anker-solix-c1000-gen-2-review-ultimate-wfh-power-station",
+    "title": "Power Up Anywhere: The Ultimate Anker SOLIX C1000 Gen 2 Review",
+    "date": "2026-12-02T09:00:00+08:00",
+    "modified": null,
+    "author": "The Dig Editorial Team",
+    "categories": [
+      "Reviews"
+    ],
+    "tags": [
+      "desk setup",
+      "power backup",
+      "power station"
+    ],
+    "imageKey": "articles/2026/12/anker-solix-c1000-gen-2-review-ultimate-wfh-power-station/imgi_6_ed85d6727ca6a2a1e623bc9bd5ff8006.jpg_720x720q80.jpg_.webp",
+    "imageKeys": [],
+    "image": "https://viper.ph/media/articles/2026/12/anker-solix-c1000-gen-2-review-ultimate-wfh-power-station/imgi_6_ed85d6727ca6a2a1e623bc9bd5ff8006.jpg_720x720q80.jpg_.webp",
+    "imageAlt": "anker solix",
+    "imageWidth": 720,
+    "imageHeight": 720,
+    "sourceUrl": "https://dig.ph/anker-solix-c1000-gen-2-review-ultimate-wfh-power-station/",
+    "description": "Keep your WFH setup powered through unexpected brownouts with the Anker SOLIX C1000 Gen 2. This portable power station offers a reliable backup solution for Filipino Virtual Assistants, freelancers, and tech enthusiasts who need to keep their laptops, monitors, and essential devices running during power interruptions.",
+    "bodySha256": "7e46fdbca3a7092adabee70d0337f135255de9d995bc90dea8a62ad04d3c54c3",
+    "publisherStatus": "legacy-migrated"
+  },
+  {
     "slug": "crowdstrike-aws-secure-ai",
     "title": "CrowdStrike and AWS Expand AI Security Pact",
     "date": "2026-12-02T08:00:00+08:00",
