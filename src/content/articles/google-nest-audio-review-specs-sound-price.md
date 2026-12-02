@@ -1,7 +1,7 @@
 ---
 title: 'Comprehensive Review: Google Nest Audio Smart Speaker'
 slug: google-nest-audio-review-specs-sound-price
-date: '2026-10-09T00:00:00+08:00'
+date: '2026-10-02T11:34:21+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

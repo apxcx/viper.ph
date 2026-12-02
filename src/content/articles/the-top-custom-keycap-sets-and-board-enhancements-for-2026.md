@@ -1,7 +1,7 @@
 ---
 title: 'Mix and Match: The Top Custom Keycap Sets and Board Enhancements for 2026'
 slug: the-top-custom-keycap-sets-and-board-enhancements-for-2026
-date: '2026-09-11T00:00:00+08:00'
+date: '2026-09-13T18:31:04+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

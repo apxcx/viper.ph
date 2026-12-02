@@ -1,7 +1,7 @@
 ---
 title: 'Level Up Your WFH Setup: The Ultimate OneTwoFit Treadmill Review'
 slug: onetwofit-2-in-1-electric-treadmill-review
-date: '2026-10-29T00:00:00+08:00'
+date: '2026-11-02T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

@@ -1,7 +1,7 @@
 ---
 title: 'Xiaomi Mi Smart LED Desk Lamp Pro Review: Illuminating Your Workspace'
 slug: xiaomi-mi-smart-led-desk-lamp-pro-review
-date: '2026-08-28T00:00:00+08:00'
+date: '2026-08-27T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

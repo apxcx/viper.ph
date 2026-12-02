@@ -1,7 +1,7 @@
 ---
 title: 'Sony WH-XB910N Review: Unleashing Deep Bass and Immersion'
 slug: sony-wh-xb910n-review-unleashing-deep-bass-and-immersion
-date: '2026-08-28T00:00:00+08:00'
+date: '2026-08-29T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

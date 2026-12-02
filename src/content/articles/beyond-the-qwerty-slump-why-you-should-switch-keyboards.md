@@ -1,7 +1,7 @@
 ---
 title: 'Beyond the QWERTY Slump: Why Your Wrists Are Begging You to Switch'
 slug: beyond-the-qwerty-slump-why-you-should-switch-keyboards
-date: '2026-10-12T00:00:00+08:00'
+date: '2026-10-18T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

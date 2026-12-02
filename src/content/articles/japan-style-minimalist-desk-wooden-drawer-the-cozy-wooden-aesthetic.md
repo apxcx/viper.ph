@@ -1,7 +1,7 @@
 ---
 title: 'Japan Style Minimalist Desk Wooden Drawer: The Cozy Wooden Aesthetic'
 slug: japan-style-minimalist-desk-wooden-drawer-the-cozy-wooden-aesthetic
-date: '2026-10-25T00:00:00+08:00'
+date: '2026-10-28T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

@@ -1,7 +1,7 @@
 ---
 title: 'The Editor’s Holy Grail: Audio-Technica ATH-M50xBT2'
 slug: audio-technica-ath-m50xbt2-wireless-headphones-for-vas
-date: '2026-10-09T00:00:00+08:00'
+date: '2026-09-23T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

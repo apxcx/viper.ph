@@ -1,7 +1,7 @@
 ---
 title: 'Elevate Your Content: The Ultimate Guide to the Insta360 Link 2 Pro'
 slug: ultimate-guide-to-the-insta360-link-2-pro
-date: '2026-10-09T00:00:00+08:00'
+date: '2026-10-01T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

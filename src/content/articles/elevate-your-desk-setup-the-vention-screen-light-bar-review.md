@@ -1,7 +1,7 @@
 ---
 title: 'Elevate Your Desk Setup: The Vention Screen Light Bar Review'
 slug: elevate-your-desk-setup-the-vention-screen-light-bar-review
-date: '2026-10-09T00:00:00+08:00'
+date: '2026-09-12T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

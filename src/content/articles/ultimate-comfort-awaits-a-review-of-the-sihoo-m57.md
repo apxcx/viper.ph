@@ -1,7 +1,7 @@
 ---
 title: 'Ultimate Comfort Awaits: A Review of the Sihoo M57'
 slug: ultimate-comfort-awaits-a-review-of-the-sihoo-m57
-date: '2026-08-28T00:00:00+08:00'
+date: '2026-08-24T04:32:53+08:00'
 author: APX
 categories:
 - Reviews

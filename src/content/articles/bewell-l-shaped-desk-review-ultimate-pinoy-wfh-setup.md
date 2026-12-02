@@ -1,7 +1,7 @@
 ---
 title: 'Level Up Your Battlestation: Bewell L-Shaped Computer Table Office Desk Review'
 slug: bewell-l-shaped-desk-review-ultimate-pinoy-wfh-setup
-date: '2026-10-29T00:00:00+08:00'
+date: '2026-11-03T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

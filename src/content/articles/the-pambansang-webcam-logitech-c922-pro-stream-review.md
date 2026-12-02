@@ -1,7 +1,7 @@
 ---
 title: 'The “Pambansang Webcam”: Logitech C922 Pro Stream Review'
 slug: the-pambansang-webcam-logitech-c922-pro-stream-review
-date: '2026-08-28T00:00:00+08:00'
+date: '2026-08-26T10:33:39+08:00'
 author: APX
 categories:
 - Reviews

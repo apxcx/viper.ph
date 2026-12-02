@@ -1,7 +1,7 @@
 ---
 title: 'Ergonomic Footrest DV021: The Best Affordable WFH Leg Relief Upgrade'
 slug: ergonomic-footrest-dv021-the-best-affordable-wfh-leg-relief-upgrade
-date: '2026-11-20T00:00:00+08:00'
+date: '2026-11-25T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

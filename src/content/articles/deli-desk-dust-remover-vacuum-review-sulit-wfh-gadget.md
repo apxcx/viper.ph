@@ -2,7 +2,7 @@
 title: 'Geek Out Your WFH Setup: A Review of the deli | Desk Dust Remover for Eraser
   and Pencil Shavings Desktop Vacuum Cleaner'
 slug: deli-desk-dust-remover-vacuum-review-sulit-wfh-gadget
-date: '2026-11-25T00:00:00+08:00'
+date: '2026-11-16T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

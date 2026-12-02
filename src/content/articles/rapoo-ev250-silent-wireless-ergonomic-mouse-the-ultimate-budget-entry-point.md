@@ -1,7 +1,7 @@
 ---
 title: 'Rapoo EV250 Silent Wireless Ergonomic Mouse: The Ultimate Budget Entry Point'
 slug: rapoo-ev250-silent-wireless-ergonomic-mouse-the-ultimate-budget-entry-point
-date: '2026-10-25T00:00:00+08:00'
+date: '2026-10-27T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

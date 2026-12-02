@@ -1,7 +1,7 @@
 ---
 title: Top 5 Power Backup Stations Every Virtual Assistant Needs in 2026
 slug: top-5-power-backup-stations-every-filipino-va-needs-in-2026
-date: '2026-11-25T00:00:00+08:00'
+date: '2026-11-22T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

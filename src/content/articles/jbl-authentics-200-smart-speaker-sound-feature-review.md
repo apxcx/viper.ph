@@ -1,7 +1,7 @@
 ---
 title: 'JBL Authentics 200 Review: Retro Elegance Meets Cutting-Edge Audio'
 slug: jbl-authentics-200-smart-speaker-sound-feature-review
-date: '2026-09-10T00:00:00+08:00'
+date: '2026-08-31T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

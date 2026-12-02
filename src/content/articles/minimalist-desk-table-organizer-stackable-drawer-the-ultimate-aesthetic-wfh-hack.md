@@ -2,7 +2,7 @@
 title: 'Minimalist Desk Table Organizer Stackable Drawer: The Ultimate Aesthetic WFH
   Hack'
 slug: minimalist-desk-table-organizer-stackable-drawer-the-ultimate-aesthetic-wfh-hack
-date: '2026-10-05T00:00:00+08:00'
+date: '2026-10-10T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

@@ -1,7 +1,7 @@
 ---
 title: 'Fursys T50 Ergonomic Chair Review: Elevate Your Workspace Comfort'
 slug: fursys-t50-ergonomic-chair-review-is-it-worth-buying
-date: '2026-10-19T00:00:00+08:00'
+date: '2026-10-19T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

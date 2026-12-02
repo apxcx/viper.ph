@@ -1,7 +1,7 @@
 ---
 title: 'Face to Screen: How the Modern Web Cam Keeps Remote Work Connected'
 slug: how-the-modern-web-cam-keeps-remote-work-connected
-date: '2026-09-06T00:00:00+08:00'
+date: '2026-09-06T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

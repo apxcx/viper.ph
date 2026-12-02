@@ -2,7 +2,7 @@
 title: 'Comprehensive Review: Expanding Your Workstation Connectivity with the ORICO
   Portable 5GBPS 4-Port USB 3.0 Hub Adapter'
 slug: orico-4-port-usb-3-0-hub-review-specs-speed-price
-date: '2026-10-09T00:00:00+08:00'
+date: '2026-09-14T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

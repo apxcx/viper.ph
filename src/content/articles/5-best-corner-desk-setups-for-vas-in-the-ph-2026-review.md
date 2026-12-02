@@ -1,7 +1,7 @@
 ---
 title: 5 Best L Shaped Corner Desk Setups for VAs Managing Multiple Client Dashboards
 slug: 5-best-corner-desk-setups-for-vas-in-the-ph-2026-review
-date: '2026-10-29T00:00:00+08:00'
+date: '2026-11-08T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

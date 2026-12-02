@@ -2,7 +2,7 @@
 title: 'Elevate Your Workspace: An In-Depth Review of the MUGG Multifunctional Wooden
   Monitor Riser'
 slug: mugg-multifunctional-wooden-monitor-riser-review-guide
-date: '2026-10-09T00:00:00+08:00'
+date: '2026-09-21T09:58:30+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

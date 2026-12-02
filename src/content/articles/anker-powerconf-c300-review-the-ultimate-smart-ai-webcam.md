@@ -1,7 +1,7 @@
 ---
 title: 'Crystal Clear Communication: The Ultimate Anker PowerConf C300 Review'
 slug: anker-powerconf-c300-review-the-ultimate-smart-ai-webcam
-date: '2026-10-19T00:00:00+08:00'
+date: '2026-10-21T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

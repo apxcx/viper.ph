@@ -1,7 +1,7 @@
 ---
 title: 'Ultimate Off-Grid Power: BLUETTI Solar Generator Elite 200 V2 Review'
 slug: bluetti-elite-200-v2-review-ultimate-freelancer-power
-date: '2026-11-06T00:00:00+08:00'
+date: '2026-11-12T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

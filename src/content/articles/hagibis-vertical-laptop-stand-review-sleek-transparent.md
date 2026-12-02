@@ -2,7 +2,7 @@
 title: 'Desk Organization Meets Elegance: A Review of the Hagibis Vertical Laptop
   Stand'
 slug: hagibis-vertical-laptop-stand-review-sleek-transparent
-date: '2026-10-19T00:00:00+08:00'
+date: '2026-10-24T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

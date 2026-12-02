@@ -1,7 +1,7 @@
 ---
 title: 'True Vision Tiltable Foot Rest: The Best Upgrade for Posture and Leg Relief'
 slug: true-vision-tiltable-foot-rest-the-best-upgrade-for-posture-and-leg-relief
-date: '2026-10-28T00:00:00+08:00'
+date: '2026-11-05T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

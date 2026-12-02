@@ -2,7 +2,7 @@
 title: 'Transforming Workspace Clutter: A Review of the HumaneX Under-Desk Cable Management
   Box'
 slug: humanex-under-desk-cable-management-box-review
-date: '2026-10-09T00:00:00+08:00'
+date: '2026-09-28T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

@@ -1,7 +1,7 @@
 ---
 title: 'The Ultimate Upgrade: A Review of the Musso H80 Pro Mesh Office Chair'
 slug: musso-h80-pro-review-the-best-ergonomic-mesh-office-chair
-date: '2026-10-26T00:00:00+08:00'
+date: '2026-10-26T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

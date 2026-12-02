@@ -2,7 +2,7 @@
 title: 'Unleashing Maximum Storage Speeds: A Comprehensive Review of the EAGET SE302N
   M.2 NVMe SSD Enclosure'
 slug: eaget-se302n-m-2-nvme-ssd-enclosure-review-specs
-date: '2026-10-14T00:00:00+08:00'
+date: '2026-10-16T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

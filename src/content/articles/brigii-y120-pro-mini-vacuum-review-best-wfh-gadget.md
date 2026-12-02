@@ -1,7 +1,7 @@
 ---
 title: 'The Ultimate WFH Desk Weapon: Brigii Y120 Pro Mini Vacuum Review'
 slug: brigii-y120-pro-mini-vacuum-review-best-wfh-gadget
-date: '2026-10-29T00:00:00+08:00'
+date: '2026-11-07T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

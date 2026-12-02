@@ -1,7 +1,7 @@
 ---
 title: 'The Ultimate Upgrade: A Deep Dive into the Flexispot OC19 LITE Ergonomic Chair'
 slug: flexispot-oc19-lite-ergonomic-chair-review
-date: '2026-08-28T00:00:00+08:00'
+date: '2026-08-25T04:02:09+08:00'
 author: APX
 categories:
 - Reviews

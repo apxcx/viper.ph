@@ -1,7 +1,7 @@
 ---
 title: 'Beat Sedentary Fatigue: The Best Active Walking Pad Desk Setups for VAs'
 slug: best-active-walking-pad-desk-setups-for-vas
-date: '2026-11-26T00:00:00+08:00'
+date: '2026-11-23T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

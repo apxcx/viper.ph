@@ -2,7 +2,7 @@
 title: 'Taming Tech Clutter: A Comprehensive Review of the Orico 5-Port Smart Desktop
   USB Charging Station'
 slug: orico-5-port-smart-desktop-usb-charging-station-review
-date: '2026-10-09T00:00:00+08:00'
+date: '2026-09-26T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

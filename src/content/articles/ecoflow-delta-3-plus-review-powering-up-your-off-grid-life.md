@@ -1,7 +1,7 @@
 ---
 title: 'EcoFlow Delta 3 Plus Review: The Ultimate Power Solution for Home and Outdoor'
 slug: ecoflow-delta-3-plus-review-powering-up-your-off-grid-life
-date: '2026-11-26T00:00:00+08:00'
+date: '2026-11-27T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

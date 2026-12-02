@@ -1,7 +1,7 @@
 ---
 title: 'Level Up Your Setup: A Comprehensive Review of the Glorious GPBT Aura V2 Keycaps'
 slug: glorious-gpbt-aura-v2-keycaps-review-price-ph
-date: '2026-10-19T00:00:00+08:00'
+date: '2026-10-23T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

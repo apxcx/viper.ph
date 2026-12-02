@@ -1,7 +1,7 @@
 ---
 title: 'The Ultimate WFH Upgrade: Stance Executive Manual Standing Desk V3 Review'
 slug: stance-executive-v3-standing-desk-review-wfh-sulit
-date: '2026-10-09T00:00:00+08:00'
+date: '2026-09-29T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

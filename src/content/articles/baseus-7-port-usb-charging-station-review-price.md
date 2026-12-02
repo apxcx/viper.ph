@@ -1,7 +1,7 @@
 ---
 title: 'Review: Baseus Multi USB Charging Station HUB 7-Port Dock'
 slug: baseus-7-port-usb-charging-station-review-price
-date: '2026-10-12T00:00:00+08:00'
+date: '2026-10-17T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

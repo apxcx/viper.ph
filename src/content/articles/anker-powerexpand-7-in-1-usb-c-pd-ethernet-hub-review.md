@@ -1,7 +1,7 @@
 ---
 title: 'Dongle Life No More: Anker PowerExpand+ 7-in-1 USB-C PD Ethernet Hub Review'
 slug: anker-powerexpand-7-in-1-usb-c-pd-ethernet-hub-review
-date: '2026-10-28T00:00:00+08:00'
+date: '2026-10-30T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

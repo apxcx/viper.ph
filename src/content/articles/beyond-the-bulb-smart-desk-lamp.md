@@ -1,7 +1,7 @@
 ---
 title: 'Beyond the Bulb: The Rise of the Smart Desk Lamp'
 slug: beyond-the-bulb-smart-desk-lamp
-date: '2026-09-16T00:00:00+08:00'
+date: '2026-09-20T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

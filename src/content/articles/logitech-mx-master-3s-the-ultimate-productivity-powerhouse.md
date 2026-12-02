@@ -1,7 +1,7 @@
 ---
 title: 'Logitech MX Master 3S: The Ultimate Productivity Powerhouse'
 slug: logitech-mx-master-3s-the-ultimate-productivity-powerhouse
-date: '2026-10-10T00:00:00+08:00'
+date: '2026-10-12T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

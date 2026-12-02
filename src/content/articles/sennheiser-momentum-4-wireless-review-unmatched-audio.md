@@ -1,7 +1,7 @@
 ---
 title: 'Sennheiser Momentum 4 Wireless Review: The Ultimate Blend of Sound and Stamina'
 slug: sennheiser-momentum-4-wireless-review-unmatched-audio
-date: '2026-10-18T00:00:00+08:00'
+date: '2026-10-20T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

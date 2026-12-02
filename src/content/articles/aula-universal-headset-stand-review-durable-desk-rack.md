@@ -2,7 +2,7 @@
 title: 'Review: Elevating Your Desk Setup with the AULA Universal Headset Stand Desktop
   Metal Rack'
 slug: aula-universal-headset-stand-review-durable-desk-rack
-date: '2026-10-09T00:00:00+08:00'
+date: '2026-10-03T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

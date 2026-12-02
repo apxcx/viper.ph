@@ -1,7 +1,7 @@
 ---
 title: "Delux M618C Wireless Ergonomic Vertical Mouse: The Best RGB Statement Piece"
 slug: "delux-m618c-wireless-ergonomic-vertical-mouse-the-best-rgb-statement-piece"
-date: "2026-11-06T00:00:00+08:00"
+date: "2026-11-09T09:00:00+08:00"
 author: "The Dig Editorial Team"
 categories:
   - "Reviews"

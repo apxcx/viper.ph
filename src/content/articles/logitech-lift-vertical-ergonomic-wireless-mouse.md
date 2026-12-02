@@ -1,7 +1,7 @@
 ---
 title: 'Logitech Lift Review: A Vertical Wireless Mouse for Better Desk Comfort'
 slug: logitech-lift-vertical-ergonomic-wireless-mouse
-date: '2026-10-09T00:00:00+08:00'
+date: '2026-09-17T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

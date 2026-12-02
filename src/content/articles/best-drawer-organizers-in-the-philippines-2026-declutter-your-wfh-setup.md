@@ -1,7 +1,7 @@
 ---
 title: 'Best Drawer Organizers in the Philippines (2026): Declutter Your WFH Setup'
 slug: best-drawer-organizers-in-the-philippines-2026-declutter-your-wfh-setup
-date: '2026-10-09T00:00:00+08:00'
+date: '2026-10-04T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

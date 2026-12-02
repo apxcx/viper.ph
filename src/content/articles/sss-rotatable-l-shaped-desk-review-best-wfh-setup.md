@@ -1,7 +1,7 @@
 ---
 title: 'Level Up Your WFH Battlestation: SSS Rotatable L-Shaped Desk Review'
 slug: sss-rotatable-l-shaped-desk-review-best-wfh-setup
-date: '2026-11-26T00:00:00+08:00'
+date: '2026-11-24T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

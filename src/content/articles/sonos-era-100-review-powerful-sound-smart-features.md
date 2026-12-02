@@ -1,7 +1,7 @@
 ---
 title: 'Elevate Your Listening Experience: A Comprehensive Look at the Sonos Era 100'
 slug: sonos-era-100-review-powerful-sound-smart-features
-date: '2026-10-19T00:00:00+08:00'
+date: '2026-10-22T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

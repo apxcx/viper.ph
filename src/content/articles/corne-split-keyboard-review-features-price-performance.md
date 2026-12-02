@@ -2,7 +2,7 @@
 title: 'Mastering Ergonomics: A Comprehensive Review of the Corne (CRK) Custom Split
   Keyboard'
 slug: corne-split-keyboard-review-features-price-performance
-date: '2026-10-09T00:00:00+08:00'
+date: '2026-09-30T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

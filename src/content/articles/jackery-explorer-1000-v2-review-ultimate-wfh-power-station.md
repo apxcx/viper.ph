@@ -1,7 +1,7 @@
 ---
 title: 'Jackery Explorer 1000 V2 Review: The Ultimate Next-Gen Portable Power Station'
 slug: jackery-explorer-1000-v2-review-ultimate-wfh-power-station
-date: '2026-11-25T00:00:00+08:00'
+date: '2026-11-19T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

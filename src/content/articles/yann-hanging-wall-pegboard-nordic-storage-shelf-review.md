@@ -1,7 +1,7 @@
 ---
 title: 'The Ultimate Guide to Nordic-Inspired Wall Storage: YANN Hanging Wall Pegboard'
 slug: yann-hanging-wall-pegboard-nordic-storage-shelf-review
-date: '2026-11-25T00:00:00+08:00'
+date: '2026-11-20T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

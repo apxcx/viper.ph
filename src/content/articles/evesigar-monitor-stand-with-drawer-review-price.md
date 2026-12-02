@@ -2,7 +2,7 @@
 title: 'Elevate Your Workspace: An In-Depth Review of the Evesigar Height Adjustable
   Monitor Stand'
 slug: evesigar-monitor-stand-with-drawer-review-price
-date: '2026-09-10T00:00:00+08:00'
+date: '2026-09-03T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

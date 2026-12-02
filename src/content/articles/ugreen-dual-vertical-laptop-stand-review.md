@@ -2,7 +2,7 @@
 title: 'Streamline Your Workspace: A Review of the Ugreen Aluminum Vertical Laptop
   Stand'
 slug: ugreen-dual-vertical-laptop-stand-review
-date: '2026-10-09T00:00:00+08:00'
+date: '2026-09-15T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

@@ -1,7 +1,7 @@
 ---
 title: 'A Brilliant Addition to Your Workspace: Xiaomi Mi LED Desk Lamp 1S Review'
 slug: xiaomi-mi-led-desk-lamp-1s-review-smart-sleek
-date: '2026-10-09T00:00:00+08:00'
+date: '2026-09-24T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

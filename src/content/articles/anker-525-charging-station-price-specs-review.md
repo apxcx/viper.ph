@@ -1,7 +1,7 @@
 ---
 title: 'Power Up Your Desk: An In-Depth Review of the Anker 525 Charging Station'
 slug: anker-525-charging-station-price-specs-review
-date: '2026-09-10T00:00:00+08:00'
+date: '2026-09-09T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

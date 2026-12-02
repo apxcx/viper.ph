@@ -1,7 +1,7 @@
 ---
 title: 'Elevate Your Workspace: A Review of the TT Airflex Ergochair'
 slug: elevate-your-workspace-a-review-of-the-tt-airflex-ergochair
-date: '2026-09-10T00:00:00+08:00'
+date: '2026-09-05T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

@@ -1,7 +1,7 @@
 ---
 title: 'Corporate Chic Meets High Fidelity: Stylish Head Phones for the Modern Professional'
 slug: corporate-chic-high-fidelity-head-phones-for-work
-date: '2026-10-05T00:00:00+08:00'
+date: '2026-10-11T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

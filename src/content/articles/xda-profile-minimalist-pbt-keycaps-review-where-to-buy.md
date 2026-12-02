@@ -1,7 +1,7 @@
 ---
 title: 'Soft Aesthetics Meet Durability: A Review of XDA Profile Minimalist PBT Keycaps'
 slug: xda-profile-minimalist-pbt-keycaps-review-where-to-buy
-date: '2026-09-10T00:00:00+08:00'
+date: '2026-09-10T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

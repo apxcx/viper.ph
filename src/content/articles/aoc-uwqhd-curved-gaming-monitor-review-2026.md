@@ -1,7 +1,7 @@
 ---
 title: 'Review: AOC CU34G4H 34″ UWQHD Curved Monitor'
 slug: aoc-uwqhd-curved-gaming-monitor-review-2026
-date: '2026-11-06T00:00:00+08:00'
+date: '2026-11-11T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

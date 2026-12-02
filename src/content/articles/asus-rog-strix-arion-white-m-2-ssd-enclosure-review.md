@@ -2,7 +2,7 @@
 title: 'Level Up Your Portable Storage: An In-Depth Review of the Asus ROG Strix Arion
   M.2 SSD Enclosure White'
 slug: asus-rog-strix-arion-white-m-2-ssd-enclosure-review
-date: '2026-10-09T00:00:00+08:00'
+date: '2026-10-08T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

@@ -1,7 +1,7 @@
 ---
 title: 'Ultimate Ergonomic Typing: A Comprehensive Review of the Feker Alice 80'
 slug: feker-alice-80-ergonomic-keyboard-review
-date: '2026-09-08T00:00:00+08:00'
+date: '2026-09-07T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

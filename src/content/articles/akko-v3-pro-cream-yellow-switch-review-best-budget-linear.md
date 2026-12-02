@@ -2,7 +2,7 @@
 title: 'Elevate Your Typing Experience: A Comprehensive Review of the Akko V3 Pro
   Cream Yellow Switch'
 slug: akko-v3-pro-cream-yellow-switch-review-best-budget-linear
-date: '2026-11-25T00:00:00+08:00'
+date: '2026-11-21T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

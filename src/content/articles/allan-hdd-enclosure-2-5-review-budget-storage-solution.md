@@ -1,7 +1,7 @@
 ---
 title: 'Comprehensive Review: Allan HDD Enclosure 2.5 Enclosure SDD for Portable Storage'
 slug: allan-hdd-enclosure-2-5-review-budget-storage-solution
-date: '2026-11-06T00:00:00+08:00'
+date: '2026-11-14T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

@@ -2,7 +2,7 @@
 title: 'Unleashing Pro-Grade Visuals: A Comprehensive Review of the Razer Kiyo Pro
   Webcam'
 slug: razer-kiyo-pro-review-streaming-webcam-guide
-date: '2026-09-10T00:00:00+08:00'
+date: '2026-09-01T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

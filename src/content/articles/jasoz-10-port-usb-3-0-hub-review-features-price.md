@@ -2,7 +2,7 @@
 title: 'Expanding Your Connectivity: A Comprehensive Review of the Jasoz USB-A 3.0
   Hub 10-Port Docking Station'
 slug: jasoz-10-port-usb-3-0-hub-review-features-price
-date: '2026-10-09T00:00:00+08:00'
+date: '2026-10-07T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

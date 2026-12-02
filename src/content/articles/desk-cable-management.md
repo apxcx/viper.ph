@@ -1,7 +1,7 @@
 ---
 title: 'Taming the Spaghetti Monster: A Guide to Ultimate Cable Management'
 slug: desk-cable-management
-date: '2026-10-26T00:00:00+08:00'
+date: '2026-11-01T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

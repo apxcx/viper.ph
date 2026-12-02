@@ -1,7 +1,7 @@
 ---
 title: 'Review: Elevating Smart Living with the Amazon Echo Dot (5th Gen)'
 slug: amazon-echo-dot-5th-gen-review-sound-features
-date: '2026-10-09T00:00:00+08:00'
+date: '2026-09-11T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

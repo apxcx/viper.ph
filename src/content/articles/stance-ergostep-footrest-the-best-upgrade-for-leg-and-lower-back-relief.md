@@ -1,7 +1,7 @@
 ---
 title: 'Stance ErgoStep Footrest: The Best Upgrade for Leg and Lower Back Relief'
 slug: stance-ergostep-footrest-the-best-upgrade-for-leg-and-lower-back-relief
-date: '2026-10-25T00:00:00+08:00'
+date: '2026-10-31T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

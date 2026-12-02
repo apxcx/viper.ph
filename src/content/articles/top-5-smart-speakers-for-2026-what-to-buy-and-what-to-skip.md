@@ -1,7 +1,7 @@
 ---
 title: 'The Top 5 Smart Speakers for 2026: What to Buy and What to Skip'
 slug: top-5-smart-speakers-for-2026-what-to-buy-and-what-to-skip
-date: '2026-08-28T00:00:00+08:00'
+date: '2026-08-30T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

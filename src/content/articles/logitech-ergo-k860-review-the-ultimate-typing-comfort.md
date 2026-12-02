@@ -1,7 +1,7 @@
 ---
 title: 'Logitech ERGO K860 Review: A True Upgrade for Workplace Comfort'
 slug: logitech-ergo-k860-review-the-ultimate-typing-comfort
-date: '2026-08-28T00:00:00+08:00'
+date: '2026-08-28T09:00:00+08:00'
 author: APX
 categories:
 - Reviews

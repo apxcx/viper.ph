@@ -2,7 +2,7 @@
 title: 'Review: SHANGJIA Powerful Mini Desktop Vacuum Cleaner para sa mga Pinoy WFH
   Setup!'
 slug: shangjia-mini-desktop-vacuum-review-best-wfh-desk-tool
-date: '2026-11-26T00:00:00+08:00'
+date: '2026-11-30T09:00:00+08:00'
 author: The Dig Editorial Team
 categories:
 - Reviews

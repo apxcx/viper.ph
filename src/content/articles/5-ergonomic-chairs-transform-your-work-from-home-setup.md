@@ -1,7 +1,7 @@
 ---
 title: The Top 6 Ergonomic Chairs That Will Transform Your Work-from-Home Setup
 slug: 5-ergonomic-chairs-transform-your-work-from-home-setup
-date: '2026-09-09T00:00:00+08:00'
+date: '2026-09-13T09:00:00+08:00'
 author: Philippe Soriano
 categories:
 - Reviews
