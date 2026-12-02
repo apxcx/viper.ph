@@ -14,7 +14,11 @@ const homepagePosts = publishedPosts
   .map(postCard);
 const leadStories = homepagePosts.slice(0, 3);
 const leadStoryHrefs = new Set(leadStories.map((post) => post.href));
-const latestStories = homepagePosts.filter((post) => !leadStoryHrefs.has(post.href)).slice(0, 4);
+const latestStories = publishedPosts
+  .filter((post) => !leadStoryHrefs.has(postCard(post).href) && post.date.slice(0, 10) < (latestPublishedDate ?? ''))
+  .sort((a, b) => manilaDate(b.date).getTime() - manilaDate(a.date).getTime())
+  .slice(0, 4)
+  .map(postCard);
 ---
 
 <BaseLayout>
