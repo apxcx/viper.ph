@@ -12,11 +12,11 @@ seo_title: 'NVIDIA Israel AI Buildout | Viper'
 seo_description: 'NVIDIA and four partners plan more than 200,000 Blackwell and Rubin GPUs for Israeli AI factories coming online through 2030, expanding local capacity.'
 canonical_url: https://viper.ph/nvidia-israel-ai-buildout/
 featured_image_key: articles/2026/12/nvidia-israel-ai-buildout/featured.webp
-featured_image_url: https://viper.ph/api/media/articles/2026/12/nvidia-israel-ai-buildout/featured.webp?v=202612021000
-featured_image_alt: NVIDIA GPU server infrastructure for artificial intelligence
-featured_image_license: Unsplash License
-featured_image_credit: Unsplash
-featured_image_source_url: https://images.unsplash.com/photo-1518770660439-4636190af475?w=1800&q=90
+featured_image_url: https://viper.ph/api/media/articles/2026/12/nvidia-israel-ai-buildout/featured.webp?v=202612020904
+featured_image_alt: NVIDIA GPU server racks inside an AI data center
+featured_image_license: User-provided image; authorized for publication
+featured_image_credit: Viper.ph provided image
+featured_image_source_url: https://viper.ph/nvidia-israel-ai-buildout/
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
