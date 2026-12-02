@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-02/06:00",
+      "idempotency_key": "2026-12-02/06:00",
+      "day": "2026-12-02",
+      "slot": "06:00",
+      "slug": "amazon-ergo-trainium3sr",
+      "title": "Amazon Unveils Ergo AI Model and Trainium3SR",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "AI"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "1aa73aa6b558af3ae075c24b8d03bf497fb4871d26c5c295d5eefe06936a406a"
+    },
+    {
       "slot_key": "2026-12-01/10:00",
       "idempotency_key": "2026-12-01/10:00",
       "day": "2026-12-01",
@@ -6914,6 +6930,13 @@
     }
   ],
   "days": {
+    "2026-12-02": {
+      "2026-12-02/06:00": {
+        "slug": "amazon-ergo-trainium3sr",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-12-01": {
       "2026-12-01/10:00": {
         "slug": "nvidia-export-controls",

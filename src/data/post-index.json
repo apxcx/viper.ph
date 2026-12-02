@@ -1,5 +1,32 @@
 [
   {
+    "slug": "amazon-ergo-trainium3sr",
+    "title": "Amazon Unveils Ergo AI Model and Trainium3SR",
+    "date": "2026-12-02T06:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "AI"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/amazon-ergo-trainium3sr/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/amazon-ergo-trainium3sr/image-1.webp?v=202612020600",
+      "articles/2026/12/amazon-ergo-trainium3sr/image-2.webp?v=202612020600",
+      "articles/2026/12/amazon-ergo-trainium3sr/image-3.webp?v=202612020600",
+      "articles/2026/12/amazon-ergo-trainium3sr/image-4.webp?v=202612020600"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/amazon-ergo-trainium3sr/featured.webp?v=202612020600",
+    "imageAlt": "Amazon cloud computing infrastructure for AI workloads",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/amazon-ergo-trainium3sr/",
+    "description": "Amazon unveiled the Ergo open-weight AI model and Trainium3SR inference chip, adding tools as it expands its custom AI stack for enterprise cloud users.",
+    "bodySha256": "1aa73aa6b558af3ae075c24b8d03bf497fb4871d26c5c295d5eefe06936a406a",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "nvidia-export-controls",
     "title": "NVIDIA Tightens AI Chip Export Controls",
     "date": "2026-12-01T10:00:00+08:00",
