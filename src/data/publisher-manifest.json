@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-02/08:00",
+      "idempotency_key": "2026-12-02/08:00",
+      "day": "2026-12-02",
+      "slot": "08:00",
+      "slug": "crowdstrike-aws-secure-ai",
+      "title": "CrowdStrike and AWS Expand AI Security Pact",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "International Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "e5878138d6d5942ab3231e361ebd8d26c7be192a658ecc2be2733aab3186764a"
+    },
+    {
       "slot_key": "2026-12-02/06:00",
       "idempotency_key": "2026-12-02/06:00",
       "day": "2026-12-02",
@@ -6931,6 +6947,11 @@
   ],
   "days": {
     "2026-12-02": {
+      "2026-12-02/08:00": {
+        "slug": "crowdstrike-aws-secure-ai",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-02/06:00": {
         "slug": "amazon-ergo-trainium3sr",
         "status": "published",

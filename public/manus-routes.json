@@ -165,6 +165,10 @@
       "title": "International Tech — Page 2 | Viper.ph"
     },
     {
+      "path": "/category/international-tech/page/3/",
+      "title": "International Tech — Page 3 | Viper.ph"
+    },
+    {
       "path": "/category/tech-events/",
       "title": "Tech Events | Viper.ph"
     },
@@ -283,6 +287,10 @@
     {
       "path": "/category/auto/",
       "title": "Auto | Viper.ph"
+    },
+    {
+      "path": "/crowdstrike-aws-secure-ai/",
+      "title": "CrowdStrike and AWS Expand AI Security Pact | Viper.ph"
     },
     {
       "path": "/amazon-ergo-trainium3sr/",
