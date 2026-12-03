@@ -289,12 +289,20 @@
       "title": "Auto | Viper.ph"
     },
     {
+      "path": "/amd-hpe-ai-rack-collaboration/",
+      "title": "AMD and HPE Expand AI Rack Strategy | Viper.ph"
+    },
+    {
       "path": "/philippine-ai-cybersecurity-risks/",
       "title": "Philippine Firms Face Faster AI Cyberattacks | Viper.ph"
     },
     {
       "path": "/nvidia-israel-ai-buildout/",
       "title": "NVIDIA Plans 200,000-GPU Israel AI Buildout | Viper.ph"
+    },
+    {
+      "path": "/anker-solix-c1000-gen-2-review-ultimate-wfh-power-station/",
+      "title": "Power Up Anywhere: The Ultimate Anker SOLIX C1000 Gen 2 Review | Viper.ph"
     },
     {
       "path": "/crowdstrike-aws-secure-ai/",
@@ -309,6 +317,10 @@
       "title": "NVIDIA Tightens AI Chip Export Controls | Viper.ph"
     },
     {
+      "path": "/samsung-34-viewfinity-s6-uwqhd-curved-monitor-review/",
+      "title": "Unlocking Productivity and Immersion: A Comprehensive Review of the Samsung 34″ ViewFinity S6 UWQHD Curved Monitor | Viper.ph"
+    },
+    {
       "path": "/security-bank-ai-agents/",
       "title": "Security Bank Builds 3,100 AI Agents | Viper.ph"
     },
@@ -319,6 +331,10 @@
     {
       "path": "/ai-innovation-security-global-lessons/",
       "title": "AI Leaders Balance Innovation With Security | Viper.ph"
+    },
+    {
+      "path": "/shangjia-mini-desktop-vacuum-review-best-wfh-desk-tool/",
+      "title": "Review: SHANGJIA Powerful Mini Desktop Vacuum Cleaner para sa mga Pinoy WFH Setup! | Viper.ph"
     },
     {
       "path": "/philippine-rice-tech-india-collaboration/",
@@ -333,6 +349,10 @@
       "title": "CHED Sets AI Safeguards for Higher Education | Viper.ph"
     },
     {
+      "path": "/best-ultrawide-monitors-for-vas-juggling-multiple-client/",
+      "title": "5 Best Ultrawide Monitors for VAs Juggling Multiple Client Tabs | Viper.ph"
+    },
+    {
       "path": "/vivo-x500-x-fold6-online-ph/",
       "title": "vivo X500 and X Fold6 Go Online in PH | Viper.ph"
     },
@@ -343,6 +363,10 @@
     {
       "path": "/dost-smart-response-electric-road-train/",
       "title": "DOST Links Smart Response, Electric Road Train | Viper.ph"
+    },
+    {
+      "path": "/new-bee-z1-headphone-stand-review-sleek-durable/",
+      "title": "Streamlining Your Workspace: An In-Depth Review of the New Bee Z1 Aluminium Alloy Headphone Stand Holder | Viper.ph"
     },
     {
       "path": "/deped-laptops-reach-iloilo-teachers/",
@@ -357,6 +381,10 @@
       "title": "Bizmoto, FlashPay Link QR Ph Payments | Viper.ph"
     },
     {
+      "path": "/ecoflow-delta-3-plus-review-powering-up-your-off-grid-life/",
+      "title": "EcoFlow Delta 3 Plus Review: The Ultimate Power Solution for Home and Outdoor | Viper.ph"
+    },
+    {
       "path": "/pldt-ai-in-30-hours-student-challenge/",
       "title": "PLDT Runs 30-Hour AI Student Challenge | Viper.ph"
     },
@@ -369,6 +397,10 @@
       "title": "GCash Opens Temporary Wallets for Tourists | Viper.ph"
     },
     {
+      "path": "/xiaomi-g34wqi-curved-monitor-review-best-ultrawide-pick/",
+      "title": "Level Up Your Battlestation: Why the Xiaomi Curved Gaming Monitor G34WQi is a Total Solid Find for Filipino Freelancers and Gamers | Viper.ph"
+    },
+    {
       "path": "/globe-ncs-enterprise-technology-venture/",
       "title": "Globe Expands Enterprise Tech With NCS | Viper.ph"
     },
@@ -377,40 +409,12 @@
       "title": "PH Telecoms Need AI-Ready Infrastructure | Viper.ph"
     },
     {
-      "path": "/xiaomi-g34wqi-curved-monitor-review-best-ultrawide-pick/",
-      "title": "Level Up Your Battlestation: Why the Xiaomi Curved Gaming Monitor G34WQi is a Total Solid Find for Filipino Freelancers and Gamers | Viper.ph"
-    },
-    {
-      "path": "/sss-rotatable-l-shaped-desk-review-best-wfh-setup/",
-      "title": "Level Up Your WFH Battlestation: SSS Rotatable L-Shaped Desk Review | Viper.ph"
-    },
-    {
-      "path": "/shangjia-mini-desktop-vacuum-review-best-wfh-desk-tool/",
-      "title": "Review: SHANGJIA Powerful Mini Desktop Vacuum Cleaner para sa mga Pinoy WFH Setup! | Viper.ph"
-    },
-    {
-      "path": "/samsung-34-viewfinity-s6-uwqhd-curved-monitor-review/",
-      "title": "Unlocking Productivity and Immersion: A Comprehensive Review of the Samsung 34″ ViewFinity S6 UWQHD Curved Monitor | Viper.ph"
-    },
-    {
-      "path": "/new-bee-z1-headphone-stand-review-sleek-durable/",
-      "title": "Streamlining Your Workspace: An In-Depth Review of the New Bee Z1 Aluminium Alloy Headphone Stand Holder | Viper.ph"
-    },
-    {
-      "path": "/ecoflow-delta-3-plus-review-powering-up-your-off-grid-life/",
-      "title": "EcoFlow Delta 3 Plus Review: The Ultimate Power Solution for Home and Outdoor | Viper.ph"
-    },
-    {
-      "path": "/best-ultrawide-monitors-for-vas-juggling-multiple-client/",
-      "title": "5 Best Ultrawide Monitors for VAs Juggling Multiple Client Tabs | Viper.ph"
-    },
-    {
-      "path": "/best-active-walking-pad-desk-setups-for-vas/",
-      "title": "Beat Sedentary Fatigue: The Best Active Walking Pad Desk Setups for VAs | Viper.ph"
-    },
-    {
       "path": "/ming-yang-wind-energy-hub-philippines/",
       "title": "Ming Yang Eyes Philippine Wind Service Hub | Viper.ph"
+    },
+    {
+      "path": "/ergonomic-footrest-dv021-the-best-affordable-wfh-leg-relief-upgrade/",
+      "title": "Ergonomic Footrest DV021: The Best Affordable WFH Leg Relief Upgrade | Viper.ph"
     },
     {
       "path": "/smart-satellite-connectivity-philippines/",
@@ -421,36 +425,12 @@
       "title": "DOLE Puts Workers at Center of AI Shift | Viper.ph"
     },
     {
-      "path": "/yann-hanging-wall-pegboard-nordic-storage-shelf-review/",
-      "title": "The Ultimate Guide to Nordic-Inspired Wall Storage: YANN Hanging Wall Pegboard | Viper.ph"
-    },
-    {
-      "path": "/vividi-cordless-desktop-vacuum-cleaner-review-sulit-tool/",
-      "title": "The Ultimate Desk Saver: VIVIDI Cordless Desktop Vacuum Cleaner Review | Viper.ph"
-    },
-    {
-      "path": "/top-5-power-backup-stations-every-filipino-va-needs-in-2026/",
-      "title": "Top 5 Power Backup Stations Every Virtual Assistant Needs in 2026 | Viper.ph"
-    },
-    {
-      "path": "/jackery-explorer-1000-v2-review-ultimate-wfh-power-station/",
-      "title": "Jackery Explorer 1000 V2 Review: The Ultimate Next-Gen Portable Power Station | Viper.ph"
-    },
-    {
-      "path": "/deli-desk-dust-remover-vacuum-review-sulit-wfh-gadget/",
-      "title": "Geek Out Your WFH Setup: A Review of the deli | Desk Dust Remover for Eraser and Pencil Shavings Desktop Vacuum Cleaner | Viper.ph"
-    },
-    {
-      "path": "/aoc-u34p2c-34-inch-ultrawide-monitor-review-price/",
-      "title": "Comprehensive Review: Elevating Your Workspace with the AOC U34P2C Ultrawide Monitor | Viper.ph"
-    },
-    {
-      "path": "/akko-v3-pro-cream-yellow-switch-review-best-budget-linear/",
-      "title": "Elevate Your Typing Experience: A Comprehensive Review of the Akko V3 Pro Cream Yellow Switch | Viper.ph"
-    },
-    {
       "path": "/amazon-decart-ai/",
       "title": "Amazon to Buy Decart AI Optimization Tech | Viper.ph"
+    },
+    {
+      "path": "/sss-rotatable-l-shaped-desk-review-best-wfh-setup/",
+      "title": "Level Up Your WFH Battlestation: SSS Rotatable L-Shaped Desk Review | Viper.ph"
     },
     {
       "path": "/shirudo-linux-security/",
@@ -465,6 +445,10 @@
       "title": "US Seeks Pax Silica Fixes Before Deal | Viper.ph"
     },
     {
+      "path": "/best-active-walking-pad-desk-setups-for-vas/",
+      "title": "Beat Sedentary Fatigue: The Best Active Walking Pad Desk Setups for VAs | Viper.ph"
+    },
+    {
       "path": "/dost-technology-el-nino-philippines/",
       "title": "Tech Tools Help PH Farmers Face El Niño | Viper.ph"
     },
@@ -475,6 +459,10 @@
     {
       "path": "/ai-agents-text-message-assistants/",
       "title": "AI Agents Move Into Text Messages | Viper.ph"
+    },
+    {
+      "path": "/top-5-power-backup-stations-every-filipino-va-needs-in-2026/",
+      "title": "Top 5 Power Backup Stations Every Virtual Assistant Needs in 2026 | Viper.ph"
     },
     {
       "path": "/icaur-v23-v27-philippine-launch/",
@@ -489,6 +477,10 @@
       "title": "AI Helps Produce Riemann Proof Claim | Viper.ph"
     },
     {
+      "path": "/akko-v3-pro-cream-yellow-switch-review-best-budget-linear/",
+      "title": "Elevate Your Typing Experience: A Comprehensive Review of the Akko V3 Pro Cream Yellow Switch | Viper.ph"
+    },
+    {
       "path": "/vst-ecs-seagate-storage-philippines/",
       "title": "VST ECS Adds Seagate Storage Lines | Viper.ph"
     },
@@ -501,6 +493,10 @@
       "title": "Anthropic IPO Tests AI Investor Appetite | Viper.ph"
     },
     {
+      "path": "/yann-hanging-wall-pegboard-nordic-storage-shelf-review/",
+      "title": "The Ultimate Guide to Nordic-Inspired Wall Storage: YANN Hanging Wall Pegboard | Viper.ph"
+    },
+    {
       "path": "/philippine-ev-registrations-2025/",
       "title": "PH EV Registrations Near 28,000 in 2025 | Viper.ph"
     },
@@ -509,12 +505,12 @@
       "title": "ASEAN Digital Deal Opens New Markets | Viper.ph"
     },
     {
-      "path": "/ergonomic-footrest-dv021-the-best-affordable-wfh-leg-relief-upgrade/",
-      "title": "Ergonomic Footrest DV021: The Best Affordable WFH Leg Relief Upgrade | Viper.ph"
-    },
-    {
       "path": "/us-firms-disclose-chinese-ai-use/",
       "title": "US Firms May Disclose Chinese AI Use | Viper.ph"
+    },
+    {
+      "path": "/jackery-explorer-1000-v2-review-ultimate-wfh-power-station/",
+      "title": "Jackery Explorer 1000 V2 Review: The Ultimate Next-Gen Portable Power Station | Viper.ph"
     },
     {
       "path": "/asean-space-cooperation-declaration/",
@@ -529,6 +525,10 @@
       "title": "Antalya AI Pledge Targets Greener Computing | Viper.ph"
     },
     {
+      "path": "/aoc-u34p2c-34-inch-ultrawide-monitor-review-price/",
+      "title": "Comprehensive Review: Elevating Your Workspace with the AOC U34P2C Ultrawide Monitor | Viper.ph"
+    },
+    {
       "path": "/mastercard-accept-maya-philippines/",
       "title": "Mastercard Accept Targets Small Sellers | Viper.ph"
     },
@@ -539,6 +539,10 @@
     {
       "path": "/ai-supply-chain-security-allies/",
       "title": "Allies Coordinate AI Supply Chain Security | Viper.ph"
+    },
+    {
+      "path": "/vividi-cordless-desktop-vacuum-cleaner-review-sulit-tool/",
+      "title": "The Ultimate Desk Saver: VIVIDI Cordless Desktop Vacuum Cleaner Review | Viper.ph"
     },
     {
       "path": "/national-id-fintech-links/",
@@ -553,6 +557,10 @@
       "title": "Anthropic Debuts Claude Fable 5.2 | Viper.ph"
     },
     {
+      "path": "/deli-desk-dust-remover-vacuum-review-sulit-wfh-gadget/",
+      "title": "Geek Out Your WFH Setup: A Review of the deli | Desk Dust Remover for Eraser and Pencil Shavings Desktop Vacuum Cleaner | Viper.ph"
+    },
+    {
       "path": "/canada-philippine-data-centers/",
       "title": "Canada Offers to Build PH Data Centers | Viper.ph"
     },
@@ -563,6 +571,10 @@
     {
       "path": "/nvidia-ceo-ai-chip-market/",
       "title": "Nvidia CEO Exit Tests AI Chip Market | Viper.ph"
+    },
+    {
+      "path": "/5-best-desktop-vacuums-for-crumb-free-keyboards-in-2026/",
+      "title": "5 Best Desktop Vacuums for Crumb-Free Keyboards in 2026 | Viper.ph"
     },
     {
       "path": "/singapore-ai-server-case/",
@@ -577,6 +589,10 @@
       "title": "EU Leaders Open First AI Summit | Viper.ph"
     },
     {
+      "path": "/allan-hdd-enclosure-2-5-review-budget-storage-solution/",
+      "title": "Comprehensive Review: Allan HDD Enclosure 2.5 Enclosure SDD for Portable Storage | Viper.ph"
+    },
+    {
       "path": "/deped-133-ict-units-metro-schools/",
       "title": "DepEd Schools Get 133 ICT Units | Viper.ph"
     },
@@ -587,6 +603,10 @@
     {
       "path": "/kia-electrified-lineup-auto-focus/",
       "title": "Kia Shows Electrified Lineup at Auto Focus | Viper.ph"
+    },
+    {
+      "path": "/noblelyn-metal-headphone-stand-review-best-price/",
+      "title": "Ultimate Desktop Setup Upgrade: An In-Depth Review of the NOBLELYN Metal Headphone Stand | Viper.ph"
     },
     {
       "path": "/psa-national-id-fintech-authentication/",
@@ -601,6 +621,10 @@
       "title": "AI Trade Rebound Tests Market Confidence | Viper.ph"
     },
     {
+      "path": "/bluetti-elite-200-v2-review-ultimate-freelancer-power/",
+      "title": "Ultimate Off-Grid Power: BLUETTI Solar Generator Elite 200 V2 Review | Viper.ph"
+    },
+    {
       "path": "/vinfast-vf8-philippines-launch/",
       "title": "VinFast Launches New VF 8 in PH | Viper.ph"
     },
@@ -611,6 +635,10 @@
     {
       "path": "/google-gemini-4-carbon-launch/",
       "title": "Google Launches Gemini 4 Carbon AI Model | Viper.ph"
+    },
+    {
+      "path": "/aoc-uwqhd-curved-gaming-monitor-review-2026/",
+      "title": "Review: AOC CU34G4H 34″ UWQHD Curved Monitor | Viper.ph"
     },
     {
       "path": "/oceanagold-wireless-blasting-philippines/",
@@ -625,6 +653,10 @@
       "title": "AI Pullback Tests Tech Market and Nvidia’s Grip | Viper.ph"
     },
     {
+      "path": "/helloleiboo-2-in-1-keyboard-blower-vacuum-review/",
+      "title": "Game-Changer for WFH Setups: HELLOLEIBOO 2-in-1 Handheld Blower & Vacuum Review | Viper.ph"
+    },
+    {
       "path": "/asus-rog-grand-tech-fair-2026-philippines/",
       "title": "ASUS, ROG Open Nationwide Holiday Tech Fair | Viper.ph"
     },
@@ -635,6 +667,10 @@
     {
       "path": "/us-ai-safety-center-independence/",
       "title": "US AI Safety Center Faces Independence Questions | Viper.ph"
+    },
+    {
+      "path": "/delux-m618c-wireless-ergonomic-vertical-mouse-the-best-rgb-statement-piece/",
+      "title": "Delux M618C Wireless Ergonomic Vertical Mouse: The Best RGB Statement Piece | Viper.ph"
     },
     {
       "path": "/nubia-1111-smartphone-deals-philippines/",
@@ -649,6 +685,10 @@
       "title": "AI Helps Conservation, Adds Climate Costs | Viper.ph"
     },
     {
+      "path": "/5-best-corner-desk-setups-for-vas-in-the-ph-2026-review/",
+      "title": "5 Best L Shaped Corner Desk Setups for VAs Managing Multiple Client Dashboards | Viper.ph"
+    },
+    {
       "path": "/smart-purevoice-ai-calls-philippines/",
       "title": "Smart PureVoice Brings AI to Calls | Viper.ph"
     },
@@ -659,6 +699,10 @@
     {
       "path": "/us-democrats-ai-regulation-bills/",
       "title": "US Democrats Prepare New AI Bills | Viper.ph"
+    },
+    {
+      "path": "/brigii-y120-pro-mini-vacuum-review-best-wfh-gadget/",
+      "title": "The Ultimate WFH Desk Weapon: Brigii Y120 Pro Mini Vacuum Review | Viper.ph"
     },
     {
       "path": "/honor-pad-x7b-philippines-price/",
@@ -673,6 +717,10 @@
       "title": "TECNO Brings PH Stories to Portrait Tech | Viper.ph"
     },
     {
+      "path": "/transparent-drawer-organizer-acrylic-box-the-budget-friendly-drawer-divider/",
+      "title": "Transparent Drawer Organizer Acrylic Box: The Budget-Friendly Drawer Divider | Viper.ph"
+    },
+    {
       "path": "/poco-x8-series-philippines-launch/",
       "title": "POCO X8 Series Lands in PH | Viper.ph"
     },
@@ -681,36 +729,12 @@
       "title": "PH Finalizes Cyber Disruption Playbook | Viper.ph"
     },
     {
-      "path": "/noblelyn-metal-headphone-stand-review-best-price/",
-      "title": "Ultimate Desktop Setup Upgrade: An In-Depth Review of the NOBLELYN Metal Headphone Stand | Viper.ph"
-    },
-    {
-      "path": "/helloleiboo-2-in-1-keyboard-blower-vacuum-review/",
-      "title": "Game-Changer for WFH Setups: HELLOLEIBOO 2-in-1 Handheld Blower & Vacuum Review | Viper.ph"
-    },
-    {
-      "path": "/delux-m618c-wireless-ergonomic-vertical-mouse-the-best-rgb-statement-piece/",
-      "title": "Delux M618C Wireless Ergonomic Vertical Mouse: The Best RGB Statement Piece | Viper.ph"
-    },
-    {
-      "path": "/bluetti-elite-200-v2-review-ultimate-freelancer-power/",
-      "title": "Ultimate Off-Grid Power: BLUETTI Solar Generator Elite 200 V2 Review | Viper.ph"
-    },
-    {
-      "path": "/aoc-uwqhd-curved-gaming-monitor-review-2026/",
-      "title": "Review: AOC CU34G4H 34″ UWQHD Curved Monitor | Viper.ph"
-    },
-    {
-      "path": "/allan-hdd-enclosure-2-5-review-budget-storage-solution/",
-      "title": "Comprehensive Review: Allan HDD Enclosure 2.5 Enclosure SDD for Portable Storage | Viper.ph"
-    },
-    {
-      "path": "/5-best-desktop-vacuums-for-crumb-free-keyboards-in-2026/",
-      "title": "5 Best Desktop Vacuums for Crumb-Free Keyboards in 2026 | Viper.ph"
-    },
-    {
       "path": "/lg-ai-appliances-philippines/",
       "title": "LG Brings AI Appliances to Philippine Homes | Viper.ph"
+    },
+    {
+      "path": "/true-vision-tiltable-foot-rest-the-best-upgrade-for-posture-and-leg-relief/",
+      "title": "True Vision Tiltable Foot Rest: The Best Upgrade for Posture and Leg Relief | Viper.ph"
     },
     {
       "path": "/nokia-2360-flip-philippines/",
@@ -725,6 +749,10 @@
       "title": "Google Expands AI Tools and Android Scam Defenses | Viper.ph"
     },
     {
+      "path": "/ugreen-uno-6-in-1-usb-c-hub-review/",
+      "title": "UGREEN Uno 6-in-1 USB-C Hub: The Ultimate WFH Gear for Pinoy Techies | Viper.ph"
+    },
+    {
       "path": "/marcos-psac-digital-infrastructure/",
       "title": "Marcos Pushes Digital Infrastructure Priorities | Viper.ph"
     },
@@ -735,6 +763,10 @@
     {
       "path": "/gartner-ai-strategy-risk-2026/",
       "title": "Gartner Flags AI Strategy Risk for Firms | Viper.ph"
+    },
+    {
+      "path": "/bewell-l-shaped-desk-review-ultimate-pinoy-wfh-setup/",
+      "title": "Level Up Your Battlestation: Bewell L-Shaped Computer Table Office Desk Review | Viper.ph"
     },
     {
       "path": "/makati-drone-ban-asean-summit/",
@@ -749,6 +781,10 @@
       "title": "AI Data Centers Face Community Pushback | Viper.ph"
     },
     {
+      "path": "/onetwofit-2-in-1-electric-treadmill-review/",
+      "title": "Level Up Your WFH Setup: The Ultimate OneTwoFit Treadmill Review | Viper.ph"
+    },
+    {
       "path": "/chrg-japan-backed-solar-ev-charging-philippines/",
       "title": "Japan Backs Philippine EV Charging Startup | Viper.ph"
     },
@@ -759,6 +795,10 @@
     {
       "path": "/binance-hack-crypto-security-reset/",
       "title": "Binance Hack Pushes Crypto Security Reset | Viper.ph"
+    },
+    {
+      "path": "/desk-cable-management/",
+      "title": "Taming the Spaghetti Monster: A Guide to Ultimate Cable Management | Viper.ph"
     },
     {
       "path": "/ai-giants-shared-scraping-opt-out/",
@@ -773,6 +813,10 @@
       "title": "DOST Tool Maps El Niño Risks for PH | Viper.ph"
     },
     {
+      "path": "/stance-ergostep-footrest-the-best-upgrade-for-leg-and-lower-back-relief/",
+      "title": "Stance ErgoStep Footrest: The Best Upgrade for Leg and Lower Back Relief | Viper.ph"
+    },
+    {
       "path": "/quantum-cybersecurity-philippines/",
       "title": "Quantum Threat Puts Philippine Firms on Notice | Viper.ph"
     },
@@ -783,6 +827,10 @@
     {
       "path": "/philippine-offshore-wind-hub/",
       "title": "Philippines Builds Offshore Wind Hub | Viper.ph"
+    },
+    {
+      "path": "/anker-powerexpand-7-in-1-usb-c-pd-ethernet-hub-review/",
+      "title": "Dongle Life No More: Anker PowerExpand+ 7-in-1 USB-C PD Ethernet Hub Review | Viper.ph"
     },
     {
       "path": "/pagasa-22-radar-weather-network/",
@@ -797,6 +845,10 @@
       "title": "GBF Class Builder Expands STEM Learning | Viper.ph"
     },
     {
+      "path": "/breathable-orthopedic-support-chair-pad-the-best-cool-comfort-upgrade-for-wfh/",
+      "title": "Breathable Orthopedic Support Chair Pad: The Best Cool Comfort Upgrade for WFH | Viper.ph"
+    },
+    {
       "path": "/philippine-ev-summit-15-brands-2026/",
       "title": "Philippine EV Summit Shows 15+ Brands | Viper.ph"
     },
@@ -805,28 +857,12 @@
       "title": "High-Risk Apps Face New Child Safety Burden | Viper.ph"
     },
     {
-      "path": "/ugreen-uno-6-in-1-usb-c-hub-review/",
-      "title": "UGREEN Uno 6-in-1 USB-C Hub: The Ultimate WFH Gear for Pinoy Techies | Viper.ph"
-    },
-    {
-      "path": "/onetwofit-2-in-1-electric-treadmill-review/",
-      "title": "Level Up Your WFH Setup: The Ultimate OneTwoFit Treadmill Review | Viper.ph"
-    },
-    {
-      "path": "/brigii-y120-pro-mini-vacuum-review-best-wfh-gadget/",
-      "title": "The Ultimate WFH Desk Weapon: Brigii Y120 Pro Mini Vacuum Review | Viper.ph"
-    },
-    {
-      "path": "/bewell-l-shaped-desk-review-ultimate-pinoy-wfh-setup/",
-      "title": "Level Up Your Battlestation: Bewell L-Shaped Computer Table Office Desk Review | Viper.ph"
-    },
-    {
-      "path": "/5-best-corner-desk-setups-for-vas-in-the-ph-2026-review/",
-      "title": "5 Best L Shaped Corner Desk Setups for VAs Managing Multiple Client Dashboards | Viper.ph"
-    },
-    {
       "path": "/ai-election-content-philippine-guardrails/",
       "title": "AI Election Content Tests Philippine Guardrails | Viper.ph"
+    },
+    {
+      "path": "/japan-style-minimalist-desk-wooden-drawer-the-cozy-wooden-aesthetic/",
+      "title": "Japan Style Minimalist Desk Wooden Drawer: The Cozy Wooden Aesthetic | Viper.ph"
     },
     {
       "path": "/gcash-ipo-share-price-after-listing/",
@@ -837,20 +873,12 @@
       "title": "Cirtek Sells Semiconductor Unit to Sancode | Viper.ph"
     },
     {
-      "path": "/true-vision-tiltable-foot-rest-the-best-upgrade-for-posture-and-leg-relief/",
-      "title": "True Vision Tiltable Foot Rest: The Best Upgrade for Posture and Leg Relief | Viper.ph"
-    },
-    {
-      "path": "/transparent-drawer-organizer-acrylic-box-the-budget-friendly-drawer-divider/",
-      "title": "Transparent Drawer Organizer Acrylic Box: The Budget-Friendly Drawer Divider | Viper.ph"
-    },
-    {
-      "path": "/anker-powerexpand-7-in-1-usb-c-pd-ethernet-hub-review/",
-      "title": "Dongle Life No More: Anker PowerExpand+ 7-in-1 USB-C PD Ethernet Hub Review | Viper.ph"
-    },
-    {
       "path": "/revolut-digital-bank-license-philippines/",
       "title": "Revolut Weighs Philippine Digital Bank Entry | Viper.ph"
+    },
+    {
+      "path": "/rapoo-ev250-silent-wireless-ergonomic-mouse-the-ultimate-budget-entry-point/",
+      "title": "Rapoo EV250 Silent Wireless Ergonomic Mouse: The Ultimate Budget Entry Point | Viper.ph"
     },
     {
       "path": "/vinfast-online-vehicle-sales-philippines/",
@@ -865,6 +893,10 @@
       "title": "UnionBank to Integrate UnionDigital and UBX | Viper.ph"
     },
     {
+      "path": "/musso-h80-pro-review-the-best-ergonomic-mesh-office-chair/",
+      "title": "The Ultimate Upgrade: A Review of the Musso H80 Pro Mesh Office Chair | Viper.ph"
+    },
+    {
       "path": "/eu-philippines-ai-industry-lab/",
       "title": "EU, Philippines Open AI Industry Lab for MSMEs | Viper.ph"
     },
@@ -873,16 +905,12 @@
       "title": "PhilSA Warns After Long March 8A Launch | Viper.ph"
     },
     {
-      "path": "/musso-h80-pro-review-the-best-ergonomic-mesh-office-chair/",
-      "title": "The Ultimate Upgrade: A Review of the Musso H80 Pro Mesh Office Chair | Viper.ph"
-    },
-    {
-      "path": "/desk-cable-management/",
-      "title": "Taming the Spaghetti Monster: A Guide to Ultimate Cable Management | Viper.ph"
-    },
-    {
       "path": "/uk-commits-800-million-ai-security/",
       "title": "UK Commits $800M to AI Security | Viper.ph"
+    },
+    {
+      "path": "/best-desk-pegboards-maximize-workspace-without-drilling/",
+      "title": "Best Desk Pegboards of 2026: Maximize Your Workspace Without Drilling Walls | Viper.ph"
     },
     {
       "path": "/xiaomi-pop-run-redmi-note-17-battery-event/",
@@ -893,24 +921,12 @@
       "title": "Deepal S07 EV Launches in Philippines | Viper.ph"
     },
     {
-      "path": "/stance-ergostep-footrest-the-best-upgrade-for-leg-and-lower-back-relief/",
-      "title": "Stance ErgoStep Footrest: The Best Upgrade for Leg and Lower Back Relief | Viper.ph"
-    },
-    {
-      "path": "/rapoo-ev250-silent-wireless-ergonomic-mouse-the-ultimate-budget-entry-point/",
-      "title": "Rapoo EV250 Silent Wireless Ergonomic Mouse: The Ultimate Budget Entry Point | Viper.ph"
-    },
-    {
-      "path": "/japan-style-minimalist-desk-wooden-drawer-the-cozy-wooden-aesthetic/",
-      "title": "Japan Style Minimalist Desk Wooden Drawer: The Cozy Wooden Aesthetic | Viper.ph"
-    },
-    {
-      "path": "/breathable-orthopedic-support-chair-pad-the-best-cool-comfort-upgrade-for-wfh/",
-      "title": "Breathable Orthopedic Support Chair Pad: The Best Cool Comfort Upgrade for WFH | Viper.ph"
-    },
-    {
       "path": "/ai-finds-more-software-bugs-shrinking-patch-time/",
       "title": "AI Finds More Bugs, Shrinking Patch Time | Viper.ph"
+    },
+    {
+      "path": "/hagibis-vertical-laptop-stand-review-sleek-transparent/",
+      "title": "Desk Organization Meets Elegance: A Review of the Hagibis Vertical Laptop Stand | Viper.ph"
     },
     {
       "path": "/converge-studios-ai-health-tools/",
@@ -925,6 +941,10 @@
       "title": "BYD Brings EV Experience to Philippine Summit | Viper.ph"
     },
     {
+      "path": "/glorious-gpbt-aura-v2-keycaps-review-price-ph/",
+      "title": "Level Up Your Setup: A Comprehensive Review of the Glorious GPBT Aura V2 Keycaps | Viper.ph"
+    },
+    {
       "path": "/php-flaws-put-government-websites-offline/",
       "title": "PHP Flaws Put Government Websites Offline | Viper.ph"
     },
@@ -935,6 +955,10 @@
     {
       "path": "/eu-eases-2035-car-emissions-target/",
       "title": "EU Eases 2035 Car Emissions Target | Viper.ph"
+    },
+    {
+      "path": "/sonos-era-100-review-powerful-sound-smart-features/",
+      "title": "Elevate Your Listening Experience: A Comprehensive Look at the Sonos Era 100 | Viper.ph"
     },
     {
       "path": "/nvidia-openshell-safe-ai-agent-infrastructure/",
@@ -949,6 +973,10 @@
       "title": "Volkswagen’s Xpeng EV bet struggles in China | Viper.ph"
     },
     {
+      "path": "/anker-powerconf-c300-review-the-ultimate-smart-ai-webcam/",
+      "title": "Crystal Clear Communication: The Ultimate Anker PowerConf C300 Review | Viper.ph"
+    },
+    {
       "path": "/nvidia-modal-vera-processors/",
       "title": "NVIDIA wins Modal processor business for AI agents | Viper.ph"
     },
@@ -959,6 +987,10 @@
     {
       "path": "/europe-ev-sales-jump-september-2026/",
       "title": "Europe’s EV sales jump 70% in September | Viper.ph"
+    },
+    {
+      "path": "/sennheiser-momentum-4-wireless-review-unmatched-audio/",
+      "title": "Sennheiser Momentum 4 Wireless Review: The Ultimate Blend of Sound and Stamina | Viper.ph"
     },
     {
       "path": "/nvidia-104-qubit-quantum-simulation/",
@@ -973,6 +1005,10 @@
       "title": "BYD backs longer zero-tariff EV policy | Viper.ph"
     },
     {
+      "path": "/fursys-t50-ergonomic-chair-review-is-it-worth-buying/",
+      "title": "Fursys T50 Ergonomic Chair Review: Elevate Your Workspace Comfort | Viper.ph"
+    },
+    {
       "path": "/anthropic-public-benefit-fund-shares/",
       "title": "Anthropic commits shares to public-benefit fund | Viper.ph"
     },
@@ -981,32 +1017,12 @@
       "title": "PCG, PSA digitize civil-record checks | Viper.ph"
     },
     {
-      "path": "/sonos-era-100-review-powerful-sound-smart-features/",
-      "title": "Elevate Your Listening Experience: A Comprehensive Look at the Sonos Era 100 | Viper.ph"
-    },
-    {
-      "path": "/hagibis-vertical-laptop-stand-review-sleek-transparent/",
-      "title": "Desk Organization Meets Elegance: A Review of the Hagibis Vertical Laptop Stand | Viper.ph"
-    },
-    {
-      "path": "/glorious-gpbt-aura-v2-keycaps-review-price-ph/",
-      "title": "Level Up Your Setup: A Comprehensive Review of the Glorious GPBT Aura V2 Keycaps | Viper.ph"
-    },
-    {
-      "path": "/fursys-t50-ergonomic-chair-review-is-it-worth-buying/",
-      "title": "Fursys T50 Ergonomic Chair Review: Elevate Your Workspace Comfort | Viper.ph"
-    },
-    {
-      "path": "/best-desk-pegboards-maximize-workspace-without-drilling/",
-      "title": "Best Desk Pegboards of 2026: Maximize Your Workspace Without Drilling Walls | Viper.ph"
-    },
-    {
-      "path": "/anker-powerconf-c300-review-the-ultimate-smart-ai-webcam/",
-      "title": "Crystal Clear Communication: The Ultimate Anker PowerConf C300 Review | Viper.ph"
-    },
-    {
       "path": "/philippine-ev-summit-2026-october-22-24/",
       "title": "Philippine EV Summit set for October 22–24 | Viper.ph"
+    },
+    {
+      "path": "/beyond-the-qwerty-slump-why-you-should-switch-keyboards/",
+      "title": "Beyond the QWERTY Slump: Why Your Wrists Are Begging You to Switch | Viper.ph"
     },
     {
       "path": "/microsoft-windows-hybrid-intelligence-local-ai/",
@@ -1017,12 +1033,12 @@
       "title": "Converge tests a P500 prepaid fiber plan | Viper.ph"
     },
     {
-      "path": "/sennheiser-momentum-4-wireless-review-unmatched-audio/",
-      "title": "Sennheiser Momentum 4 Wireless Review: The Ultimate Blend of Sound and Stamina | Viper.ph"
-    },
-    {
       "path": "/global-ev-sales-fall-september-2026/",
       "title": "Global EV sales dip as regions diverge | Viper.ph"
+    },
+    {
+      "path": "/baseus-7-port-usb-charging-station-review-price/",
+      "title": "Review: Baseus Multi USB Charging Station HUB 7-Port Dock | Viper.ph"
     },
     {
       "path": "/iphone-18-pro-philippines-launch/",
@@ -1037,6 +1053,10 @@
       "title": "EV fleets are growing, but the global shift varies | Viper.ph"
     },
     {
+      "path": "/eaget-se302n-m-2-nvme-ssd-enclosure-review-specs/",
+      "title": "Unleashing Maximum Storage Speeds: A Comprehensive Review of the EAGET SE302N M.2 NVMe SSD Enclosure | Viper.ph"
+    },
+    {
       "path": "/filipinos-top-viber-ai-users/",
       "title": "Filipinos rank among Viber’s top AI users | Viper.ph"
     },
@@ -1047,6 +1067,10 @@
     {
       "path": "/apple-tv-4k-ph-price-a19-chip/",
       "title": "Apple TV 4K heads to PH at P21,990 with A19 chip | Viper.ph"
+    },
+    {
+      "path": "/cross-line-aluminum-vertical-laptop-stand-review/",
+      "title": "Maximizing Desk Space with the CROSS LINE Aluminum Vertical Laptop Stand: A Complete Review | Viper.ph"
     },
     {
       "path": "/readylinks-pitches-lower-disruption-resort-network-upgrades/",
@@ -1061,6 +1085,10 @@
       "title": "Microsoft Scales Its Maia AI Chip Plan | Viper.ph"
     },
     {
+      "path": "/ergonomic-memory-foam-seat-cushion-set-the-best-complete-upgrade-for-wfh-back-relief/",
+      "title": "Ergonomic Memory Foam Seat Cushion Set: The Best Complete Upgrade for WFH Back Relief | Viper.ph"
+    },
+    {
       "path": "/microsoft-details-safer-ai-agent-controls/",
       "title": "Microsoft Details Safer AI Agent Controls | Viper.ph"
     },
@@ -1069,12 +1097,12 @@
       "title": "Aerospace Parts Maker Expands in Batangas | Viper.ph"
     },
     {
-      "path": "/eaget-se302n-m-2-nvme-ssd-enclosure-review-specs/",
-      "title": "Unleashing Maximum Storage Speeds: A Comprehensive Review of the EAGET SE302N M.2 NVMe SSD Enclosure | Viper.ph"
-    },
-    {
       "path": "/chinese-hybrids-face-new-eu-trade-limits/",
       "title": "Chinese Hybrids Face New EU Trade Limits | Viper.ph"
+    },
+    {
+      "path": "/multi-functional-drawer-style-clear-desk-organizer-the-premium-acrylic-showcase/",
+      "title": "Multi-Functional Drawer-style Clear Desk Organizer: The Premium Acrylic Showcase | Viper.ph"
     },
     {
       "path": "/faster-technology-adoption-philippine-business-edge/",
@@ -1089,6 +1117,10 @@
       "title": "Batang Ligtas Act Would Tighten Platform Safety Rules | Viper.ph"
     },
     {
+      "path": "/logitech-mx-master-3s-the-ultimate-productivity-powerhouse/",
+      "title": "Logitech MX Master 3S: The Ultimate Productivity Powerhouse | Viper.ph"
+    },
+    {
       "path": "/globe-cybersecurity-chief-leaves-2027/",
       "title": "Globe Cybersecurity Chief to Leave in 2027 | Viper.ph"
     },
@@ -1097,20 +1129,12 @@
       "title": "Acer Sets ₱1M Predator League PH Qualifier | Viper.ph"
     },
     {
-      "path": "/cross-line-aluminum-vertical-laptop-stand-review/",
-      "title": "Maximizing Desk Space with the CROSS LINE Aluminum Vertical Laptop Stand: A Complete Review | Viper.ph"
-    },
-    {
-      "path": "/beyond-the-qwerty-slump-why-you-should-switch-keyboards/",
-      "title": "Beyond the QWERTY Slump: Why Your Wrists Are Begging You to Switch | Viper.ph"
-    },
-    {
-      "path": "/baseus-7-port-usb-charging-station-review-price/",
-      "title": "Review: Baseus Multi USB Charging Station HUB 7-Port Dock | Viper.ph"
-    },
-    {
       "path": "/europe-outpaces-us-ev-adoption-2026/",
       "title": "Europe Outpaces US in 2026 EV Adoption | Viper.ph"
+    },
+    {
+      "path": "/corporate-chic-high-fidelity-head-phones-for-work/",
+      "title": "Corporate Chic Meets High Fidelity: Stylish Head Phones for the Modern Professional | Viper.ph"
     },
     {
       "path": "/digital-wallets-lead-philippine-scam-payments/",
@@ -1125,6 +1149,10 @@
       "title": "AI Biology Race Faces a Data Bottleneck | Viper.ph"
     },
     {
+      "path": "/minimalist-desk-table-organizer-stackable-drawer-the-ultimate-aesthetic-wfh-hack/",
+      "title": "Minimalist Desk Table Organizer Stackable Drawer: The Ultimate Aesthetic WFH Hack | Viper.ph"
+    },
+    {
       "path": "/get-targets-more-electric-buses-philippines/",
       "title": "GET Targets More Electric Buses in Philippines | Viper.ph"
     },
@@ -1133,20 +1161,12 @@
       "title": "DTI Trustmark Helps Filipino Online Buyers | Viper.ph"
     },
     {
-      "path": "/multi-functional-drawer-style-clear-desk-organizer-the-premium-acrylic-showcase/",
-      "title": "Multi-Functional Drawer-style Clear Desk Organizer: The Premium Acrylic Showcase | Viper.ph"
-    },
-    {
-      "path": "/logitech-mx-master-3s-the-ultimate-productivity-powerhouse/",
-      "title": "Logitech MX Master 3S: The Ultimate Productivity Powerhouse | Viper.ph"
-    },
-    {
-      "path": "/ergonomic-memory-foam-seat-cushion-set-the-best-complete-upgrade-for-wfh-back-relief/",
-      "title": "Ergonomic Memory Foam Seat Cushion Set: The Best Complete Upgrade for WFH Back Relief | Viper.ph"
-    },
-    {
       "path": "/oppo-find-x10-global-launch-october-21/",
       "title": "OPPO Find X10 Global Launch Set for Oct. 21 | Viper.ph"
+    },
+    {
+      "path": "/aula-crystal-jelly-translucent-keycaps-review-specs/",
+      "title": "Typing Nirvana: Why AULA Crystal Jelly Translucent Keycaps Transform Your Desktop Setup | Viper.ph"
     },
     {
       "path": "/tonik-adds-load-game-credits/",
@@ -1157,112 +1177,12 @@
       "title": "Globe Network Hits 2026 High in August | Viper.ph"
     },
     {
-      "path": "/ziinlife-pegboard-wall-organizer-review-guide/",
-      "title": "Maximizing Your Space: An In-Depth Review of the Ziinlife Pegboard Wall Organizer | Viper.ph"
-    },
-    {
-      "path": "/xiaomi-mi-led-desk-lamp-1s-review-smart-sleek/",
-      "title": "A Brilliant Addition to Your Workspace: Xiaomi Mi LED Desk Lamp 1S Review | Viper.ph"
-    },
-    {
-      "path": "/ultimate-guide-to-the-insta360-link-2-pro/",
-      "title": "Elevate Your Content: The Ultimate Guide to the Insta360 Link 2 Pro | Viper.ph"
-    },
-    {
-      "path": "/ugreen-multi-mode-vertical-mouse-the-best-value-ergonomic-pick/",
-      "title": "Ugreen Multi-mode Vertical Mouse: The #1 Best Value Ergonomic Pick | Viper.ph"
-    },
-    {
-      "path": "/ugreen-dual-vertical-laptop-stand-review/",
-      "title": "Streamline Your Workspace: A Review of the Ugreen Aluminum Vertical Laptop Stand | Viper.ph"
-    },
-    {
-      "path": "/tri-town-vertical-laptop-stand-review-best-pvc-stand/",
-      "title": "Maximizing Your Workspace Efficiency with the Tri-Town Stand | Viper.ph"
-    },
-    {
-      "path": "/synboard-pegboard-noir-set-review-no-drill-wall-storage/",
-      "title": "Elevate Your Workspace: A Review of the SYNBOARD Pegboard NOIR Set | Viper.ph"
-    },
-    {
-      "path": "/stance-executive-v3-standing-desk-review-wfh-sulit/",
-      "title": "The Ultimate WFH Upgrade: Stance Executive Manual Standing Desk V3 Review | Viper.ph"
-    },
-    {
-      "path": "/someday-8-piece-drawer-organizer-review/",
-      "title": "Someday 8-Piece Drawer Organizer Review: Turn Drawer Chaos Into Order | Viper.ph"
-    },
-    {
-      "path": "/orico-5-port-smart-desktop-usb-charging-station-review/",
-      "title": "Taming Tech Clutter: A Comprehensive Review of the Orico 5-Port Smart Desktop USB Charging Station | Viper.ph"
-    },
-    {
-      "path": "/orico-4-port-usb-3-0-hub-review-specs-speed-price/",
-      "title": "Comprehensive Review: Expanding Your Workstation Connectivity with the ORICO Portable 5GBPS 4-Port USB 3.0 Hub Adapter | Viper.ph"
-    },
-    {
-      "path": "/mugg-multifunctional-wooden-monitor-riser-review-guide/",
-      "title": "Elevate Your Workspace: An In-Depth Review of the MUGG Multifunctional Wooden Monitor Riser | Viper.ph"
-    },
-    {
-      "path": "/logitech-lift-vertical-ergonomic-wireless-mouse/",
-      "title": "Logitech Lift Review: A Vertical Wireless Mouse for Better Desk Comfort | Viper.ph"
-    },
-    {
-      "path": "/jasoz-10-port-usb-3-0-hub-review-features-price/",
-      "title": "Expanding Your Connectivity: A Comprehensive Review of the Jasoz USB-A 3.0 Hub 10-Port Docking Station | Viper.ph"
-    },
-    {
-      "path": "/humanex-under-desk-cable-management-box-review/",
-      "title": "Transforming Workspace Clutter: A Review of the HumaneX Under-Desk Cable Management Box | Viper.ph"
-    },
-    {
-      "path": "/hetee-reusable-pegboard-organizer-review-guide/",
-      "title": "Transforming Your Space: A Comprehensive Review of the HETEE Reusable Pegboard Wall Organizer Kit | Viper.ph"
-    },
-    {
-      "path": "/google-nest-audio-review-specs-sound-price/",
-      "title": "Comprehensive Review: Google Nest Audio Smart Speaker | Viper.ph"
-    },
-    {
-      "path": "/elevate-your-desk-setup-the-vention-screen-light-bar-review/",
-      "title": "Elevate Your Desk Setup: The Vention Screen Light Bar Review | Viper.ph"
-    },
-    {
-      "path": "/corne-split-keyboard-review-features-price-performance/",
-      "title": "Mastering Ergonomics: A Comprehensive Review of the Corne (CRK) Custom Split Keyboard | Viper.ph"
-    },
-    {
-      "path": "/best-drawer-organizers-in-the-philippines-2026-declutter-your-wfh-setup/",
-      "title": "Best Drawer Organizers in the Philippines (2026): Declutter Your WFH Setup | Viper.ph"
-    },
-    {
-      "path": "/baseus-peas-cable-clip-review-best-desk-organizer/",
-      "title": "Baseus Peas Cable Clip Review: The Ultimate Desk Organization Solution | Viper.ph"
-    },
-    {
-      "path": "/aula-universal-headset-stand-review-durable-desk-rack/",
-      "title": "Review: Elevating Your Desk Setup with the AULA Universal Headset Stand Desktop Metal Rack | Viper.ph"
-    },
-    {
-      "path": "/aula-crystal-jelly-translucent-keycaps-review-specs/",
-      "title": "Typing Nirvana: Why AULA Crystal Jelly Translucent Keycaps Transform Your Desktop Setup | Viper.ph"
-    },
-    {
-      "path": "/audio-technica-ath-m50xbt2-wireless-headphones-for-vas/",
-      "title": "The Editor’s Holy Grail: Audio-Technica ATH-M50xBT2 | Viper.ph"
+      "path": "/philippine-schools-structure-ai-use/",
+      "title": "Philippine Schools Urged to Structure AI Use | Viper.ph"
     },
     {
       "path": "/asus-rog-strix-arion-white-m-2-ssd-enclosure-review/",
       "title": "Level Up Your Portable Storage: An In-Depth Review of the Asus ROG Strix Arion M.2 SSD Enclosure White | Viper.ph"
-    },
-    {
-      "path": "/amazon-echo-dot-5th-gen-review-sound-features/",
-      "title": "Review: Elevating Smart Living with the Amazon Echo Dot (5th Gen) | Viper.ph"
-    },
-    {
-      "path": "/philippine-schools-structure-ai-use/",
-      "title": "Philippine Schools Urged to Structure AI Use | Viper.ph"
     },
     {
       "path": "/philippines-records-31-ransomware-claims/",
@@ -1277,6 +1197,10 @@
       "title": "BYD Opens First Southeast Asia EV Plant | Viper.ph"
     },
     {
+      "path": "/jasoz-10-port-usb-3-0-hub-review-features-price/",
+      "title": "Expanding Your Connectivity: A Comprehensive Review of the Jasoz USB-A 3.0 Hub 10-Port Docking Station | Viper.ph"
+    },
+    {
       "path": "/revolut-eyes-philippine-digital-bank-entry/",
       "title": "Revolut Eyes Philippine Digital Bank Entry | Viper.ph"
     },
@@ -1287,6 +1211,10 @@
     {
       "path": "/globe-seeks-role-pax-silica-hub/",
       "title": "Globe Seeks Role in Pax Silica Hub | Viper.ph"
+    },
+    {
+      "path": "/tri-town-vertical-laptop-stand-review-best-pvc-stand/",
+      "title": "Maximizing Your Workspace Efficiency with the Tri-Town Stand | Viper.ph"
     },
     {
       "path": "/philippines-innovation-ranking-slips-52nd-2026/",
@@ -1301,6 +1229,10 @@
       "title": "Google Begins Gemini Skills Workspace Rollout | Viper.ph"
     },
     {
+      "path": "/ziinlife-pegboard-wall-organizer-review-guide/",
+      "title": "Maximizing Your Space: An In-Depth Review of the Ziinlife Pegboard Wall Organizer | Viper.ph"
+    },
+    {
       "path": "/sec-seeks-p120m-broker-dealer-capital-floor/",
       "title": "SEC Seeks ₱120M Broker-Dealer Capital Floor | Viper.ph"
     },
@@ -1309,16 +1241,12 @@
       "title": "Globe Expands Starlink Roaming to Japan | Viper.ph"
     },
     {
-      "path": "/minimalist-desk-table-organizer-stackable-drawer-the-ultimate-aesthetic-wfh-hack/",
-      "title": "Minimalist Desk Table Organizer Stackable Drawer: The Ultimate Aesthetic WFH Hack | Viper.ph"
-    },
-    {
-      "path": "/corporate-chic-high-fidelity-head-phones-for-work/",
-      "title": "Corporate Chic Meets High Fidelity: Stylish Head Phones for the Modern Professional | Viper.ph"
-    },
-    {
       "path": "/apple-plans-stricter-mac-ai-access-controls/",
       "title": "Apple Plans Stricter Mac AI Access Controls | Viper.ph"
+    },
+    {
+      "path": "/best-drawer-organizers-in-the-philippines-2026-declutter-your-wfh-setup/",
+      "title": "Best Drawer Organizers in the Philippines (2026): Declutter Your WFH Setup | Viper.ph"
     },
     {
       "path": "/converge-tiktok-shop-launch-sellerplus/",
@@ -1333,12 +1261,20 @@
       "title": "Microsoft Ships Five Windows 11 Preview Builds | Viper.ph"
     },
     {
+      "path": "/aula-universal-headset-stand-review-durable-desk-rack/",
+      "title": "Review: Elevating Your Desk Setup with the AULA Universal Headset Stand Desktop Metal Rack | Viper.ph"
+    },
+    {
       "path": "/mynt-sets-gcash-ipo-price-p660/",
       "title": "Mynt Sets GCash IPO Price at ₱6.60 | Viper.ph"
     },
     {
       "path": "/dict-probes-philippine-submarine-cable-disruption/",
       "title": "DICT Probes Philippine Submarine-Cable Disruption | Viper.ph"
+    },
+    {
+      "path": "/google-nest-audio-review-specs-sound-price/",
+      "title": "Comprehensive Review: Google Nest Audio Smart Speaker | Viper.ph"
     },
     {
       "path": "/ibm-bob-self-hosted-ai-coding-agent/",
@@ -1357,6 +1293,10 @@
       "title": "America.gov Brings AI to U.S. Services | Viper.ph"
     },
     {
+      "path": "/ultimate-guide-to-the-insta360-link-2-pro/",
+      "title": "Elevate Your Content: The Ultimate Guide to the Insta360 Link 2 Pro | Viper.ph"
+    },
+    {
       "path": "/maybank-ph-drops-dragonpay-option/",
       "title": "Maybank PH Drops Dragonpay Option | Viper.ph"
     },
@@ -1367,6 +1307,10 @@
     {
       "path": "/evgo-750kw-fast-charging-system-2027-preview/",
       "title": "EVgo Previews 750-kW Charging for 2027 | Viper.ph"
+    },
+    {
+      "path": "/corne-split-keyboard-review-features-price-performance/",
+      "title": "Mastering Ergonomics: A Comprehensive Review of the Corne (CRK) Custom Split Keyboard | Viper.ph"
     },
     {
       "path": "/gcash-us-bank-ewallet-international-transfers/",
@@ -1381,6 +1325,10 @@
       "title": "NVIDIA Opens New Safety Stack for AI Agents | Viper.ph"
     },
     {
+      "path": "/stance-executive-v3-standing-desk-review-wfh-sulit/",
+      "title": "The Ultimate WFH Upgrade: Stance Executive Manual Standing Desk V3 Review | Viper.ph"
+    },
+    {
       "path": "/amlc-banks-ai-financial-crime-controls/",
       "title": "AMLC Raises the Bar for Banking AI | Viper.ph"
     },
@@ -1391,6 +1339,10 @@
     {
       "path": "/starship-flight-14-first-orbital-test-philippines/",
       "title": "Starship Flight 14 First Orbital Test | Viper.ph"
+    },
+    {
+      "path": "/humanex-under-desk-cable-management-box-review/",
+      "title": "Transforming Workspace Clutter: A Review of the HumaneX Under-Desk Cable Management Box | Viper.ph"
     },
     {
       "path": "/al-amanah-plans-lgu-financing-2027/",
@@ -1405,6 +1357,10 @@
       "title": "PhilSA Trains for 2027 Rocket Test in Cagayan | Viper.ph"
     },
     {
+      "path": "/top-5-best-external-ssd-enclosures-for-freelancers-in-2026/",
+      "title": "Top 5 Best External SSD Enclosures for Lightning-Fast Storage in 2026 | Viper.ph"
+    },
+    {
       "path": "/bir-dec-31-e-invoicing-deadline-e-commerce/",
       "title": "BIR Sets Dec. 31 E-Invoicing Deadline for E-Commerce | Viper.ph"
     },
@@ -1415,6 +1371,10 @@
     {
       "path": "/kia-ev3-philippines-launch/",
       "title": "Kia EV3 Officially Launches in PH | Viper.ph"
+    },
+    {
+      "path": "/orico-5-port-smart-desktop-usb-charging-station-review/",
+      "title": "Taming Tech Clutter: A Comprehensive Review of the Orico 5-Port Smart Desktop USB Charging Station | Viper.ph"
     },
     {
       "path": "/landbank-india-payment-links/",
@@ -1429,6 +1389,10 @@
       "title": "XPeng Brings X9, L03 to Philippine Debut | Viper.ph"
     },
     {
+      "path": "/ugreen-multi-mode-vertical-mouse-the-best-value-ergonomic-pick/",
+      "title": "Ugreen Multi-mode Vertical Mouse: The #1 Best Value Ergonomic Pick | Viper.ph"
+    },
+    {
       "path": "/gcash-ipo-20-plus-cornerstone-investors/",
       "title": "GCash IPO Draws 20+ Cornerstone Investors | Viper.ph"
     },
@@ -1439,6 +1403,10 @@
     {
       "path": "/ai-leaders-warn-un-runaway-risks/",
       "title": "AI Leaders Warn UN of Runaway Risks | Viper.ph"
+    },
+    {
+      "path": "/xiaomi-mi-led-desk-lamp-1s-review-smart-sleek/",
+      "title": "A Brilliant Addition to Your Workspace: Xiaomi Mi LED Desk Lamp 1S Review | Viper.ph"
     },
     {
       "path": "/bsp-circular-1240-digital-centric-bank-capital-floor/",
@@ -1453,6 +1421,10 @@
       "title": "CICC Warns Reddit, Discord of Possible PH Ban | Viper.ph"
     },
     {
+      "path": "/audio-technica-ath-m50xbt2-wireless-headphones-for-vas/",
+      "title": "The Editor’s Holy Grail: Audio-Technica ATH-M50xBT2 | Viper.ph"
+    },
+    {
       "path": "/denr-launches-pinoy-biotech-hub/",
       "title": "DENR Launches Pinoy Biotech Hub | Viper.ph"
     },
@@ -1463,6 +1435,10 @@
     {
       "path": "/googlebook-preorders-899-android-gemini/",
       "title": "Googlebook Preorders Open at $899 | Viper.ph"
+    },
+    {
+      "path": "/hetee-reusable-pegboard-organizer-review-guide/",
+      "title": "Transforming Your Space: A Comprehensive Review of the HETEE Reusable Pegboard Wall Organizer Kit | Viper.ph"
     },
     {
       "path": "/ltfrb-less-offline-security-breach/",
@@ -1477,6 +1453,14 @@
       "title": "AI Firms Face Lawsuit Over Alleged Slowdown Deal | Viper.ph"
     },
     {
+      "path": "/mugg-multifunctional-wooden-monitor-riser-review-guide/",
+      "title": "Elevate Your Workspace: An In-Depth Review of the MUGG Multifunctional Wooden Monitor Riser | Viper.ph"
+    },
+    {
+      "path": "/baseus-peas-cable-clip-review-best-desk-organizer/",
+      "title": "Baseus Peas Cable Clip Review: The Ultimate Desk Organization Solution | Viper.ph"
+    },
+    {
       "path": "/cicc-dark-web-explained-philippines/",
       "title": "What Is the Dark Web? CICC Explains | Viper.ph"
     },
@@ -1485,12 +1469,12 @@
       "title": "Pax Silica Hub Puts Aeta Land in Limbo | Viper.ph"
     },
     {
-      "path": "/top-5-best-external-ssd-enclosures-for-freelancers-in-2026/",
-      "title": "Top 5 Best External SSD Enclosures for Lightning-Fast Storage in 2026 | Viper.ph"
-    },
-    {
       "path": "/worldskills-shanghai-app-guide/",
       "title": "WorldSkills Shanghai App Guide Goes Live | Viper.ph"
+    },
+    {
+      "path": "/beyond-the-bulb-smart-desk-lamp/",
+      "title": "Beyond the Bulb: The Rise of the Smart Desk Lamp | Viper.ph"
     },
     {
       "path": "/green-sm-six-seat-ev-taxi-indonesia/",
@@ -1517,6 +1501,10 @@
       "title": "Israel Offers PH Cybersecurity and AI Expertise | Viper.ph"
     },
     {
+      "path": "/someday-8-piece-drawer-organizer-review/",
+      "title": "Someday 8-Piece Drawer Organizer Review: Turn Drawer Chaos Into Order | Viper.ph"
+    },
+    {
       "path": "/bcremit-billion-remittances-sme-payments/",
       "title": "BCRemit Eyes SME Payments After $1B Milestone | Viper.ph"
     },
@@ -1527,6 +1515,10 @@
     {
       "path": "/smart-home-wifi-sim-99-philippines/",
       "title": "Smart Home WiFi SIM 99 Offers 2GB for ₱99 | Viper.ph"
+    },
+    {
+      "path": "/logitech-lift-vertical-ergonomic-wireless-mouse/",
+      "title": "Logitech Lift Review: A Vertical Wireless Mouse for Better Desk Comfort | Viper.ph"
     },
     {
       "path": "/redmi-note-17-philippines/",
@@ -1541,6 +1533,10 @@
       "title": "HP Unveils ZBook Ultra G3a for Local AI | Viper.ph"
     },
     {
+      "path": "/synboard-pegboard-noir-set-review-no-drill-wall-storage/",
+      "title": "Elevate Your Workspace: A Review of the SYNBOARD Pegboard NOIR Set | Viper.ph"
+    },
+    {
       "path": "/dost-showcase-tech-solutions-2026-nstw/",
       "title": "DOST to Showcase Tech Solutions at 2026 NSTW | Viper.ph"
     },
@@ -1549,12 +1545,12 @@
       "title": "Indian Tech Firms Eye PH Expansion | Viper.ph"
     },
     {
-      "path": "/beyond-the-bulb-smart-desk-lamp/",
-      "title": "Beyond the Bulb: The Rise of the Smart Desk Lamp | Viper.ph"
-    },
-    {
       "path": "/anthropic-ai-misuse-report-september-2026/",
       "title": "Anthropic Details Growing AI Misuse Threats | Viper.ph"
+    },
+    {
+      "path": "/ugreen-dual-vertical-laptop-stand-review/",
+      "title": "Streamline Your Workspace: A Review of the Ugreen Aluminum Vertical Laptop Stand | Viper.ph"
     },
     {
       "path": "/philippines-ai-infrastructure-masterplan-2026/",
@@ -1569,6 +1565,10 @@
       "title": "LTO Ends Stradcom Computer Fees | Viper.ph"
     },
     {
+      "path": "/orico-4-port-usb-3-0-hub-review-specs-speed-price/",
+      "title": "Comprehensive Review: Expanding Your Workstation Connectivity with the ORICO Portable 5GBPS 4-Port USB 3.0 Hub Adapter | Viper.ph"
+    },
+    {
       "path": "/globe-gday-promo-gfiber-500-off/",
       "title": "Globe GDay Promo Offers ₱500 Off GFiber | Viper.ph"
     },
@@ -1577,8 +1577,16 @@
       "title": "Indian Firms Expand PH Digital Infrastructure | Viper.ph"
     },
     {
+      "path": "/the-top-custom-keycap-sets-and-board-enhancements-for-2026/",
+      "title": "Mix and Match: The Top Custom Keycap Sets and Board Enhancements for 2026 | Viper.ph"
+    },
+    {
       "path": "/tp-philippines-expands-ai-training-job-applicants/",
       "title": "TP Philippines Expands AI Training for Jobs | Viper.ph"
+    },
+    {
+      "path": "/5-ergonomic-chairs-transform-your-work-from-home-setup/",
+      "title": "The Top 6 Ergonomic Chairs That Will Transform Your Work-from-Home Setup | Viper.ph"
     },
     {
       "path": "/philippines-40000-free-public-internet-sites-2027/",
@@ -1593,6 +1601,10 @@
       "title": "NVIDIA Teaches Robots New Tasks From One Video | Viper.ph"
     },
     {
+      "path": "/elevate-your-desk-setup-the-vention-screen-light-bar-review/",
+      "title": "Elevate Your Desk Setup: The Vention Screen Light Bar Review | Viper.ph"
+    },
+    {
       "path": "/eu-spain-join-luzon-economic-corridor/",
       "title": "EU, Spain Join Luzon Economic Corridor | Viper.ph"
     },
@@ -1605,6 +1617,10 @@
       "title": "Apple Watch Series 12 Adds Health Sensing | Viper.ph"
     },
     {
+      "path": "/amazon-echo-dot-5th-gen-review-sound-features/",
+      "title": "Review: Elevating Smart Living with the Amazon Echo Dot (5th Gen) | Viper.ph"
+    },
+    {
       "path": "/capcut-660-million-users-capcut-world-2026/",
       "title": "CapCut Passes 660 Million Users | Viper.ph"
     },
@@ -1613,12 +1629,12 @@
       "title": "Pleased.com Opens Philippine Headquarters | Viper.ph"
     },
     {
-      "path": "/the-top-custom-keycap-sets-and-board-enhancements-for-2026/",
-      "title": "Mix and Match: The Top Custom Keycap Sets and Board Enhancements for 2026 | Viper.ph"
-    },
-    {
       "path": "/whoscall-anti-scam-business-alliance-philippines/",
       "title": "Whoscall Builds Anti-Scam Business Alliance | Viper.ph"
+    },
+    {
+      "path": "/xda-profile-minimalist-pbt-keycaps-review-where-to-buy/",
+      "title": "Soft Aesthetics Meet Durability: A Review of XDA Profile Minimalist PBT Keycaps | Viper.ph"
     },
     {
       "path": "/tm-25th-anniversary-rewards-promos/",
@@ -1629,44 +1645,12 @@
       "title": "Apple Unveils Foldable iPhone Duo | Viper.ph"
     },
     {
-      "path": "/xda-profile-minimalist-pbt-keycaps-review-where-to-buy/",
-      "title": "Soft Aesthetics Meet Durability: A Review of XDA Profile Minimalist PBT Keycaps | Viper.ph"
-    },
-    {
-      "path": "/ugreen-7clips-cable-organizer-silicone-usb-cable-winder/",
-      "title": "UGREEN 7Clips Cable Organizer Silicone USB Cable Winder: The Ultimate Desk Upgrade | Viper.ph"
-    },
-    {
-      "path": "/ugreen-40gbps-usb4-0-m-2-nvme-ssd-enclosure-review/",
-      "title": "Unlocking Blazing Speeds: A Comprehensive Review of the UGREEN 40Gbps USB4.0 M.2 NVMe SSD Enclosure | Viper.ph"
-    },
-    {
-      "path": "/razer-kiyo-pro-review-streaming-webcam-guide/",
-      "title": "Unleashing Pro-Grade Visuals: A Comprehensive Review of the Razer Kiyo Pro Webcam | Viper.ph"
-    },
-    {
-      "path": "/keychron-q11-review-split-mechanical-keyboard-specs/",
-      "title": "Elevate Your Workspace: An In-Depth Review of the Keychron Q11 QMK Custom Mechanical Keyboard | Viper.ph"
-    },
-    {
-      "path": "/jbl-authentics-200-smart-speaker-sound-feature-review/",
-      "title": "JBL Authentics 200 Review: Retro Elegance Meets Cutting-Edge Audio | Viper.ph"
-    },
-    {
-      "path": "/evesigar-monitor-stand-with-drawer-review-price/",
-      "title": "Elevate Your Workspace: An In-Depth Review of the Evesigar Height Adjustable Monitor Stand | Viper.ph"
-    },
-    {
-      "path": "/elevate-your-workspace-a-review-of-the-tt-airflex-ergochair/",
-      "title": "Elevate Your Workspace: A Review of the TT Airflex Ergochair | Viper.ph"
+      "path": "/philippines-ai-masterplan-34-4-billion-investment/",
+      "title": "PH AI Plan Targets $34.4B Investment | Viper.ph"
     },
     {
       "path": "/anker-525-charging-station-price-specs-review/",
       "title": "Power Up Your Desk: An In-Depth Review of the Anker 525 Charging Station | Viper.ph"
-    },
-    {
-      "path": "/philippines-ai-masterplan-34-4-billion-investment/",
-      "title": "PH AI Plan Targets $34.4B Investment | Viper.ph"
     },
     {
       "path": "/dict-social-media-regulation-bill-philippines/",
@@ -1677,12 +1661,12 @@
       "title": "PH Broadband Costs Draw ESCAP Concern | Viper.ph"
     },
     {
-      "path": "/5-ergonomic-chairs-transform-your-work-from-home-setup/",
-      "title": "The Top 6 Ergonomic Chairs That Will Transform Your Work-from-Home Setup | Viper.ph"
-    },
-    {
       "path": "/lenovo-legion-quiccs-collectible-promo-philippines/",
       "title": "Lenovo Legion, Quiccs Reveal PH Collectible | Viper.ph"
+    },
+    {
+      "path": "/ugreen-40gbps-usb4-0-m-2-nvme-ssd-enclosure-review/",
+      "title": "Unlocking Blazing Speeds: A Comprehensive Review of the UGREEN 40Gbps USB4.0 M.2 NVMe SSD Enclosure | Viper.ph"
     },
     {
       "path": "/asus-rog-laptops-free-google-ai-plans-philippines/",
@@ -1693,12 +1677,12 @@
       "title": "Infinix XPAD 30 Pro Launches in PH | Viper.ph"
     },
     {
-      "path": "/feker-alice-80-ergonomic-keyboard-review/",
-      "title": "Ultimate Ergonomic Typing: A Comprehensive Review of the Feker Alice 80 | Viper.ph"
-    },
-    {
       "path": "/xiaomi-18-fold-launch-china-september-7/",
       "title": "Xiaomi 18 Fold Launches With Compact Outer Screen | Viper.ph"
+    },
+    {
+      "path": "/feker-alice-80-ergonomic-keyboard-review/",
+      "title": "Ultimate Ergonomic Typing: A Comprehensive Review of the Feker Alice 80 | Viper.ph"
     },
     {
       "path": "/gcash-digital-tax-refund-16-countries/",
@@ -1713,6 +1697,10 @@
       "title": "Google Gives PH Students Free AI Plus for a Year | Viper.ph"
     },
     {
+      "path": "/how-the-modern-web-cam-keeps-remote-work-connected/",
+      "title": "Face to Screen: How the Modern Web Cam Keeps Remote Work Connected | Viper.ph"
+    },
+    {
       "path": "/gcash-gsukli-digital-change-bench-philippines/",
       "title": "GCash GSukli Turns Loose Change Digital | Viper.ph"
     },
@@ -1721,12 +1709,12 @@
       "title": "Smart 5G Max Home WiFi Drops to P2,995 | Viper.ph"
     },
     {
-      "path": "/how-the-modern-web-cam-keeps-remote-work-connected/",
-      "title": "Face to Screen: How the Modern Web Cam Keeps Remote Work Connected | Viper.ph"
-    },
-    {
       "path": "/acer-epaper-monitor-5g-devices-ifa-2026/",
       "title": "Acer Unveils ePaper Monitor and 5G Devices | Viper.ph"
+    },
+    {
+      "path": "/elevate-your-workspace-a-review-of-the-tt-airflex-ergochair/",
+      "title": "Elevate Your Workspace: A Review of the TT Airflex Ergochair | Viper.ph"
     },
     {
       "path": "/xppen-magic-pro-13-ifa-2026/",
@@ -1741,6 +1729,10 @@
       "title": "PayMongo, Skyro Link Credit to Digital Payments | Viper.ph"
     },
     {
+      "path": "/ugreen-7clips-cable-organizer-silicone-usb-cable-winder/",
+      "title": "UGREEN 7Clips Cable Organizer Silicone USB Cable Winder: The Ultimate Desk Upgrade | Viper.ph"
+    },
+    {
       "path": "/dict-asean-big-tech-accountability-philippines/",
       "title": "DICT Pushes ASEAN Big Tech Accountability | Viper.ph"
     },
@@ -1751,6 +1743,10 @@
     {
       "path": "/dlsu-gcash-fintech-engineering-elective/",
       "title": "DLSU, GCash Launch Fintech Engineering Elective | Viper.ph"
+    },
+    {
+      "path": "/evesigar-monitor-stand-with-drawer-review-price/",
+      "title": "Elevate Your Workspace: An In-Depth Review of the Evesigar Height Adjustable Monitor Stand | Viper.ph"
     },
     {
       "path": "/samsung-portable-ssd-p7-4000-mbps/",
@@ -1765,6 +1761,10 @@
       "title": "QR Ph Opens Payments to Alipay+ Users | Viper.ph"
     },
     {
+      "path": "/keychron-q11-review-split-mechanical-keyboard-specs/",
+      "title": "Elevate Your Workspace: An In-Depth Review of the Keychron Q11 QMK Custom Mechanical Keyboard | Viper.ph"
+    },
+    {
       "path": "/tp-link-wifi-8-archer-deco-philippines/",
       "title": "TP-Link Unveils Wi-Fi 8 Router Lineup | Viper.ph"
     },
@@ -1775,6 +1775,10 @@
     {
       "path": "/lenovo-legion-y700-ai-tablet-philippines/",
       "title": "Lenovo Legion Y700 AI Packs 165Hz OLED | Viper.ph"
+    },
+    {
+      "path": "/razer-kiyo-pro-review-streaming-webcam-guide/",
+      "title": "Unleashing Pro-Grade Visuals: A Comprehensive Review of the Razer Kiyo Pro Webcam | Viper.ph"
     },
     {
       "path": "/meta-roblox-philippines-child-safety-measures/",
@@ -1789,6 +1793,10 @@
       "title": "Xiaomi Tests Smart Privacy Display | Viper.ph"
     },
     {
+      "path": "/jbl-authentics-200-smart-speaker-sound-feature-review/",
+      "title": "JBL Authentics 200 Review: Retro Elegance Meets Cutting-Edge Audio | Viper.ph"
+    },
+    {
       "path": "/deped-microsoft-copilot-one-million-teachers/",
       "title": "DepEd Gives Copilot to 1M Teachers | Viper.ph"
     },
@@ -1797,8 +1805,16 @@
       "title": "WhatsApp Tests On-Device Scam Alerts | Viper.ph"
     },
     {
+      "path": "/top-5-smart-speakers-for-2026-what-to-buy-and-what-to-skip/",
+      "title": "The Top 5 Smart Speakers for 2026: What to Buy and What to Skip | Viper.ph"
+    },
+    {
       "path": "/gcash-tap-to-pay-iphone-ios-philippines/",
       "title": "GCash Tap-to-Pay Reaches iPhone Users | Viper.ph"
+    },
+    {
+      "path": "/sony-wh-xb910n-review-unleashing-deep-bass-and-immersion/",
+      "title": "Sony WH-XB910N Review: Unleashing Deep Bass and Immersion | Viper.ph"
     },
     {
       "path": "/apple-ternus-era-iphone-event-september-2026/",
@@ -1813,6 +1829,10 @@
       "title": "Samsung Galaxy S26 FE Now Official in PH | Viper.ph"
     },
     {
+      "path": "/logitech-ergo-k860-review-the-ultimate-typing-comfort/",
+      "title": "Logitech ERGO K860 Review: A True Upgrade for Workplace Comfort | Viper.ph"
+    },
+    {
       "path": "/viber-in-app-esim-philippines/",
       "title": "Viber Launches In-App eSIM in the Philippines | Viper.ph"
     },
@@ -1821,36 +1841,12 @@
       "title": "Converge Gets Green Lane for Angeles Data Center | Viper.ph"
     },
     {
-      "path": "/xiaomi-mi-smart-led-desk-lamp-pro-review/",
-      "title": "Xiaomi Mi Smart LED Desk Lamp Pro Review: Illuminating Your Workspace | Viper.ph"
-    },
-    {
-      "path": "/ultimate-comfort-awaits-a-review-of-the-sihoo-m57/",
-      "title": "Ultimate Comfort Awaits: A Review of the Sihoo M57 | Viper.ph"
-    },
-    {
-      "path": "/top-5-smart-speakers-for-2026-what-to-buy-and-what-to-skip/",
-      "title": "The Top 5 Smart Speakers for 2026: What to Buy and What to Skip | Viper.ph"
-    },
-    {
-      "path": "/the-pambansang-webcam-logitech-c922-pro-stream-review/",
-      "title": "The “Pambansang Webcam”: Logitech C922 Pro Stream Review | Viper.ph"
-    },
-    {
-      "path": "/sony-wh-xb910n-review-unleashing-deep-bass-and-immersion/",
-      "title": "Sony WH-XB910N Review: Unleashing Deep Bass and Immersion | Viper.ph"
-    },
-    {
-      "path": "/logitech-ergo-k860-review-the-ultimate-typing-comfort/",
-      "title": "Logitech ERGO K860 Review: A True Upgrade for Workplace Comfort | Viper.ph"
-    },
-    {
-      "path": "/flexispot-oc19-lite-ergonomic-chair-review/",
-      "title": "The Ultimate Upgrade: A Deep Dive into the Flexispot OC19 LITE Ergonomic Chair | Viper.ph"
-    },
-    {
       "path": "/samsung-galaxy-event-august-27-2026/",
       "title": "Samsung Sets Galaxy Event for Tonight | Viper.ph"
+    },
+    {
+      "path": "/xiaomi-mi-smart-led-desk-lamp-pro-review/",
+      "title": "Xiaomi Mi Smart LED Desk Lamp Pro Review: Illuminating Your Workspace | Viper.ph"
     },
     {
       "path": "/philippines-agentic-ai-businesses-production/",
@@ -1859,6 +1855,10 @@
     {
       "path": "/pax-silica-philippines-technology-transfer/",
       "title": "Pax Silica Deal Faces Tech Transfer Call | Viper.ph"
+    },
+    {
+      "path": "/the-pambansang-webcam-logitech-c922-pro-stream-review/",
+      "title": "The “Pambansang Webcam”: Logitech C922 Pro Stream Review | Viper.ph"
     },
     {
       "path": "/grabcoins-philippines-rides-food-payments/",
@@ -1885,6 +1885,10 @@
       "title": "BSP to Help Rural Banks Upgrade Systems | Viper.ph"
     },
     {
+      "path": "/flexispot-oc19-lite-ergonomic-chair-review/",
+      "title": "The Ultimate Upgrade: A Deep Dive into the Flexispot OC19 LITE Ergonomic Chair | Viper.ph"
+    },
+    {
       "path": "/samsung-stretchable-oled-display-20-inch/",
       "title": "Samsung Shows Off Stretchable OLED Displays | Viper.ph"
     },
@@ -1895,6 +1899,10 @@
     {
       "path": "/techlife-pad-mini-philippines-launch/",
       "title": "TechLife Pad Mini Launches in the Philippines | Viper.ph"
+    },
+    {
+      "path": "/ultimate-comfort-awaits-a-review-of-the-sihoo-m57/",
+      "title": "Ultimate Comfort Awaits: A Review of the Sihoo M57 | Viper.ph"
     },
     {
       "path": "/phlpost-warns-smishing-scam-philippines/",

@@ -1,5 +1,32 @@
 [
   {
+    "slug": "amd-hpe-ai-rack-collaboration",
+    "title": "AMD and HPE Expand AI Rack Strategy",
+    "date": "2026-12-03T08:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "International Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/amd-hpe-ai-rack-collaboration/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/amd-hpe-ai-rack-collaboration/image-1.webp?v=202612030800",
+      "articles/2026/12/amd-hpe-ai-rack-collaboration/image-2.webp?v=202612030800",
+      "articles/2026/12/amd-hpe-ai-rack-collaboration/image-3.webp?v=202612030800",
+      "articles/2026/12/amd-hpe-ai-rack-collaboration/image-4.webp?v=202612030800"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/amd-hpe-ai-rack-collaboration/featured.webp?v=202612030800",
+    "imageAlt": "AMD and HPE rack-scale AI infrastructure",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/amd-hpe-ai-rack-collaboration/",
+    "description": "AMD and HPE expanded their AI infrastructure partnership with Helios racks, agentic systems, new EPYC servers, storage, and memory software at scale.",
+    "bodySha256": "2e4e5f11c53072dd643fd6ba686d87e55d25a1286545e22e1fee2418cb36197f",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "philippine-ai-cybersecurity-risks",
     "title": "Philippine Firms Face Faster AI Cyberattacks",
     "date": "2026-12-03T06:00:00+08:00",
