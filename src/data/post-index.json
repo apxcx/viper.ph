@@ -1,5 +1,32 @@
 [
   {
+    "slug": "philippine-ai-cybersecurity-risks",
+    "title": "Philippine Firms Face Faster AI Cyberattacks",
+    "date": "2026-12-03T06:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "PH Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/philippine-ai-cybersecurity-risks/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/philippine-ai-cybersecurity-risks/image-1.webp?v=202612030600",
+      "articles/2026/12/philippine-ai-cybersecurity-risks/image-2.webp?v=202612030600",
+      "articles/2026/12/philippine-ai-cybersecurity-risks/image-3.webp?v=202612030600",
+      "articles/2026/12/philippine-ai-cybersecurity-risks/image-4.webp?v=202612030600"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/featured.webp?v=202612030600",
+    "imageAlt": "Philippine cybersecurity operations center monitoring AI threats",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/philippine-ai-cybersecurity-risks/",
+    "description": "Philippine cybersecurity leaders warn that AI is speeding up attacks, urging audits, staff training, shadow-AI tracking, and clear data accountability.",
+    "bodySha256": "83dc35a522354f4d6096b0acaf3c977f36d492dc66bbcead7969741b33f12d32",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "nvidia-israel-ai-buildout",
     "title": "NVIDIA Plans 200,000-GPU Israel AI Buildout",
     "date": "2026-12-02T10:00:00+08:00",

@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-03/06:00",
+      "idempotency_key": "2026-12-03/06:00",
+      "day": "2026-12-03",
+      "slot": "06:00",
+      "slug": "philippine-ai-cybersecurity-risks",
+      "title": "Philippine Firms Face Faster AI Cyberattacks",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "PH Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "83dc35a522354f4d6096b0acaf3c977f36d492dc66bbcead7969741b33f12d32"
+    },
+    {
       "slot_key": "2026-12-02/10:00",
       "idempotency_key": "2026-12-02/10:00",
       "day": "2026-12-02",
@@ -6962,6 +6978,13 @@
     }
   ],
   "days": {
+    "2026-12-03": {
+      "2026-12-03/06:00": {
+        "slug": "philippine-ai-cybersecurity-risks",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-12-02": {
       "2026-12-02/10:00": {
         "slug": "nvidia-israel-ai-buildout",
