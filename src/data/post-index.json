@@ -68,7 +68,7 @@
       "articles/2026/12/philippine-ai-cybersecurity-risks/image-1.webp?v=202612030838",
       "articles/2026/12/philippine-ai-cybersecurity-risks/image-2.webp?v=202612030838",
       "articles/2026/12/philippine-ai-cybersecurity-risks/image-3.webp?v=202612030838",
-      "articles/2026/12/philippine-ai-cybersecurity-risks/image-4.webp?v=202612030838"
+      "articles/2026/12/philippine-ai-cybersecurity-risks/image-4.webp?v=202612030600"
     ],
     "image": "https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/featured.webp?v=202612030838",
     "imageAlt": "Fortinet Philippines Edition AI Cybersecurity Summit APAC 2026 audience and stage",
@@ -76,7 +76,7 @@
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/philippine-ai-cybersecurity-risks/",
     "description": "Philippine cybersecurity leaders warn that AI is speeding up attacks, urging audits, staff training, shadow-AI tracking, and clear data accountability.",
-    "bodySha256": "8f33655294138288ace4e2af1dc858781369d3295b18491e4dbd4a911a45a3cb",
+    "bodySha256": "a22e52f09a5bf9436d0df474e8ceeab83ae9326fffa7c179e39cbf33927a735e",
     "publisherStatus": "published",
     "publicationSlot": "06:00"
   },

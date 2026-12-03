@@ -49,11 +49,11 @@ images:
   rights_cleared: true
   width: 1280
   height: 720
-- url: https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/image-4.webp?v=202612030838
-  alt: AI Cybersecurity Summit APAC 2026 event audience and presentation
-  source_url: https://viper.ph/philippine-ai-cybersecurity-risks/
-  credit: User-provided image
-  license: User-provided image; permission granted for Viper.ph publication
+- url: https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/image-4.webp?v=202612030600
+  alt: Secure data center infrastructure for Philippine businesses
+  source_url: https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=1800&q=90
+  credit: Unsplash
+  license: Unsplash License
   rights_cleared: true
   width: 1280
   height: 720
@@ -72,4 +72,4 @@ Experts interviewed at the summit urged organizations to track so-called shadow 
 
 The practical lesson is that resilience requires more than buying another security product. Leaders recommended simulating disruptions, diversifying suppliers, keeping contingency plans, and retaining manual ways to perform essential work. The report also says responsibility should remain with organizations that collect personal information, while Maria Ressa called for mandatory reporting of hacks and unauthorized AI actions. As Philippine businesses adopt more agents and automation, trust will depend on whether they can explain how systems are used, detect abuse, and protect people when technology fails.
 
-![AI Cybersecurity Summit APAC 2026 event audience and presentation](https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/image-4.webp?v=202612030838)
+![Secure data center infrastructure for Philippine businesses](https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/image-4.webp?v=202612030600)
