@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-03/10:00",
+      "idempotency_key": "2026-12-03/10:00",
+      "day": "2026-12-03",
+      "slot": "10:00",
+      "slug": "nvidia-spacex-space-computing",
+      "title": "NVIDIA and SpaceX Put AI Compute in Orbit",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "International Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "6066a678e850d1a44e565f478bd06b004c92e858a622ebbec0ee93a144101134"
+    },
+    {
       "slot_key": "2026-12-03/08:00",
       "idempotency_key": "2026-12-03/08:00",
       "day": "2026-12-03",
@@ -7011,6 +7027,11 @@
   ],
   "days": {
     "2026-12-03": {
+      "2026-12-03/10:00": {
+        "slug": "nvidia-spacex-space-computing",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-03/08:00": {
         "slug": "amd-hpe-ai-rack-collaboration",
         "status": "published",
