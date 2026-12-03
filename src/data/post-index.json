@@ -1,5 +1,29 @@
 [
   {
+    "slug": "corsair-st100-rgb-headset-stand-review",
+    "title": "Corsair ST100 RGB Premium Headset Stand Review",
+    "date": "2026-12-03T09:00:00+08:00",
+    "modified": null,
+    "author": "The Dig Editorial Team",
+    "categories": [
+      "Reviews"
+    ],
+    "tags": [
+      "desk setup",
+      "headphone stand"
+    ],
+    "imageKey": "articles/2026/12/corsair-st100-rgb-headset-stand-review/featured.png",
+    "imageKeys": [],
+    "image": "https://viper.ph/media/articles/2026/12/corsair-st100-rgb-headset-stand-review/featured.png",
+    "imageAlt": "Corsair ST100 RGB Premium Headset Stand with gaming headset",
+    "imageWidth": 960,
+    "imageHeight": 1000,
+    "sourceUrl": "https://dig.ph/corsair-st100-rgb-headset-stand-review/",
+    "description": "Keep your headset protected and your gaming setup looking sleek with the Corsair ST100 RGB Premium Headset Stand. Featuring customizable RGB lighting, a sturdy design, and built-in audio connectivity, this premium accessory combines desktop organization, style, and functionality for gamers and audio enthusiasts.",
+    "bodySha256": "d4f315aed1b4cb35ff32eaed3e6b52063912901a1c9612436f25e04d8156c62f",
+    "publisherStatus": "legacy-migrated"
+  },
+  {
     "slug": "nvidia-israel-ai-buildout",
     "title": "NVIDIA Plans 200,000-GPU Israel AI Buildout",
     "date": "2026-12-02T10:00:00+08:00",
