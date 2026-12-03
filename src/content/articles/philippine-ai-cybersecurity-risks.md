@@ -12,8 +12,8 @@ seo_title: 'Philippine AI Cybersecurity | Viper'
 seo_description: 'Philippine cybersecurity leaders warn that AI is speeding up attacks, urging audits, staff training, shadow-AI tracking, and clear data accountability.'
 canonical_url: https://viper.ph/philippine-ai-cybersecurity-risks/
 featured_image_key: articles/2026/12/philippine-ai-cybersecurity-risks/featured.webp
-featured_image_url: https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/featured.webp?v=202612030829
-featured_image_alt: Fortinet Philippines Edition AI Cybersecurity Summit APAC 2026 stage
+featured_image_url: https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/featured.webp?v=202612030838
+featured_image_alt: Fortinet Philippines Edition AI Cybersecurity Summit APAC 2026 audience and stage
 featured_image_license: User-provided image; permission granted for Viper.ph publication
 featured_image_credit: User-provided image
 featured_image_source_url: https://viper.ph/philippine-ai-cybersecurity-risks/
@@ -25,51 +25,51 @@ sources:
   url: https://coingeek.com/is-your-data-safe-ai-is-raising-the-stakes-for-philippine-cybersecurity-video/
   publisher: CoinGeek
 images:
-- url: https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/image-1.webp?v=202612030600
-  alt: Cybersecurity analyst reviewing threat dashboards
-  source_url: https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1800&q=90
-  credit: Unsplash
-  license: Unsplash License
+- url: https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/image-1.webp?v=202612030838
+  alt: Fortinet Philippines Edition AI Cybersecurity Summit APAC 2026 presentation screen
+  source_url: https://viper.ph/philippine-ai-cybersecurity-risks/
+  credit: User-provided image
+  license: User-provided image; permission granted for Viper.ph publication
   rights_cleared: true
   width: 1280
   height: 720
-- url: https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/image-2.webp?v=202612030600
-  alt: Digital security audit and network protection controls
-  source_url: https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1800&q=90
-  credit: Unsplash
-  license: Unsplash License
+- url: https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/image-2.webp?v=202612030838
+  alt: Fortinet Philippines Edition AI Cybersecurity Summit APAC 2026 speaker on stage
+  source_url: https://viper.ph/philippine-ai-cybersecurity-risks/
+  credit: User-provided image
+  license: User-provided image; permission granted for Viper.ph publication
   rights_cleared: true
   width: 1280
   height: 720
-- url: https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/image-3.webp?v=202612030600
-  alt: Employees training against phishing and AI scams
-  source_url: https://images.unsplash.com/photo-1518770660439-4636190af475?w=1800&q=90
-  credit: Unsplash
-  license: Unsplash License
+- url: https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/image-3.webp?v=202612030838
+  alt: Fortinet Philippines Edition AI Cybersecurity Summit APAC 2026 security event screen
+  source_url: https://viper.ph/philippine-ai-cybersecurity-risks/
+  credit: User-provided image
+  license: User-provided image; permission granted for Viper.ph publication
   rights_cleared: true
   width: 1280
   height: 720
-- url: https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/image-4.webp?v=202612030600
-  alt: Secure data center infrastructure for Philippine businesses
-  source_url: https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=1800&q=90
-  credit: Unsplash
-  license: Unsplash License
+- url: https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/image-4.webp?v=202612030838
+  alt: AI Cybersecurity Summit APAC 2026 event audience and presentation
+  source_url: https://viper.ph/philippine-ai-cybersecurity-risks/
+  credit: User-provided image
+  license: User-provided image; permission granted for Viper.ph publication
   rights_cleared: true
   width: 1280
   height: 720
 ---
 Philippine organizations are facing a faster cybersecurity environment as criminals use artificial intelligence to automate attacks and create more convincing phishing messages. A December 2 CoinGeek report from the ASEAN Business and Investment Summit 2026 in Manila said 13 government agencies reported data breaches between November 9 and 13, while only two had filed full reports as of November 25. The figures add urgency to a wider warning from business and technology leaders: AI adoption cannot be separated from security planning, accountability, and the ability to keep essential operations running during an incident.
 
-![Cybersecurity analyst reviewing threat dashboards](https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/image-1.webp?v=202612030600)
+![Fortinet Philippines Edition AI Cybersecurity Summit APAC 2026 presentation screen](https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/image-1.webp?v=202612030838)
 
 The report says AI is changing the speed, scale, and sophistication of attacks rather than creating an entirely new category of risk. Automated tools can help criminals identify weak points, draft messages, and repeat activity across more targets. For Philippine companies, that means security teams must look beyond perimeter defenses. They also need visibility into cloud services, connected devices, employee accounts, and the data that staff place into new AI tools. A weak printer, exposed credential, or unapproved application can become part of a much larger chain.
 
-![Digital security audit and network protection controls](https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/image-2.webp?v=202612030600)
+![Fortinet Philippines Edition AI Cybersecurity Summit APAC 2026 speaker on stage](https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/image-2.webp?v=202612030838)
 
 Experts interviewed at the summit urged organizations to track so-called shadow AI, meaning tools employees use without formal approval. Companies were also advised to identify critical data, audit systems and people, and include security in digital transformation plans from the start. Regular testing matters because vulnerabilities can sit in ordinary workflows, not only in advanced platforms. Training should show staff how to recognize phishing, report suspicious activity, and handle sensitive information when an AI assistant or other automated service is involved.
 
-![Employees training against phishing and AI scams](https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/image-3.webp?v=202612030600)
+![Fortinet Philippines Edition AI Cybersecurity Summit APAC 2026 security event screen](https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/image-3.webp?v=202612030838)
 
 The practical lesson is that resilience requires more than buying another security product. Leaders recommended simulating disruptions, diversifying suppliers, keeping contingency plans, and retaining manual ways to perform essential work. The report also says responsibility should remain with organizations that collect personal information, while Maria Ressa called for mandatory reporting of hacks and unauthorized AI actions. As Philippine businesses adopt more agents and automation, trust will depend on whether they can explain how systems are used, detect abuse, and protect people when technology fails.
 
-![Secure data center infrastructure for Philippine businesses](https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/image-4.webp?v=202612030600)
+![AI Cybersecurity Summit APAC 2026 event audience and presentation](https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/image-4.webp?v=202612030838)
