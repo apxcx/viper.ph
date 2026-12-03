@@ -12,11 +12,11 @@ seo_title: 'Philippine AI Cybersecurity | Viper'
 seo_description: 'Philippine cybersecurity leaders warn that AI is speeding up attacks, urging audits, staff training, shadow-AI tracking, and clear data accountability.'
 canonical_url: https://viper.ph/philippine-ai-cybersecurity-risks/
 featured_image_key: articles/2026/12/philippine-ai-cybersecurity-risks/featured.webp
-featured_image_url: https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/featured.webp?v=202612030600
-featured_image_alt: Philippine cybersecurity operations center monitoring AI threats
-featured_image_license: Unsplash License
-featured_image_credit: Unsplash
-featured_image_source_url: https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=1800&q=90
+featured_image_url: https://viper.ph/api/media/articles/2026/12/philippine-ai-cybersecurity-risks/featured.webp?v=202612030829
+featured_image_alt: Fortinet Philippines Edition AI Cybersecurity Summit APAC 2026 stage
+featured_image_license: User-provided image; permission granted for Viper.ph publication
+featured_image_credit: User-provided image
+featured_image_source_url: https://viper.ph/philippine-ai-cybersecurity-risks/
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
