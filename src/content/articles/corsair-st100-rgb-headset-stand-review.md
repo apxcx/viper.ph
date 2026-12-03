@@ -77,7 +77,7 @@ images:
 <p class="wp-block-paragraph"><strong>Make:</strong> Corsair</p>
 <p class="wp-block-paragraph"><strong>Model:</strong> ST100 RGB Premium Headset Stand</p>
 <p class="wp-block-paragraph"><strong>Price Range:</strong> ₱3,800 - ₱4,500</p>
-<p class="wp-block-paragraph"><strong>Lazada Link:</strong> Lazada</p>
+<p class="wp-block-paragraph"><strong>Lazada Link:</strong> <a href="https://www.lazada.com.ph/products/pdp-i177212141-s223226518.html" rel="noopener" target="_blank">Lazada</a></p>
 
 <h2 class="wp-block-heading">Frequently Asked Questions (FAQs)</h2>
 <div class="wp-block-accordion is-layout-flow" data-wp-context='{ "autoclose": false, "accordionItems": [] }' data-wp-interactive="core/accordion" role="group">
