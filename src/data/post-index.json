@@ -21,7 +21,7 @@
     "imageWidth": 1280,
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/philippine-banks-core-modernization-2027/",
-    "description": "Philippine and Singapore financial leaders rank core banking modernization among the priorities needing action or investment in 2027.",
+    "description": "Philippine and Singapore financial leaders rank core banking modernization among the priorities needing action or investment in 2027 for their banks.",
     "bodySha256": "dd2fb2eaec95a6192da5cd663c406815a80f532ed9096b81e40f80a580477a58",
     "publisherStatus": "published",
     "publicationSlot": "10:00"
@@ -38,18 +38,18 @@
     "tags": [],
     "imageKey": "articles/2026/12/maya-mobile-check-deposit/featured.webp",
     "imageKeys": [
-      "articles/2026/12/maya-mobile-check-deposit/image-1.webp?v=202612050800",
-      "articles/2026/12/maya-mobile-check-deposit/image-2.webp?v=202612050800",
-      "articles/2026/12/maya-mobile-check-deposit/image-3.webp?v=202612050800",
+      "articles/2026/12/maya-mobile-check-deposit/image-1.webp?v=202612050801",
+      "articles/2026/12/maya-mobile-check-deposit/image-2.webp?v=202612050801",
+      "articles/2026/12/maya-mobile-check-deposit/image-3.webp?v=202612050801",
       "articles/2026/12/maya-mobile-check-deposit/image-4.webp?v=202612050800"
     ],
-    "image": "https://viper.ph/api/media/articles/2026/12/maya-mobile-check-deposit/featured.webp?v=202612050800",
-    "imageAlt": "Mobile banking customer using a smartphone",
+    "image": "https://viper.ph/api/media/articles/2026/12/maya-mobile-check-deposit/featured.webp?v=202612050801",
+    "imageAlt": "Maya mobile check deposit promotion showing a check captured by phone",
     "imageWidth": 1280,
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/maya-mobile-check-deposit/",
     "description": "Maya now lets eligible Philippine customers submit peso checks through its app, with cleared funds credited to Maya Savings after verification today.",
-    "bodySha256": "7dace5977b185aa270fd10e444f949ff0dd469fbad93b7998c0ea16b2e19f262",
+    "bodySha256": "0d4cfb852ce9c92b14acc7989770a09912c24655c242c5159524244f3e615692",
     "publisherStatus": "published",
     "publicationSlot": "08:00"
   },

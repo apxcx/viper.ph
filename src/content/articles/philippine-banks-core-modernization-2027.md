@@ -9,7 +9,7 @@ publisher_status: published
 publication_slot: '10:00'
 focus_keyword: Philippine banking modernization
 seo_title: 'Philippine Banking Modernization | Viper'
-seo_description: 'Philippine and Singapore financial leaders rank core banking modernization among the priorities needing action or investment in 2027.'
+seo_description: 'Philippine and Singapore financial leaders rank core banking modernization among the priorities needing action or investment in 2027 for their banks.'
 canonical_url: https://viper.ph/philippine-banks-core-modernization-2027/
 featured_image_key: articles/2026/12/philippine-banks-core-modernization-2027/featured.webp
 featured_image_url: https://viper.ph/api/media/articles/2026/12/philippine-banks-core-modernization-2027/featured.webp?v=202612051000
