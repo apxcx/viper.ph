@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-04/08:00",
+      "idempotency_key": "2026-12-04/08:00",
+      "day": "2026-12-04",
+      "slot": "08:00",
+      "slug": "asean-cross-border-payments-dashboard",
+      "title": "ASEAN Opens Cross-Border Payments Dashboard",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Fintech and Banking Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "62826bf7fc35230f1a674196158b0e3656df22c6bb837d43a5e278c8c85ea19c"
+    },
+    {
       "slot_key": "2026-12-04/06:00",
       "idempotency_key": "2026-12-04/06:00",
       "day": "2026-12-04",
@@ -22,6 +38,22 @@
       "source_count": 1,
       "body_image_count": 4,
       "content_sha256": "935f2ed7ed0dc9d23a714bc7507fa134d2d67be5fb8bdf77d2cef5fe4a2045ca"
+    },
+    {
+      "slot_key": "legacy/2026-12-03/corsair-st100-rgb-headset-stand-review",
+      "idempotency_key": "legacy/2026-12-03/corsair-st100-rgb-headset-stand-review",
+      "day": "2026-12-03",
+      "slot": "legacy",
+      "slug": "corsair-st100-rgb-headset-stand-review",
+      "title": "Corsair ST100 RGB Premium Headset Stand Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "7360f8822518e1b136ca91c6e53a46429a170160a569b92b64a42e2efc415e8c"
     },
     {
       "slot_key": "2026-12-03/10:00",
@@ -7043,6 +7075,11 @@
   ],
   "days": {
     "2026-12-04": {
+      "2026-12-04/08:00": {
+        "slug": "asean-cross-border-payments-dashboard",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-04/06:00": {
         "slug": "dict-government-it-project-review",
         "status": "published",
@@ -7050,6 +7087,11 @@
       }
     },
     "2026-12-03": {
+      "legacy/2026-12-03/corsair-st100-rgb-headset-stand-review": {
+        "slug": "corsair-st100-rgb-headset-stand-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-12-03/10:00": {
         "slug": "nvidia-spacex-space-computing",
         "status": "published",
