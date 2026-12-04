@@ -1,5 +1,32 @@
 [
   {
+    "slug": "philippine-banks-core-modernization-2027",
+    "title": "Philippine Banks Put Core Modernization First",
+    "date": "2026-12-05T10:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "Fintech and Banking Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/philippine-banks-core-modernization-2027/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/philippine-banks-core-modernization-2027/image-1.webp?v=202612051000",
+      "articles/2026/12/philippine-banks-core-modernization-2027/image-2.webp?v=202612051000",
+      "articles/2026/12/philippine-banks-core-modernization-2027/image-3.webp?v=202612051000",
+      "articles/2026/12/philippine-banks-core-modernization-2027/image-4.webp?v=202612051000"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/philippine-banks-core-modernization-2027/featured.webp?v=202612051000",
+    "imageAlt": "Server racks supporting modern banking infrastructure",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/philippine-banks-core-modernization-2027/",
+    "description": "Philippine and Singapore financial leaders rank core banking modernization among the priorities needing action or investment in 2027.",
+    "bodySha256": "dd2fb2eaec95a6192da5cd663c406815a80f532ed9096b81e40f80a580477a58",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "maya-mobile-check-deposit",
     "title": "Maya Adds Mobile Check Deposits",
     "date": "2026-12-05T08:00:00+08:00",

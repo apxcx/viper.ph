@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-05/10:00",
+      "idempotency_key": "2026-12-05/10:00",
+      "day": "2026-12-05",
+      "slot": "10:00",
+      "slug": "philippine-banks-core-modernization-2027",
+      "title": "Philippine Banks Put Core Modernization First",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Fintech and Banking Tech"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "dd2fb2eaec95a6192da5cd663c406815a80f532ed9096b81e40f80a580477a58"
+    },
+    {
       "slot_key": "2026-12-05/08:00",
       "idempotency_key": "2026-12-05/08:00",
       "day": "2026-12-05",
@@ -7139,6 +7155,11 @@
   ],
   "days": {
     "2026-12-05": {
+      "2026-12-05/10:00": {
+        "slug": "philippine-banks-core-modernization-2027",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-05/08:00": {
         "slug": "maya-mobile-check-deposit",
         "status": "published",
