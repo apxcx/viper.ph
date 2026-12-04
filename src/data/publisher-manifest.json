@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-05/06:00",
+      "idempotency_key": "2026-12-05/06:00",
+      "day": "2026-12-05",
+      "slot": "06:00",
+      "slug": "filipino-engineers-ai-race",
+      "title": "Filipino Engineers Gain Ground in AI Race",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "AI"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "24c61b92f730b66f39714e0c8898cbf77699a0f0eb5932bd241c28ad40779189"
+    },
+    {
       "slot_key": "2026-12-04/10:00",
       "idempotency_key": "2026-12-04/10:00",
       "day": "2026-12-04",
@@ -7090,6 +7106,13 @@
     }
   ],
   "days": {
+    "2026-12-05": {
+      "2026-12-05/06:00": {
+        "slug": "filipino-engineers-ai-race",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-12-04": {
       "2026-12-04/10:00": {
         "slug": "tiktok-philippine-economic-footprint",
