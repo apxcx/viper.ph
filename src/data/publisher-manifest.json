@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-04/10:00",
+      "idempotency_key": "2026-12-04/10:00",
+      "day": "2026-12-04",
+      "slot": "10:00",
+      "slug": "tiktok-philippine-economic-footprint",
+      "title": "TikTok Reports P237B Philippine Impact",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Apps and Software"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "ecdca6062c97df3443a03e6f222e6a94f38bec71a5625931518f08b40432d318"
+    },
+    {
       "slot_key": "2026-12-04/08:00",
       "idempotency_key": "2026-12-04/08:00",
       "day": "2026-12-04",
@@ -7075,6 +7091,11 @@
   ],
   "days": {
     "2026-12-04": {
+      "2026-12-04/10:00": {
+        "slug": "tiktok-philippine-economic-footprint",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-04/08:00": {
         "slug": "asean-cross-border-payments-dashboard",
         "status": "published",

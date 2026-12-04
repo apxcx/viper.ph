@@ -1,5 +1,32 @@
 [
   {
+    "slug": "tiktok-philippine-economic-footprint",
+    "title": "TikTok Reports P237B Philippine Impact",
+    "date": "2026-12-04T10:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "Apps and Software"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/tiktok-philippine-economic-footprint/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/tiktok-philippine-economic-footprint/image-1.webp?v=202612041000",
+      "articles/2026/12/tiktok-philippine-economic-footprint/image-2.webp?v=202612041000",
+      "articles/2026/12/tiktok-philippine-economic-footprint/image-3.webp?v=202612041000",
+      "articles/2026/12/tiktok-philippine-economic-footprint/image-4.webp?v=202612041000"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/tiktok-philippine-economic-footprint/featured.webp?v=202612041000",
+    "imageAlt": "Filipino creator using a smartphone for digital commerce",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/tiktok-philippine-economic-footprint/",
+    "description": "TikTok’s 2026 report estimates P237 billion in Philippine economic value and 393,000 supported jobs across Filipino creators, tourism, and MSMEs.",
+    "bodySha256": "ecdca6062c97df3443a03e6f222e6a94f38bec71a5625931518f08b40432d318",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "asean-cross-border-payments-dashboard",
     "title": "ASEAN Opens Cross-Border Payments Dashboard",
     "date": "2026-12-04T08:00:00+08:00",
