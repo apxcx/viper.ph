@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-05/08:00",
+      "idempotency_key": "2026-12-05/08:00",
+      "day": "2026-12-05",
+      "slot": "08:00",
+      "slug": "maya-mobile-check-deposit",
+      "title": "Maya Adds Mobile Check Deposits",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Fintech and Banking Tech"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "7dace5977b185aa270fd10e444f949ff0dd469fbad93b7998c0ea16b2e19f262"
+    },
+    {
       "slot_key": "2026-12-05/06:00",
       "idempotency_key": "2026-12-05/06:00",
       "day": "2026-12-05",
@@ -22,6 +38,22 @@
       "source_count": 2,
       "body_image_count": 4,
       "content_sha256": "24c61b92f730b66f39714e0c8898cbf77699a0f0eb5932bd241c28ad40779189"
+    },
+    {
+      "slot_key": "legacy/2026-12-04/possibuild-metal-pegboard-review-16x32in-wall-organizer",
+      "idempotency_key": "legacy/2026-12-04/possibuild-metal-pegboard-review-16x32in-wall-organizer",
+      "day": "2026-12-04",
+      "slot": "legacy",
+      "slug": "possibuild-metal-pegboard-review-16x32in-wall-organizer",
+      "title": "Transforming Workspace Clutter Into Streamlined Efficiency: Possibuild Metal Pegboard Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "0910492c7ed75a6bc2dfc50de6961f1d4df22829457d861423ba828b5a2edf1f"
     },
     {
       "slot_key": "2026-12-04/10:00",
@@ -7107,6 +7139,11 @@
   ],
   "days": {
     "2026-12-05": {
+      "2026-12-05/08:00": {
+        "slug": "maya-mobile-check-deposit",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-05/06:00": {
         "slug": "filipino-engineers-ai-race",
         "status": "published",
@@ -7114,6 +7151,11 @@
       }
     },
     "2026-12-04": {
+      "legacy/2026-12-04/possibuild-metal-pegboard-review-16x32in-wall-organizer": {
+        "slug": "possibuild-metal-pegboard-review-16x32in-wall-organizer",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-12-04/10:00": {
         "slug": "tiktok-philippine-economic-footprint",
         "status": "published",

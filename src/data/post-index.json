@@ -1,5 +1,32 @@
 [
   {
+    "slug": "maya-mobile-check-deposit",
+    "title": "Maya Adds Mobile Check Deposits",
+    "date": "2026-12-05T08:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "Fintech and Banking Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/maya-mobile-check-deposit/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/maya-mobile-check-deposit/image-1.webp?v=202612050800",
+      "articles/2026/12/maya-mobile-check-deposit/image-2.webp?v=202612050800",
+      "articles/2026/12/maya-mobile-check-deposit/image-3.webp?v=202612050800",
+      "articles/2026/12/maya-mobile-check-deposit/image-4.webp?v=202612050800"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/maya-mobile-check-deposit/featured.webp?v=202612050800",
+    "imageAlt": "Mobile banking customer using a smartphone",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/maya-mobile-check-deposit/",
+    "description": "Maya now lets eligible Philippine customers submit peso checks through its app, with cleared funds credited to Maya Savings after verification today.",
+    "bodySha256": "7dace5977b185aa270fd10e444f949ff0dd469fbad93b7998c0ea16b2e19f262",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "filipino-engineers-ai-race",
     "title": "Filipino Engineers Gain Ground in AI Race",
     "date": "2026-12-05T06:00:00+08:00",
