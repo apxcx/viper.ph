@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-04/06:00",
+      "idempotency_key": "2026-12-04/06:00",
+      "day": "2026-12-04",
+      "slot": "06:00",
+      "slug": "dict-government-it-project-review",
+      "title": "DICT Reviews Government IT Projects",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "PH Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "935f2ed7ed0dc9d23a714bc7507fa134d2d67be5fb8bdf77d2cef5fe4a2045ca"
+    },
+    {
       "slot_key": "2026-12-03/10:00",
       "idempotency_key": "2026-12-03/10:00",
       "day": "2026-12-03",
@@ -7026,6 +7042,13 @@
     }
   ],
   "days": {
+    "2026-12-04": {
+      "2026-12-04/06:00": {
+        "slug": "dict-government-it-project-review",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-12-03": {
       "2026-12-03/10:00": {
         "slug": "nvidia-spacex-space-computing",

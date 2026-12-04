@@ -1,5 +1,32 @@
 [
   {
+    "slug": "dict-government-it-project-review",
+    "title": "DICT Reviews Government IT Projects",
+    "date": "2026-12-04T06:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "PH Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/dict-government-it-project-review/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/dict-government-it-project-review/image-1.webp?v=202612040600",
+      "articles/2026/12/dict-government-it-project-review/image-2.webp?v=202612040600",
+      "articles/2026/12/dict-government-it-project-review/image-3.webp?v=202612040600",
+      "articles/2026/12/dict-government-it-project-review/image-4.webp?v=202612040600"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/dict-government-it-project-review/featured.webp?v=202612040600",
+    "imageAlt": "Philippine government digital infrastructure and server network",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/dict-government-it-project-review/",
+    "description": "DICT is reviewing Philippine government IT and connectivity projects for missing, undelivered, substandard, or nonoperational sites and services.",
+    "bodySha256": "935f2ed7ed0dc9d23a714bc7507fa134d2d67be5fb8bdf77d2cef5fe4a2045ca",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "nvidia-spacex-space-computing",
     "title": "NVIDIA and SpaceX Put AI Compute in Orbit",
     "date": "2026-12-03T10:00:00+08:00",
