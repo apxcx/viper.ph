@@ -1,5 +1,32 @@
 [
   {
+    "slug": "insta360-x6-harry-potter-philippines",
+    "title": "Insta360 X6 Harry Potter Edition Lands in PH",
+    "date": "2026-12-06T10:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "Gadgets"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/insta360-x6-harry-potter-philippines/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/insta360-x6-harry-potter-philippines/image-1.webp?v=202612061000",
+      "articles/2026/12/insta360-x6-harry-potter-philippines/image-2.webp?v=202612061000",
+      "articles/2026/12/insta360-x6-harry-potter-philippines/image-3.webp?v=202612061000",
+      "articles/2026/12/insta360-x6-harry-potter-philippines/image-4.webp?v=202612061000"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/insta360-x6-harry-potter-philippines/featured.webp?v=202612061000",
+    "imageAlt": "360 camera ready for travel and creative video",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/insta360-x6-harry-potter-philippines/",
+    "description": "The Insta360 X6 Harry Potter Edition arrives in the Philippines for PHP 56,990 with themed accessories, 8K 360 video, and spell-inspired controls.",
+    "bodySha256": "311a1974b15bd4757e8345015cb2f5f599505a9c6e8efed507226661e007a7b1",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "acer-pm1-portable-display-philippines",
     "title": "Acer PM1 Portable Display Comes to PH",
     "date": "2026-12-06T08:00:00+08:00",

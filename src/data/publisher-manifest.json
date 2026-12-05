@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-06/10:00",
+      "idempotency_key": "2026-12-06/10:00",
+      "day": "2026-12-06",
+      "slot": "10:00",
+      "slug": "insta360-x6-harry-potter-philippines",
+      "title": "Insta360 X6 Harry Potter Edition Lands in PH",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Gadgets"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "311a1974b15bd4757e8345015cb2f5f599505a9c6e8efed507226661e007a7b1"
+    },
+    {
       "slot_key": "2026-12-06/08:00",
       "idempotency_key": "2026-12-06/08:00",
       "day": "2026-12-06",
@@ -7187,6 +7203,11 @@
   ],
   "days": {
     "2026-12-06": {
+      "2026-12-06/10:00": {
+        "slug": "insta360-x6-harry-potter-philippines",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-06/08:00": {
         "slug": "acer-pm1-portable-display-philippines",
         "status": "published",
