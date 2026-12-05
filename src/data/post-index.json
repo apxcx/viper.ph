@@ -1,5 +1,32 @@
 [
   {
+    "slug": "acer-pm1-portable-display-philippines",
+    "title": "Acer PM1 Portable Display Comes to PH",
+    "date": "2026-12-06T08:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "Gadgets"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/acer-pm1-portable-display-philippines/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/acer-pm1-portable-display-philippines/image-1.webp?v=202612060800",
+      "articles/2026/12/acer-pm1-portable-display-philippines/image-2.webp?v=202612060800",
+      "articles/2026/12/acer-pm1-portable-display-philippines/image-3.webp?v=202612060800",
+      "articles/2026/12/acer-pm1-portable-display-philippines/image-4.webp?v=202612060800"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/acer-pm1-portable-display-philippines/featured.webp?v=202612060800",
+    "imageAlt": "Portable display beside a laptop for mobile work",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/acer-pm1-portable-display-philippines/",
+    "description": "Acer is bringing the PM1 portable display to the Philippines for PHP 4,999, with a 15.6-inch Full HD panel, HDR10, USB-C, and mobile productivity.",
+    "bodySha256": "507bdf56405861aec2c8efb5150fdfcbdbe9494257b19ce0a8696eaeae5353a4",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "techlife-pad-x-lte-philippines",
     "title": "TechLife Pad X LTE Lands in the Philippines",
     "date": "2026-12-06T06:00:00+08:00",

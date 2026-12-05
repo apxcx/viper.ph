@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-06/08:00",
+      "idempotency_key": "2026-12-06/08:00",
+      "day": "2026-12-06",
+      "slot": "08:00",
+      "slug": "acer-pm1-portable-display-philippines",
+      "title": "Acer PM1 Portable Display Comes to PH",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Gadgets"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "507bdf56405861aec2c8efb5150fdfcbdbe9494257b19ce0a8696eaeae5353a4"
+    },
+    {
       "slot_key": "2026-12-06/06:00",
       "idempotency_key": "2026-12-06/06:00",
       "day": "2026-12-06",
@@ -7171,6 +7187,11 @@
   ],
   "days": {
     "2026-12-06": {
+      "2026-12-06/08:00": {
+        "slug": "acer-pm1-portable-display-philippines",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-06/06:00": {
         "slug": "techlife-pad-x-lte-philippines",
         "status": "published",
