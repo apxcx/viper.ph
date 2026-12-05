@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-06/06:00",
+      "idempotency_key": "2026-12-06/06:00",
+      "day": "2026-12-06",
+      "slot": "06:00",
+      "slug": "techlife-pad-x-lte-philippines",
+      "title": "TechLife Pad X LTE Lands in the Philippines",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Gadgets"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "1177f19f526867f8f8ed9c9aed5f3284534f2ac4ddf9e355d6e88cbea66f9a22"
+    },
+    {
       "slot_key": "2026-12-05/10:00",
       "idempotency_key": "2026-12-05/10:00",
       "day": "2026-12-05",
@@ -7154,6 +7170,13 @@
     }
   ],
   "days": {
+    "2026-12-06": {
+      "2026-12-06/06:00": {
+        "slug": "techlife-pad-x-lte-philippines",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-12-05": {
       "2026-12-05/10:00": {
         "slug": "philippine-banks-core-modernization-2027",
