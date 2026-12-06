@@ -65,18 +65,18 @@
     "tags": [],
     "imageKey": "articles/2026/12/techlife-pad-x-lte-philippines/featured.webp",
     "imageKeys": [
-      "articles/2026/12/techlife-pad-x-lte-philippines/image-1.webp?v=202612060600",
-      "articles/2026/12/techlife-pad-x-lte-philippines/image-2.webp?v=202612060600",
-      "articles/2026/12/techlife-pad-x-lte-philippines/image-3.webp?v=202612060600",
-      "articles/2026/12/techlife-pad-x-lte-philippines/image-4.webp?v=202612060600"
+      "articles/2026/12/techlife-pad-x-lte-philippines/image-1.webp?v=202612060601",
+      "articles/2026/12/techlife-pad-x-lte-philippines/image-2.webp?v=202612060601",
+      "articles/2026/12/techlife-pad-x-lte-philippines/image-3.webp?v=202612060601",
+      "articles/2026/12/techlife-pad-x-lte-philippines/image-4.webp?v=202612060601"
     ],
-    "image": "https://viper.ph/api/media/articles/2026/12/techlife-pad-x-lte-philippines/featured.webp?v=202612060600",
-    "imageAlt": "Android tablet on a desk representing the TechLife Pad X LTE launch",
+    "image": "https://viper.ph/api/media/articles/2026/12/techlife-pad-x-lte-philippines/featured.webp?v=202612060601",
+    "imageAlt": "TechLife Pad X LTE promotional product image",
     "imageWidth": 1280,
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/techlife-pad-x-lte-philippines/",
     "description": "TechLife brings the Pad X LTE to the Philippines for PHP 12,999, pairing 4G connectivity, Android 16, a large battery, and practical multitasking tools.",
-    "bodySha256": "1177f19f526867f8f8ed9c9aed5f3284534f2ac4ddf9e355d6e88cbea66f9a22",
+    "bodySha256": "4cc3b31669c0ac4f34025c3f5bd60fe4893bd71ac4227653b4d75d2d2a2746b1",
     "publisherStatus": "published",
     "publicationSlot": "06:00"
   },
