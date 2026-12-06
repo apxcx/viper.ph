@@ -108,6 +108,29 @@
     "publicationSlot": "10:00"
   },
   {
+    "slug": "orico-2-5-inch-sata-ssd-hdd-enclosure-review",
+    "title": "Reviving Old Drives: A Comprehensive Look at ORICO External 2.5 Inch SATA SSD/HDD Enclosure",
+    "date": "2026-12-05T09:00:00+08:00",
+    "modified": null,
+    "author": "The Dig Editorial Team",
+    "categories": [
+      "Reviews"
+    ],
+    "tags": [
+      "ssd enclosures"
+    ],
+    "imageKey": "articles/2026/12/orico-2-5-inch-sata-ssd-hdd-enclosure-review/featured.jpg",
+    "imageKeys": [],
+    "image": "https://viper.ph/media/articles/2026/12/orico-2-5-inch-sata-ssd-hdd-enclosure-review/featured.jpg",
+    "imageAlt": "ORICO external 2.5-inch SATA SSD HDD enclosure beside a laptop",
+    "imageWidth": 800,
+    "imageHeight": 567,
+    "sourceUrl": "https://viper.ph/orico-2-5-inch-sata-ssd-hdd-enclosure-review/",
+    "description": "Turn spare 2.5-inch SATA SSDs and HDDs into convenient portable storage with the ORICO External 2.5 Inch SATA SSD/HDD Enclosure. This practical accessory makes it easier to recover files from old drives, transfer data, create backups, and expand storage for your WFH setup.",
+    "bodySha256": "00ebd38837efe93ab85b1c5de1a2f45e34ab17d3ad41de6ba4614eed2ae23386",
+    "publisherStatus": "legacy-migrated"
+  },
+  {
     "slug": "maya-mobile-check-deposit",
     "title": "Maya Adds Mobile Check Deposits",
     "date": "2026-12-05T08:00:00+08:00",
