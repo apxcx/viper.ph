@@ -1,5 +1,32 @@
 [
   {
+    "slug": "sfa-semicon-p100b-clark-plant",
+    "title": "SFA Semicon Plans ₱100B Clark Plant",
+    "date": "2026-12-07T06:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "PH Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/sfa-semicon-p100b-clark-plant/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/sfa-semicon-p100b-clark-plant/image-1.webp?v=202612070600",
+      "articles/2026/12/sfa-semicon-p100b-clark-plant/image-2.webp?v=202612070600",
+      "articles/2026/12/sfa-semicon-p100b-clark-plant/image-3.webp?v=202612070600",
+      "articles/2026/12/sfa-semicon-p100b-clark-plant/image-4.webp?v=202612070600"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/sfa-semicon-p100b-clark-plant/featured.webp?v=202612070600",
+    "imageAlt": "Aerial view of SFA Semicon's Clark semiconductor facility",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/sfa-semicon-p100b-clark-plant/",
+    "description": "SFA Semicon will invest over ₱100 billion to expand its Clark semiconductor site, strengthening Philippine exports, jobs, and AI supply-chain capacity.",
+    "bodySha256": "d009812c1f10234ca2ca3cf0802a0db914177aa6baf52d0d25bb522558b387f3",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "insta360-x6-harry-potter-philippines",
     "title": "Insta360 X6 Harry Potter Edition Lands in PH",
     "date": "2026-12-06T10:00:00+08:00",

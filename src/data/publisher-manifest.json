@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-07/06:00",
+      "idempotency_key": "2026-12-07/06:00",
+      "day": "2026-12-07",
+      "slot": "06:00",
+      "slug": "sfa-semicon-p100b-clark-plant",
+      "title": "SFA Semicon Plans ₱100B Clark Plant",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "PH Tech"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "d009812c1f10234ca2ca3cf0802a0db914177aa6baf52d0d25bb522558b387f3"
+    },
+    {
       "slot_key": "2026-12-06/10:00",
       "idempotency_key": "2026-12-06/10:00",
       "day": "2026-12-06",
@@ -7202,6 +7218,13 @@
     }
   ],
   "days": {
+    "2026-12-07": {
+      "2026-12-07/06:00": {
+        "slug": "sfa-semicon-p100b-clark-plant",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-12-06": {
       "2026-12-06/10:00": {
         "slug": "insta360-x6-harry-potter-philippines",
