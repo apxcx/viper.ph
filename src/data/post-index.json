@@ -38,18 +38,18 @@
     "tags": [],
     "imageKey": "articles/2026/12/acer-pm1-portable-display-philippines/featured.webp",
     "imageKeys": [
-      "articles/2026/12/acer-pm1-portable-display-philippines/image-1.webp?v=202612060800",
-      "articles/2026/12/acer-pm1-portable-display-philippines/image-2.webp?v=202612060800",
-      "articles/2026/12/acer-pm1-portable-display-philippines/image-3.webp?v=202612060800",
-      "articles/2026/12/acer-pm1-portable-display-philippines/image-4.webp?v=202612060800"
+      "articles/2026/12/acer-pm1-portable-display-philippines/image-1.webp?v=202612060801",
+      "articles/2026/12/acer-pm1-portable-display-philippines/image-2.webp?v=202612060801",
+      "articles/2026/12/acer-pm1-portable-display-philippines/image-3.webp?v=202612060801",
+      "articles/2026/12/acer-pm1-portable-display-philippines/image-4.webp?v=202612060801"
     ],
-    "image": "https://viper.ph/api/media/articles/2026/12/acer-pm1-portable-display-philippines/featured.webp?v=202612060800",
-    "imageAlt": "Portable display beside a laptop for mobile work",
+    "image": "https://viper.ph/api/media/articles/2026/12/acer-pm1-portable-display-philippines/featured.webp?v=202612060801",
+    "imageAlt": "Acer PM1 portable monitor product image with Full HD and USB-C features",
     "imageWidth": 1280,
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/acer-pm1-portable-display-philippines/",
     "description": "Acer is bringing the PM1 portable display to the Philippines for PHP 4,999, with a 15.6-inch Full HD panel, HDR10, USB-C, and mobile productivity.",
-    "bodySha256": "507bdf56405861aec2c8efb5150fdfcbdbe9494257b19ce0a8696eaeae5353a4",
+    "bodySha256": "1a562007bc0f4958dfeda6a300ec0dbc1beb6a492f8692cc9268b655f9fe7235",
     "publisherStatus": "published",
     "publicationSlot": "08:00"
   },
