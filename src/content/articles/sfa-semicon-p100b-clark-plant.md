@@ -12,10 +12,10 @@ seo_title: SFA Semicon Clark Plant | Viper
 seo_description: SFA Semicon will invest over ₱100 billion to expand its Clark semiconductor site, strengthening Philippine exports, jobs, and AI supply-chain capacity.
 canonical_url: https://viper.ph/sfa-semicon-p100b-clark-plant/
 featured_image_key: articles/2026/12/sfa-semicon-p100b-clark-plant/featured.webp
-featured_image_url: https://viper.ph/api/media/articles/2026/12/sfa-semicon-p100b-clark-plant/featured.webp?v=202612070600
-featured_image_alt: Aerial view of SFA Semicon's Clark semiconductor facility
-featured_image_license: Publisher-provided editorial image used with source credit for reporting
-featured_image_credit: The Philippine Star / SFA Semicon
+featured_image_url: https://viper.ph/api/media/articles/2026/12/sfa-semicon-p100b-clark-plant/featured.webp?v=202612070814
+featured_image_alt: SFA Semicon Philippines Corporation facility entrance in Clark
+featured_image_license: User-provided official SFA Semicon image
+featured_image_credit: User-provided SFA Semicon featured image
 featured_image_source_url: https://www.philstar.com/business/2026/12/07/2575001/sfa-semicon-invests-over-p100-billion-expand-clark-site
 featured_image_rights_cleared: true
 featured_image_width: 1280
