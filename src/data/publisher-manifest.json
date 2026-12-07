@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-07/08:00",
+      "idempotency_key": "2026-12-07/08:00",
+      "day": "2026-12-07",
+      "slot": "08:00",
+      "slug": "infinix-hot-70-pro-5g-philippines-launch",
+      "title": "Infinix HOT 70 Pro 5G Launches Dec. 18",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Gadgets"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "d51ad6eb17143637e47032eb801fc30ddc67f418a311ac94ee3514f81baf62b7"
+    },
+    {
       "slot_key": "2026-12-07/06:00",
       "idempotency_key": "2026-12-07/06:00",
       "day": "2026-12-07",
@@ -7221,6 +7237,11 @@
     "2026-12-07": {
       "2026-12-07/06:00": {
         "slug": "sfa-semicon-p100b-clark-plant",
+        "status": "published",
+        "managed": true
+      },
+      "2026-12-07/08:00": {
+        "slug": "infinix-hot-70-pro-5g-philippines-launch",
         "status": "published",
         "managed": true
       }
