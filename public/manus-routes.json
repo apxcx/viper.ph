@@ -1,6 +1,10 @@
 {
   "routes": [
     {
+      "path": "/converge-ibpap-agentic-ai-guardrails/",
+      "title": "Converge, IBPAP Set Agentic AI Guardrails | Viper.ph"
+    },
+    {
       "path": "/infinix-hot-70-pro-5g-philippines-launch/",
       "title": "Infinix HOT 70 Pro 5G Launches Dec. 18 | Viper.ph"
     },

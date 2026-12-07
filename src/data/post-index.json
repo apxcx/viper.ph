@@ -1,5 +1,32 @@
 [
   {
+    "slug": "converge-ibpap-agentic-ai-guardrails",
+    "title": "Converge, IBPAP Set Agentic AI Guardrails",
+    "date": "2026-12-07T10:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "AI"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/converge-ibpap-agentic-ai-guardrails/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/converge-ibpap-agentic-ai-guardrails/image-1.webp?v=202612071000",
+      "articles/2026/12/converge-ibpap-agentic-ai-guardrails/image-2.webp?v=202612071000",
+      "articles/2026/12/converge-ibpap-agentic-ai-guardrails/image-3.webp?v=202612071000",
+      "articles/2026/12/converge-ibpap-agentic-ai-guardrails/image-4.webp?v=202612071000"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/converge-ibpap-agentic-ai-guardrails/featured.webp?v=202612071000",
+    "imageAlt": "Converge and IBPAP leaders at an agentic AI forum in the Philippines",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/converge-ibpap-agentic-ai-guardrails/",
+    "description": "Converge and IBPAP brought Philippine IT-BPM leaders together to discuss agentic AI risks, governance, cybersecurity, and infrastructure readiness.",
+    "bodySha256": "ecb83e76ed7211ad366d2b3e6d648e25d96c69450aa47cd41af232ef69c80f24",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "infinix-hot-70-pro-5g-philippines-launch",
     "title": "Infinix HOT 70 Pro 5G Launches Dec. 18",
     "date": "2026-12-07T08:00:00+08:00",

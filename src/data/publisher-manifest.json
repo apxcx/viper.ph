@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-07/10:00",
+      "idempotency_key": "2026-12-07/10:00",
+      "day": "2026-12-07",
+      "slot": "10:00",
+      "slug": "converge-ibpap-agentic-ai-guardrails",
+      "title": "Converge, IBPAP Set Agentic AI Guardrails",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "AI"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "ecb83e76ed7211ad366d2b3e6d648e25d96c69450aa47cd41af232ef69c80f24"
+    },
+    {
       "slot_key": "2026-12-07/08:00",
       "idempotency_key": "2026-12-07/08:00",
       "day": "2026-12-07",
@@ -7242,6 +7258,11 @@
       },
       "2026-12-07/08:00": {
         "slug": "infinix-hot-70-pro-5g-philippines-launch",
+        "status": "published",
+        "managed": true
+      },
+      "2026-12-07/10:00": {
+        "slug": "converge-ibpap-agentic-ai-guardrails",
         "status": "published",
         "managed": true
       }
