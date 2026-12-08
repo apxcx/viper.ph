@@ -39,17 +39,17 @@
     "imageKey": "articles/2026/12/fraud-cost-ph-firms-63-percent/featured.webp",
     "imageKeys": [
       "articles/2026/12/fraud-cost-ph-firms-63-percent/image-1.webp?v=202612080805",
-      "articles/2026/12/fraud-cost-ph-firms-63-percent/image-2.webp?v=202612080805",
+      "articles/2026/12/fraud-cost-ph-firms-63-percent/image-2.webp?v=202612080834",
       "articles/2026/12/fraud-cost-ph-firms-63-percent/image-3.webp?v=202612080805",
-      "articles/2026/12/fraud-cost-ph-firms-63-percent/image-4.webp?v=202612080805"
+      "articles/2026/12/fraud-cost-ph-firms-63-percent/image-4.webp?v=202612080834"
     ],
-    "image": "https://viper.ph/api/media/articles/2026/12/fraud-cost-ph-firms-63-percent/featured.webp?v=202612080805",
-    "imageAlt": "Cybersecurity visual representing digital fraud and risk",
+    "image": "https://viper.ph/api/media/articles/2026/12/fraud-cost-ph-firms-63-percent/featured.webp?v=202612080834",
+    "imageAlt": "Hand using a smartphone while reviewing a suspicious verification message",
     "imageWidth": 1280,
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/fraud-cost-ph-firms-63-percent/",
     "description": "A TransUnion survey says Philippine firms lost 6.3% of annual revenue to fraud, with scams and account takeovers driving concern across digital channels.",
-    "bodySha256": "d4983eee7aaca72fc66fc0b684f5d18e31bba6da39e4c7b179623998f9c2c95d",
+    "bodySha256": "4a394f1940f4e470cc9945f3c00039c937622a298a9404db74b464dea5740d45",
     "publisherStatus": "published",
     "publicationSlot": "08:00"
   },
