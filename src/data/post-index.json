@@ -1,5 +1,32 @@
 [
   {
+    "slug": "byd-ti-7-philippines-2027",
+    "title": "BYD Ti 7 Coming to PH in 2027",
+    "date": "2026-12-08T10:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "Electric Vehicles"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/byd-ti-7-philippines-2027/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/byd-ti-7-philippines-2027/image-1.webp?v=202612080805",
+      "articles/2026/12/byd-ti-7-philippines-2027/image-2.webp?v=202612080805",
+      "articles/2026/12/byd-ti-7-philippines-2027/image-3.webp?v=202612080805",
+      "articles/2026/12/byd-ti-7-philippines-2027/image-4.webp?v=202612080805"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/byd-ti-7-philippines-2027/featured.webp?v=202612080805",
+    "imageAlt": "BYD Ti 7 official Philippines arrival announcement image",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/byd-ti-7-philippines-2027/",
+    "description": "BYD Cars Philippines confirms the Ti 7 SUV will arrive in the first half of 2027, expanding its local electrified lineup with hybrid technology today.",
+    "bodySha256": "9d66164c134e3442e78239d47831b9c93f839121a427f016088d421f518fbc1f",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "fraud-cost-ph-firms-63-percent",
     "title": "Fraud Costs Philippine Firms 6.3%",
     "date": "2026-12-08T08:00:00+08:00",

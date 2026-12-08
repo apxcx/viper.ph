@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-08/10:00",
+      "idempotency_key": "2026-12-08/10:00",
+      "day": "2026-12-08",
+      "slot": "10:00",
+      "slug": "byd-ti-7-philippines-2027",
+      "title": "BYD Ti 7 Coming to PH in 2027",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Electric Vehicles"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "9d66164c134e3442e78239d47831b9c93f839121a427f016088d421f518fbc1f"
+    },
+    {
       "slot_key": "2026-12-08/08:00",
       "idempotency_key": "2026-12-08/08:00",
       "day": "2026-12-08",
@@ -7331,6 +7347,11 @@
   ],
   "days": {
     "2026-12-08": {
+      "2026-12-08/10:00": {
+        "slug": "byd-ti-7-philippines-2027",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-08/08:00": {
         "slug": "fraud-cost-ph-firms-63-percent",
         "status": "published",
