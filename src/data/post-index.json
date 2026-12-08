@@ -12,9 +12,9 @@
     "imageKey": "articles/2026/12/byd-ti-7-philippines-2027/featured.webp",
     "imageKeys": [
       "articles/2026/12/byd-ti-7-philippines-2027/image-1.webp?v=202612080805",
-      "articles/2026/12/byd-ti-7-philippines-2027/image-2.webp?v=202612080805",
-      "articles/2026/12/byd-ti-7-philippines-2027/image-3.webp?v=202612080805",
-      "articles/2026/12/byd-ti-7-philippines-2027/image-4.webp?v=202612080805"
+      "articles/2026/12/byd-ti-7-philippines-2027/image-2.webp?v=202612080838",
+      "articles/2026/12/byd-ti-7-philippines-2027/image-3.webp?v=202612080838",
+      "articles/2026/12/byd-ti-7-philippines-2027/image-4.webp?v=202612080838"
     ],
     "image": "https://viper.ph/api/media/articles/2026/12/byd-ti-7-philippines-2027/featured.webp?v=202612080805",
     "imageAlt": "BYD Ti 7 official Philippines arrival announcement image",
@@ -22,7 +22,7 @@
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/byd-ti-7-philippines-2027/",
     "description": "BYD Cars Philippines confirms the Ti 7 SUV will arrive in the first half of 2027, expanding its local electrified lineup with hybrid technology today.",
-    "bodySha256": "9d66164c134e3442e78239d47831b9c93f839121a427f016088d421f518fbc1f",
+    "bodySha256": "14add2a9b64f8a7b7b38645605f0f453ab12de0f0d90ad684dfdf8a1387e1032",
     "publisherStatus": "published",
     "publicationSlot": "10:00"
   },
