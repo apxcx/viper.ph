@@ -12,10 +12,10 @@ seo_title: PLDT Home Smart-Home Deals | Viper
 seo_description: PLDT Home pairs Fiber plans with discounted smart devices nationwide through December 31, giving Filipino households more ways to build connected homes.
 canonical_url: https://viper.ph/pldt-home-smart-home-deals/
 featured_image_key: articles/2026/12/pldt-home-smart-home-deals/featured.webp
-featured_image_url: https://viper.ph/api/media/articles/2026/12/pldt-home-smart-home-deals/featured.webp?v=202612080805
-featured_image_alt: Smart-home devices offered through the PLDT Home and Next Upgrade holiday promo
-featured_image_license: Publisher-hosted promotional image; editorial use with source credit
-featured_image_credit: Manila Standard / PLDT Home
+featured_image_url: https://viper.ph/api/media/articles/2026/12/pldt-home-smart-home-deals/featured.webp?v=202612080827
+featured_image_alt: PLDT Home and Next Upgrade smart-home holiday promotion graphic
+featured_image_license: User-provided PLDT Home promotional image
+featured_image_credit: User-provided PLDT Home image
 featured_image_source_url: https://manilastandard.net/tech/gadgets/314827925/level-up-your-smart-home-with-pldt-homes-exclusive-gadget-deals.html
 featured_image_rights_cleared: true
 featured_image_width: 1280
