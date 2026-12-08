@@ -1,5 +1,32 @@
 [
   {
+    "slug": "pldt-home-smart-home-deals",
+    "title": "PLDT Home Offers Smart-Home Deals",
+    "date": "2026-12-08T06:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "Gadgets"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/pldt-home-smart-home-deals/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/pldt-home-smart-home-deals/image-1.webp?v=202612080805",
+      "articles/2026/12/pldt-home-smart-home-deals/image-2.webp?v=202612080805",
+      "articles/2026/12/pldt-home-smart-home-deals/image-3.webp?v=202612080805",
+      "articles/2026/12/pldt-home-smart-home-deals/image-4.webp?v=202612080805"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/pldt-home-smart-home-deals/featured.webp?v=202612080805",
+    "imageAlt": "Smart-home devices offered through the PLDT Home and Next Upgrade holiday promo",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/pldt-home-smart-home-deals/",
+    "description": "PLDT Home pairs Fiber plans with discounted smart devices nationwide through December 31, giving Filipino households more ways to build connected homes.",
+    "bodySha256": "6cacc97964cb3afb41d67c9dc8aed6e386b203fc69032015caa60a5a7c27b018",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "converge-ibpap-agentic-ai-guardrails",
     "title": "Converge, IBPAP Set Agentic AI Guardrails",
     "date": "2026-12-07T10:00:00+08:00",

@@ -1,14 +1,6 @@
 {
   "routes": [
     {
-      "path": "/converge-ibpap-agentic-ai-guardrails/",
-      "title": "Converge, IBPAP Set Agentic AI Guardrails | Viper.ph"
-    },
-    {
-      "path": "/infinix-hot-70-pro-5g-philippines-launch/",
-      "title": "Infinix HOT 70 Pro 5G Launches Dec. 18 | Viper.ph"
-    },
-    {
       "path": "/",
       "title": "Viper.ph | Philippine Tech News"
     },
@@ -313,12 +305,28 @@
       "title": "Auto | Viper.ph"
     },
     {
+      "path": "/pldt-home-smart-home-deals/",
+      "title": "PLDT Home Offers Smart-Home Deals | Viper.ph"
+    },
+    {
+      "path": "/converge-ibpap-agentic-ai-guardrails/",
+      "title": "Converge, IBPAP Set Agentic AI Guardrails | Viper.ph"
+    },
+    {
+      "path": "/infinix-hot-70-pro-5g-philippines-launch/",
+      "title": "Infinix HOT 70 Pro 5G Launches Dec. 18 | Viper.ph"
+    },
+    {
       "path": "/sfa-semicon-p100b-clark-plant/",
       "title": "SFA Semicon Plans ₱100B Clark Plant | Viper.ph"
     },
     {
       "path": "/insta360-x6-harry-potter-philippines/",
       "title": "Insta360 X6 Harry Potter Edition Lands in PH | Viper.ph"
+    },
+    {
+      "path": "/5-best-ergonomic-mice-in-the-philippines-for-2026-save-your-wrists-hustle-better/",
+      "title": "5 Best Ergonomic Mice in the Philippines for 2026: Save Your Wrists, Hustle Better | Viper.ph"
     },
     {
       "path": "/acer-pm1-portable-display-philippines/",
@@ -331,6 +339,10 @@
     {
       "path": "/philippine-banks-core-modernization-2027/",
       "title": "Philippine Banks Put Core Modernization First | Viper.ph"
+    },
+    {
+      "path": "/orico-2-5-inch-sata-ssd-hdd-enclosure-review/",
+      "title": "Reviving Old Drives: A Comprehensive Look at ORICO External 2.5 Inch SATA SSD/HDD Enclosure | Viper.ph"
     },
     {
       "path": "/maya-mobile-check-deposit/",

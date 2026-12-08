@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-08/06:00",
+      "idempotency_key": "2026-12-08/06:00",
+      "day": "2026-12-08",
+      "slot": "06:00",
+      "slug": "pldt-home-smart-home-deals",
+      "title": "PLDT Home Offers Smart-Home Deals",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Gadgets"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "6cacc97964cb3afb41d67c9dc8aed6e386b203fc69032015caa60a5a7c27b018"
+    },
+    {
       "slot_key": "2026-12-07/10:00",
       "idempotency_key": "2026-12-07/10:00",
       "day": "2026-12-07",
@@ -56,6 +72,22 @@
       "content_sha256": "c4642bfed7811c30b706018c1cd673f1ec0f14e97777dbdfa5b425c5d41f174d"
     },
     {
+      "slot_key": "legacy/2026-12-06/5-best-ergonomic-mice-in-the-philippines-for-2026-save-your-wrists-hustle-better",
+      "idempotency_key": "legacy/2026-12-06/5-best-ergonomic-mice-in-the-philippines-for-2026-save-your-wrists-hustle-better",
+      "day": "2026-12-06",
+      "slot": "legacy",
+      "slug": "5-best-ergonomic-mice-in-the-philippines-for-2026-save-your-wrists-hustle-better",
+      "title": "5 Best Ergonomic Mice in the Philippines for 2026: Save Your Wrists, Hustle Better",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 8,
+      "content_sha256": "a0c18f60e51347e470d74eabed4828cf1e96a199a84f0602560be80c84e3eb1b"
+    },
+    {
       "slot_key": "2026-12-06/10:00",
       "idempotency_key": "2026-12-06/10:00",
       "day": "2026-12-06",
@@ -102,6 +134,22 @@
       "source_count": 1,
       "body_image_count": 4,
       "content_sha256": "4cc3b31669c0ac4f34025c3f5bd60fe4893bd71ac4227653b4d75d2d2a2746b1"
+    },
+    {
+      "slot_key": "legacy/2026-12-05/orico-2-5-inch-sata-ssd-hdd-enclosure-review",
+      "idempotency_key": "legacy/2026-12-05/orico-2-5-inch-sata-ssd-hdd-enclosure-review",
+      "day": "2026-12-05",
+      "slot": "legacy",
+      "slug": "orico-2-5-inch-sata-ssd-hdd-enclosure-review",
+      "title": "Reviving Old Drives: A Comprehensive Look at ORICO External 2.5 Inch SATA SSD/HDD Enclosure",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "00ebd38837efe93ab85b1c5de1a2f45e34ab17d3ad41de6ba4614eed2ae23386"
     },
     {
       "slot_key": "2026-12-05/10:00",
@@ -7250,9 +7298,16 @@
     }
   ],
   "days": {
+    "2026-12-08": {
+      "2026-12-08/06:00": {
+        "slug": "pldt-home-smart-home-deals",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-12-07": {
-      "2026-12-07/06:00": {
-        "slug": "sfa-semicon-p100b-clark-plant",
+      "2026-12-07/10:00": {
+        "slug": "converge-ibpap-agentic-ai-guardrails",
         "status": "published",
         "managed": true
       },
@@ -7261,13 +7316,18 @@
         "status": "published",
         "managed": true
       },
-      "2026-12-07/10:00": {
-        "slug": "converge-ibpap-agentic-ai-guardrails",
+      "2026-12-07/06:00": {
+        "slug": "sfa-semicon-p100b-clark-plant",
         "status": "published",
         "managed": true
       }
     },
     "2026-12-06": {
+      "legacy/2026-12-06/5-best-ergonomic-mice-in-the-philippines-for-2026-save-your-wrists-hustle-better": {
+        "slug": "5-best-ergonomic-mice-in-the-philippines-for-2026-save-your-wrists-hustle-better",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-12-06/10:00": {
         "slug": "insta360-x6-harry-potter-philippines",
         "status": "published",
@@ -7285,6 +7345,11 @@
       }
     },
     "2026-12-05": {
+      "legacy/2026-12-05/orico-2-5-inch-sata-ssd-hdd-enclosure-review": {
+        "slug": "orico-2-5-inch-sata-ssd-hdd-enclosure-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-12-05/10:00": {
         "slug": "philippine-banks-core-modernization-2027",
         "status": "published",
