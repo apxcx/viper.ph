@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-08/08:00",
+      "idempotency_key": "2026-12-08/08:00",
+      "day": "2026-12-08",
+      "slot": "08:00",
+      "slug": "fraud-cost-ph-firms-63-percent",
+      "title": "Fraud Costs Philippine Firms 6.3%",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Fintech and Banking Tech"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "d4983eee7aaca72fc66fc0b684f5d18e31bba6da39e4c7b179623998f9c2c95d"
+    },
+    {
       "slot_key": "2026-12-08/06:00",
       "idempotency_key": "2026-12-08/06:00",
       "day": "2026-12-08",
@@ -22,6 +38,22 @@
       "source_count": 2,
       "body_image_count": 4,
       "content_sha256": "6cacc97964cb3afb41d67c9dc8aed6e386b203fc69032015caa60a5a7c27b018"
+    },
+    {
+      "slot_key": "legacy/2026-12-07/akavo-super-fast-charging-multi-port-charger-150w-review",
+      "idempotency_key": "legacy/2026-12-07/akavo-super-fast-charging-multi-port-charger-150w-review",
+      "day": "2026-12-07",
+      "slot": "legacy",
+      "slug": "akavo-super-fast-charging-multi-port-charger-150w-review",
+      "title": "AKAVO Super Fast Charging Multi Port Charger 150W Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "c8e70aa3074af0747c3cbac335ed48581c1ab3e8c69a85d84352737cfd3917b4"
     },
     {
       "slot_key": "2026-12-07/10:00",
@@ -7299,6 +7331,11 @@
   ],
   "days": {
     "2026-12-08": {
+      "2026-12-08/08:00": {
+        "slug": "fraud-cost-ph-firms-63-percent",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-08/06:00": {
         "slug": "pldt-home-smart-home-deals",
         "status": "published",
@@ -7306,6 +7343,11 @@
       }
     },
     "2026-12-07": {
+      "legacy/2026-12-07/akavo-super-fast-charging-multi-port-charger-150w-review": {
+        "slug": "akavo-super-fast-charging-multi-port-charger-150w-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-12-07/10:00": {
         "slug": "converge-ibpap-agentic-ai-guardrails",
         "status": "published",

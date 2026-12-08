@@ -1,5 +1,32 @@
 [
   {
+    "slug": "fraud-cost-ph-firms-63-percent",
+    "title": "Fraud Costs Philippine Firms 6.3%",
+    "date": "2026-12-08T08:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "Fintech and Banking Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/fraud-cost-ph-firms-63-percent/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/fraud-cost-ph-firms-63-percent/image-1.webp?v=202612080805",
+      "articles/2026/12/fraud-cost-ph-firms-63-percent/image-2.webp?v=202612080805",
+      "articles/2026/12/fraud-cost-ph-firms-63-percent/image-3.webp?v=202612080805",
+      "articles/2026/12/fraud-cost-ph-firms-63-percent/image-4.webp?v=202612080805"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/fraud-cost-ph-firms-63-percent/featured.webp?v=202612080805",
+    "imageAlt": "Cybersecurity visual representing digital fraud and risk",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/fraud-cost-ph-firms-63-percent/",
+    "description": "A TransUnion survey says Philippine firms lost 6.3% of annual revenue to fraud, with scams and account takeovers driving concern across digital channels.",
+    "bodySha256": "d4983eee7aaca72fc66fc0b684f5d18e31bba6da39e4c7b179623998f9c2c95d",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "pldt-home-smart-home-deals",
     "title": "PLDT Home Offers Smart-Home Deals",
     "date": "2026-12-08T06:00:00+08:00",
