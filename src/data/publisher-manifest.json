@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-09/10:00",
+      "idempotency_key": "2026-12-09/10:00",
+      "day": "2026-12-09",
+      "slot": "10:00",
+      "slug": "nothing-screen-free-ai-device",
+      "title": "Nothing Unveils Screen-Free AI Device",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Gadgets"
+      ],
+      "source_count": 3,
+      "body_image_count": 4,
+      "content_sha256": "3e27b3fa93f81cfc5fde35fb2a478b4f48c3931f2cf167966e483142f6ec7b59"
+    },
+    {
       "slot_key": "2026-12-09/08:00",
       "idempotency_key": "2026-12-09/08:00",
       "day": "2026-12-09",
@@ -7379,6 +7395,11 @@
   ],
   "days": {
     "2026-12-09": {
+      "2026-12-09/10:00": {
+        "slug": "nothing-screen-free-ai-device",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-09/08:00": {
         "slug": "inco-ai-inference-funding",
         "status": "published",

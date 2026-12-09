@@ -1,5 +1,32 @@
 [
   {
+    "slug": "nothing-screen-free-ai-device",
+    "title": "Nothing Unveils Screen-Free AI Device",
+    "date": "2026-12-09T10:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "Gadgets"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/nothing-screen-free-ai-device/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/nothing-screen-free-ai-device/image-1.webp?v=202612090801",
+      "articles/2026/12/nothing-screen-free-ai-device/image-2.webp?v=202612090801",
+      "articles/2026/12/nothing-screen-free-ai-device/image-3.webp?v=202612090801",
+      "articles/2026/12/nothing-screen-free-ai-device/image-4.webp?v=202612090801"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/nothing-screen-free-ai-device/featured.webp?v=202612090801",
+    "imageAlt": "Nothing Phone shown from the rear",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/nothing-screen-free-ai-device/",
+    "description": "Nothing has unveiled its first AI-native device without a screen, positioning context and voice interaction as alternatives to phone-centered AI use.",
+    "bodySha256": "3e27b3fa93f81cfc5fde35fb2a478b4f48c3931f2cf167966e483142f6ec7b59",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "inco-ai-inference-funding",
     "title": "Inco AI Raises $45M to Speed Inference",
     "date": "2026-12-09T08:00:00+08:00",
