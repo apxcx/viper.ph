@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-09/08:00",
+      "idempotency_key": "2026-12-09/08:00",
+      "day": "2026-12-09",
+      "slot": "08:00",
+      "slug": "inco-ai-inference-funding",
+      "title": "Inco AI Raises $45M to Speed Inference",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "AI"
+      ],
+      "source_count": 3,
+      "body_image_count": 4,
+      "content_sha256": "1ce14ae52c3e8c00defd08186681f0a8ee1a3b479883197944d155fcd18bb036"
+    },
+    {
       "slot_key": "2026-12-09/06:00",
       "idempotency_key": "2026-12-09/06:00",
       "day": "2026-12-09",
@@ -7363,6 +7379,11 @@
   ],
   "days": {
     "2026-12-09": {
+      "2026-12-09/08:00": {
+        "slug": "inco-ai-inference-funding",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-09/06:00": {
         "slug": "uk-social-media-age-16-may-2027",
         "status": "published",

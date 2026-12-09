@@ -1,5 +1,32 @@
 [
   {
+    "slug": "inco-ai-inference-funding",
+    "title": "Inco AI Raises $45M to Speed Inference",
+    "date": "2026-12-09T08:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "AI"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/inco-ai-inference-funding/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/inco-ai-inference-funding/image-1.webp?v=202612090801",
+      "articles/2026/12/inco-ai-inference-funding/image-2.webp?v=202612090801",
+      "articles/2026/12/inco-ai-inference-funding/image-3.webp?v=202612090801",
+      "articles/2026/12/inco-ai-inference-funding/image-4.webp?v=202612090801"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/inco-ai-inference-funding/featured.webp?v=202612090801",
+    "imageAlt": "Rows of server racks inside a data center",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/inco-ai-inference-funding/",
+    "description": "Inco AI raised $45 million to optimize model inference with AI agents, targeting lower latency and computing costs for enterprise workloads for firms.",
+    "bodySha256": "1ce14ae52c3e8c00defd08186681f0a8ee1a3b479883197944d155fcd18bb036",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "uk-social-media-age-16-may-2027",
     "title": "UK Sets Social Media Age at 16",
     "date": "2026-12-09T06:00:00+08:00",
