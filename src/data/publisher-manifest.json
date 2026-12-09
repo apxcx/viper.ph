@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-09/06:00",
+      "idempotency_key": "2026-12-09/06:00",
+      "day": "2026-12-09",
+      "slot": "06:00",
+      "slug": "uk-social-media-age-16-may-2027",
+      "title": "UK Sets Social Media Age at 16",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "International Tech"
+      ],
+      "source_count": 3,
+      "body_image_count": 4,
+      "content_sha256": "a51d29b111c466ad7d171c973f2c2a613d3531475bf788896655bf21f2460ae0"
+    },
+    {
       "slot_key": "2026-12-08/10:00",
       "idempotency_key": "2026-12-08/10:00",
       "day": "2026-12-08",
@@ -7346,6 +7362,13 @@
     }
   ],
   "days": {
+    "2026-12-09": {
+      "2026-12-09/06:00": {
+        "slug": "uk-social-media-age-16-may-2027",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-12-08": {
       "2026-12-08/10:00": {
         "slug": "byd-ti-7-philippines-2027",

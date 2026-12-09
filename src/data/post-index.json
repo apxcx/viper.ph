@@ -1,5 +1,32 @@
 [
   {
+    "slug": "uk-social-media-age-16-may-2027",
+    "title": "UK Sets Social Media Age at 16",
+    "date": "2026-12-09T06:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "International Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/uk-social-media-age-16-may-2027/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/uk-social-media-age-16-may-2027/image-1.webp?v=202612090801",
+      "articles/2026/12/uk-social-media-age-16-may-2027/image-2.webp?v=202612090801",
+      "articles/2026/12/uk-social-media-age-16-may-2027/image-3.webp?v=202612090801",
+      "articles/2026/12/uk-social-media-age-16-may-2027/image-4.webp?v=202612090801"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/uk-social-media-age-16-may-2027/featured.webp?v=202612090801",
+    "imageAlt": "Social media app icons on a smartphone screen",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/uk-social-media-age-16-may-2027/",
+    "description": "The UK will require age checks for social-media accounts from May 2027, while messaging, education, music, and gaming services remain exempt today.",
+    "bodySha256": "a51d29b111c466ad7d171c973f2c2a613d3531475bf788896655bf21f2460ae0",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "byd-ti-7-philippines-2027",
     "title": "BYD Ti 7 Coming to PH in 2027",
     "date": "2026-12-08T10:00:00+08:00",
