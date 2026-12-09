@@ -12,11 +12,11 @@ seo_title: UK Social Media Age Rises to 16 | Viper
 seo_description: The UK will require age checks for social-media accounts from May 2027, while messaging, education, music, and gaming services remain exempt today.
 canonical_url: https://viper.ph/uk-social-media-age-16-may-2027/
 featured_image_key: articles/2026/12/uk-social-media-age-16-may-2027/featured.webp
-featured_image_url: https://viper.ph/api/media/articles/2026/12/uk-social-media-age-16-may-2027/featured.webp?v=202612090801
-featured_image_alt: Social media app icons on a smartphone screen
-featured_image_license: CC BY 2.0
-featured_image_credit: Pedro Ribeiro Simões via Wikimedia Commons
-featured_image_source_url: https://commons.wikimedia.org/wiki/File:Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg
+featured_image_url: https://viper.ph/api/media/articles/2026/12/uk-social-media-age-16-may-2027/featured.webp?v=202612090847
+featured_image_alt: Social media apps displayed on a smartphone against the Union Jack
+featured_image_license: User-provided image; rights cleared by uploader
+featured_image_credit: User-provided attachment
+featured_image_source_url: https://viper.ph/uk-social-media-age-16-may-2027/
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
