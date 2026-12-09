@@ -27,6 +27,30 @@
     "publicationSlot": "10:00"
   },
   {
+    "slug": "trovanco-gradient-side-engraved-translucent-pbt-keycaps-review",
+    "title": "TROVANCO Gradient Side-Engraved Translucent PBT Keycaps Review: Aesthetic Upgrade for Mechanical Keyboards",
+    "date": "2026-12-09T09:00:00+08:00",
+    "modified": null,
+    "author": "The Dig Editorial Team",
+    "categories": [
+      "Reviews"
+    ],
+    "tags": [
+      "mechanical keyboards",
+      "desk setup"
+    ],
+    "imageKey": "articles/2026/12/trovanco-gradient-side-engraved-translucent-pbt-keycaps-review/image1.png",
+    "imageKeys": [],
+    "image": "https://viper.ph/media/articles/2026/12/trovanco-gradient-side-engraved-translucent-pbt-keycaps-review/image1.png",
+    "imageAlt": "TROVANCO gradient pink and black side-engraved translucent PBT keycaps on a mechanical keyboard",
+    "imageWidth": 523,
+    "imageHeight": 544,
+    "sourceUrl": "https://viper.ph/trovanco-gradient-side-engraved-translucent-pbt-keycaps-review/",
+    "description": "Upgrade a mechanical keyboard with TROVANCO Gradient Side-Engraved Translucent PBT Keycaps, combining durable PBT construction, clean side legends, RGB-friendly translucency, and compatibility with popular Cherry MX-style layouts.",
+    "bodySha256": "6b0e0c9ae7fe0d1657967f64d20eb6095af076125bc3e453146b9ba0051f9c9e",
+    "publisherStatus": "legacy-migrated"
+  },
+  {
     "slug": "inco-ai-inference-funding",
     "title": "Inco AI Raises $45M to Speed Inference",
     "date": "2026-12-09T08:00:00+08:00",
