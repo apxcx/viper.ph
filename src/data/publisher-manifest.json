@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-10/10:00",
+      "idempotency_key": "2026-12-10/10:00",
+      "day": "2026-12-10",
+      "slot": "10:00",
+      "slug": "dnd-cybersecurity-ai-space-defense",
+      "title": "DND Puts Cybersecurity at Defense Core",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "PH Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "1bd4603fdc2321d9ec852bc5baec70582a6c650e880a6d39e7c60629058ba7b3"
+    },
+    {
       "slot_key": "2026-12-10/08:00",
       "idempotency_key": "2026-12-10/08:00",
       "day": "2026-12-10",
@@ -7459,6 +7475,11 @@
   ],
   "days": {
     "2026-12-10": {
+      "2026-12-10/10:00": {
+        "slug": "dnd-cybersecurity-ai-space-defense",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-10/08:00": {
         "slug": "hustle-ph-ai-market-research",
         "status": "published",
