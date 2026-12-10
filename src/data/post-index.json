@@ -1,5 +1,32 @@
 [
   {
+    "slug": "aboitizpower-cebu-battery-storage",
+    "title": "AboitizPower Switches On Cebu Battery System",
+    "date": "2026-12-10T06:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "PH Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/aboitizpower-cebu-battery-storage/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/aboitizpower-cebu-battery-storage/image-1.webp?v=202612100600",
+      "articles/2026/12/aboitizpower-cebu-battery-storage/image-2.webp?v=202612100600",
+      "articles/2026/12/aboitizpower-cebu-battery-storage/image-3.webp?v=202612100600",
+      "articles/2026/12/aboitizpower-cebu-battery-storage/image-4.webp?v=202612100600"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/aboitizpower-cebu-battery-storage/featured.webp?v=202612100600",
+    "imageAlt": "Industrial battery storage containers",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/aboitizpower-cebu-battery-storage/",
+    "description": "AboitizPower switched on a 13-MW Cebu battery system with 44.7 MWh of storage to provide fast grid support for the Visayas power network and reserves.",
+    "bodySha256": "9a1a046b86cffb2f4bd0c589839c8a0ab310ceb295cc11dabdc83b24b2b02310",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "nothing-screen-free-ai-device",
     "title": "Nothing Unveils Screen-Free AI Device",
     "date": "2026-12-09T10:00:00+08:00",

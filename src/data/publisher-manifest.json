@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-10/06:00",
+      "idempotency_key": "2026-12-10/06:00",
+      "day": "2026-12-10",
+      "slot": "06:00",
+      "slug": "aboitizpower-cebu-battery-storage",
+      "title": "AboitizPower Switches On Cebu Battery System",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "PH Tech"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "9a1a046b86cffb2f4bd0c589839c8a0ab310ceb295cc11dabdc83b24b2b02310"
+    },
+    {
       "slot_key": "2026-12-09/10:00",
       "idempotency_key": "2026-12-09/10:00",
       "day": "2026-12-09",
@@ -7394,6 +7410,13 @@
     }
   ],
   "days": {
+    "2026-12-10": {
+      "2026-12-10/06:00": {
+        "slug": "aboitizpower-cebu-battery-storage",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-12-09": {
       "2026-12-09/10:00": {
         "slug": "nothing-screen-free-ai-device",
