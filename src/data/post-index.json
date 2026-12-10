@@ -1,5 +1,32 @@
 [
   {
+    "slug": "hustle-ph-ai-market-research",
+    "title": "Hustle PH Uses AI for Market Research",
+    "date": "2026-12-10T08:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "AI"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/hustle-ph-ai-market-research/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/hustle-ph-ai-market-research/image-1.webp?v=202612100800",
+      "articles/2026/12/hustle-ph-ai-market-research/image-2.webp?v=202612100800",
+      "articles/2026/12/hustle-ph-ai-market-research/image-3.webp?v=202612100800",
+      "articles/2026/12/hustle-ph-ai-market-research/image-4.webp?v=202612100800"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/hustle-ph-ai-market-research/featured.webp?v=202612100800",
+    "imageAlt": "AI applications for small businesses",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/hustle-ph-ai-market-research/",
+    "description": "Hustle PH says its AI research platform combines two million verified Filipino users with human review to deliver faster business insights and surveys.",
+    "bodySha256": "e550fc57bda06bad4788818e5c0bee78e03258e5b5970373c717356cc3b03b0c",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "aboitizpower-cebu-battery-storage",
     "title": "AboitizPower Switches On Cebu Battery System",
     "date": "2026-12-10T06:00:00+08:00",

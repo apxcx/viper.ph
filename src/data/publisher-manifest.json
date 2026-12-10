@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-10/08:00",
+      "idempotency_key": "2026-12-10/08:00",
+      "day": "2026-12-10",
+      "slot": "08:00",
+      "slug": "hustle-ph-ai-market-research",
+      "title": "Hustle PH Uses AI for Market Research",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "AI"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "e550fc57bda06bad4788818e5c0bee78e03258e5b5970373c717356cc3b03b0c"
+    },
+    {
       "slot_key": "2026-12-10/06:00",
       "idempotency_key": "2026-12-10/06:00",
       "day": "2026-12-10",
@@ -22,6 +38,22 @@
       "source_count": 2,
       "body_image_count": 4,
       "content_sha256": "9a1a046b86cffb2f4bd0c589839c8a0ab310ceb295cc11dabdc83b24b2b02310"
+    },
+    {
+      "slot_key": "legacy/2026-12-09/trovanco-gradient-side-engraved-translucent-pbt-keycaps-review",
+      "idempotency_key": "legacy/2026-12-09/trovanco-gradient-side-engraved-translucent-pbt-keycaps-review",
+      "day": "2026-12-09",
+      "slot": "legacy",
+      "slug": "trovanco-gradient-side-engraved-translucent-pbt-keycaps-review",
+      "title": "TROVANCO Gradient Side-Engraved Translucent PBT Keycaps Review: Aesthetic Upgrade for Mechanical Keyboards",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "6b0e0c9ae7fe0d1657967f64d20eb6095af076125bc3e453146b9ba0051f9c9e"
     },
     {
       "slot_key": "2026-12-09/10:00",
@@ -70,6 +102,22 @@
       "source_count": 3,
       "body_image_count": 4,
       "content_sha256": "a51d29b111c466ad7d171c973f2c2a613d3531475bf788896655bf21f2460ae0"
+    },
+    {
+      "slot_key": "legacy/2026-12-08/ldnio-sk2-desktop-charging-station-socket-display-45w-review",
+      "idempotency_key": "legacy/2026-12-08/ldnio-sk2-desktop-charging-station-socket-display-45w-review",
+      "day": "2026-12-08",
+      "slot": "legacy",
+      "slug": "ldnio-sk2-desktop-charging-station-socket-display-45w-review",
+      "title": "Comprehensive Review: LDNIO Desktop Charging Station Socket with Display 45W Fast Charging",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 0,
+      "body_image_count": 3,
+      "content_sha256": "fcff1484117d5dac03f3fb9327a6ce8d7648b3a0dd6473980ecba6497a6babb0"
     },
     {
       "slot_key": "2026-12-08/10:00",
@@ -7411,6 +7459,11 @@
   ],
   "days": {
     "2026-12-10": {
+      "2026-12-10/08:00": {
+        "slug": "hustle-ph-ai-market-research",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-10/06:00": {
         "slug": "aboitizpower-cebu-battery-storage",
         "status": "published",
@@ -7418,6 +7471,11 @@
       }
     },
     "2026-12-09": {
+      "legacy/2026-12-09/trovanco-gradient-side-engraved-translucent-pbt-keycaps-review": {
+        "slug": "trovanco-gradient-side-engraved-translucent-pbt-keycaps-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-12-09/10:00": {
         "slug": "nothing-screen-free-ai-device",
         "status": "published",
@@ -7435,6 +7493,11 @@
       }
     },
     "2026-12-08": {
+      "legacy/2026-12-08/ldnio-sk2-desktop-charging-station-socket-display-45w-review": {
+        "slug": "ldnio-sk2-desktop-charging-station-socket-display-45w-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-12-08/10:00": {
         "slug": "byd-ti-7-philippines-2027",
         "status": "published",
