@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-11/06:00",
+      "idempotency_key": "2026-12-11/06:00",
+      "day": "2026-12-11",
+      "slot": "06:00",
+      "slug": "pbbm-teacher-digital-tools",
+      "title": "PBBM Equips Teachers With Digital Tools",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "PH Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "1cccd99bb3a637176a319be0b64bde9d5aea417be9b7c74f7a462a75c52fa0a8"
+    },
+    {
       "slot_key": "2026-12-10/10:00",
       "idempotency_key": "2026-12-10/10:00",
       "day": "2026-12-10",
@@ -7474,6 +7490,13 @@
     }
   ],
   "days": {
+    "2026-12-11": {
+      "2026-12-11/06:00": {
+        "slug": "pbbm-teacher-digital-tools",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-12-10": {
       "2026-12-10/10:00": {
         "slug": "dnd-cybersecurity-ai-space-defense",
