@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-11/08:00",
+      "idempotency_key": "2026-12-11/08:00",
+      "day": "2026-12-11",
+      "slot": "08:00",
+      "slug": "filipino-game-developers-18m-sales",
+      "title": "Filipino Game Developers See $18M in Sales",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Apps and Software"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "9e093df7a38ecfbc9ae738582e014cf55503ba8e0d9d890bbdd2d3822081fc1a"
+    },
+    {
       "slot_key": "2026-12-11/06:00",
       "idempotency_key": "2026-12-11/06:00",
       "day": "2026-12-11",
@@ -22,6 +38,22 @@
       "source_count": 1,
       "body_image_count": 4,
       "content_sha256": "1cccd99bb3a637176a319be0b64bde9d5aea417be9b7c74f7a462a75c52fa0a8"
+    },
+    {
+      "slot_key": "legacy/2026-12-10/best-seat-cushion-office-wfh-philippines-2026-review",
+      "idempotency_key": "legacy/2026-12-10/best-seat-cushion-office-wfh-philippines-2026-review",
+      "day": "2026-12-10",
+      "slot": "legacy",
+      "slug": "best-seat-cushion-office-wfh-philippines-2026-review",
+      "title": "Best Seat Cushion for Office & WFH in the Philippines (2026)",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 1,
+      "body_image_count": 19,
+      "content_sha256": "4349423fc6866dd67b759923328428542c2e4f3125425c38306bc18eaa069ec3"
     },
     {
       "slot_key": "2026-12-10/10:00",
@@ -7491,6 +7523,11 @@
   ],
   "days": {
     "2026-12-11": {
+      "2026-12-11/08:00": {
+        "slug": "filipino-game-developers-18m-sales",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-11/06:00": {
         "slug": "pbbm-teacher-digital-tools",
         "status": "published",
@@ -7498,6 +7535,11 @@
       }
     },
     "2026-12-10": {
+      "legacy/2026-12-10/best-seat-cushion-office-wfh-philippines-2026-review": {
+        "slug": "best-seat-cushion-office-wfh-philippines-2026-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-12-10/10:00": {
         "slug": "dnd-cybersecurity-ai-space-defense",
         "status": "published",

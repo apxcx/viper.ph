@@ -1,5 +1,32 @@
 [
   {
+    "slug": "filipino-game-developers-18m-sales",
+    "title": "Filipino Game Developers See $18M in Sales",
+    "date": "2026-12-11T08:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "Apps and Software"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/filipino-game-developers-18m-sales/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/filipino-game-developers-18m-sales/image-1.webp?v=2026121100800",
+      "articles/2026/12/filipino-game-developers-18m-sales/image-2.webp?v=2026121100800",
+      "articles/2026/12/filipino-game-developers-18m-sales/image-3.webp?v=2026121100800",
+      "articles/2026/12/filipino-game-developers-18m-sales/image-4.webp?v=2026121100800"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/filipino-game-developers-18m-sales/featured.webp?v=2026121100800",
+    "imageAlt": "Filipino Game Developers See $18M in Sales",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/filipino-game-developers-18m-sales/",
+    "description": "Ten Philippine studios reported about $18 million in potential sales at Bangkok’s Gamescom Asia and Thailand Game Show, the DTI says, after meeting buyers.",
+    "bodySha256": "9e093df7a38ecfbc9ae738582e014cf55503ba8e0d9d890bbdd2d3822081fc1a",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "pbbm-teacher-digital-tools",
     "title": "PBBM Equips Teachers With Digital Tools",
     "date": "2026-12-11T06:00:00+08:00",
