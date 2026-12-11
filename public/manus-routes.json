@@ -29,10 +29,6 @@
       "title": "Thank You for Subscribing | Viper.ph"
     },
     {
-      "path": "/asus-ai-day-manila-local-hardware/",
-      "title": "ASUS AI Day Manila Spotlights Local AI Hardware | Viper.ph"
-    },
-    {
       "path": "/category/ph-tech/",
       "title": "PH Tech | Viper.ph"
     },
@@ -319,6 +315,10 @@
     {
       "path": "/category/auto/",
       "title": "Auto | Viper.ph"
+    },
+    {
+      "path": "/asus-ai-day-manila-local-hardware/",
+      "title": "ASUS AI Day Manila Spotlights Local AI Hardware | Viper.ph"
     },
     {
       "path": "/filipino-game-developers-18m-sales/",

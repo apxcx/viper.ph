@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-11/10:00",
+      "idempotency_key": "2026-12-11/10:00",
+      "day": "2026-12-11",
+      "slot": "10:00",
+      "slug": "asus-ai-day-manila-local-hardware",
+      "title": "ASUS AI Day Manila Spotlights Local AI Hardware",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Gadgets"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "9bea7152cb2a7aa786755e2fad822952ea33d09cfb4cff7945800c01f8581592"
+    },
+    {
       "slot_key": "2026-12-11/08:00",
       "idempotency_key": "2026-12-11/08:00",
       "day": "2026-12-11",
@@ -7523,6 +7539,11 @@
   ],
   "days": {
     "2026-12-11": {
+      "2026-12-11/10:00": {
+        "slug": "asus-ai-day-manila-local-hardware",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-11/08:00": {
         "slug": "filipino-game-developers-18m-sales",
         "status": "published",
