@@ -38,18 +38,18 @@
     "tags": [],
     "imageKey": "articles/2026/12/sans-ai-font-blocks-scraping-bots/featured.webp",
     "imageKeys": [
-      "articles/2026/12/sans-ai-font-blocks-scraping-bots/image-1.webp?v=202612120800",
-      "articles/2026/12/sans-ai-font-blocks-scraping-bots/image-2.webp?v=202612120800",
-      "articles/2026/12/sans-ai-font-blocks-scraping-bots/image-3.webp?v=202612120800",
-      "articles/2026/12/sans-ai-font-blocks-scraping-bots/image-4.webp?v=202612120800"
+      "articles/2026/12/sans-ai-font-blocks-scraping-bots/image-1.webp?v=202612120924",
+      "articles/2026/12/sans-ai-font-blocks-scraping-bots/image-2.webp?v=202612120924",
+      "articles/2026/12/sans-ai-font-blocks-scraping-bots/image-3.webp?v=202612120924",
+      "articles/2026/12/sans-ai-font-blocks-scraping-bots/image-4.webp?v=202612120924"
     ],
-    "image": "https://viper.ph/api/media/articles/2026/12/sans-ai-font-blocks-scraping-bots/featured.webp?v=202612120800",
-    "imageAlt": "Regular letterforms shown in a font specimen",
+    "image": "https://viper.ph/api/media/articles/2026/12/sans-ai-font-blocks-scraping-bots/featured.webp?v=202612120924",
+    "imageAlt": "Sans AI machine-resistant font specimen",
     "imageWidth": 1280,
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/sans-ai-font-blocks-scraping-bots/",
     "description": "RMIT’s Sans AI font keeps text readable to people while scrambling its underlying characters, giving writers a local tool against passive AI scraping.",
-    "bodySha256": "90f5c5e5ce4a6b6e561fca0b604e25c1d3709e07197c4cf1e1ce858171bd1c10",
+    "bodySha256": "6d9a7f0da34cde7a25cb03ff8b634bf41cd512b7c4b06354cb8813fc361f4b9c",
     "publisherStatus": "published",
     "publicationSlot": "08:00"
   },
