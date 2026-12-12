@@ -1,5 +1,32 @@
 [
   {
+    "slug": "sans-ai-font-blocks-scraping-bots",
+    "title": "Sans AI Font Blocks Scraping Bots",
+    "date": "2026-12-12T08:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "Apps and Software"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/sans-ai-font-blocks-scraping-bots/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/sans-ai-font-blocks-scraping-bots/image-1.webp?v=202612120800",
+      "articles/2026/12/sans-ai-font-blocks-scraping-bots/image-2.webp?v=202612120800",
+      "articles/2026/12/sans-ai-font-blocks-scraping-bots/image-3.webp?v=202612120800",
+      "articles/2026/12/sans-ai-font-blocks-scraping-bots/image-4.webp?v=202612120800"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/sans-ai-font-blocks-scraping-bots/featured.webp?v=202612120800",
+    "imageAlt": "Regular letterforms shown in a font specimen",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/sans-ai-font-blocks-scraping-bots/",
+    "description": "RMIT’s Sans AI font keeps text readable to people while scrambling its underlying characters, giving writers a local tool against passive AI scraping.",
+    "bodySha256": "90f5c5e5ce4a6b6e561fca0b604e25c1d3709e07197c4cf1e1ce858171bd1c10",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "skyro-bayad-bill-payments-philippines",
     "title": "Skyro Adds Bayad Bill Payments",
     "date": "2026-12-12T06:00:00+08:00",

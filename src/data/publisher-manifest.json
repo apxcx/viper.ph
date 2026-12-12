@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-12/08:00",
+      "idempotency_key": "2026-12-12/08:00",
+      "day": "2026-12-12",
+      "slot": "08:00",
+      "slug": "sans-ai-font-blocks-scraping-bots",
+      "title": "Sans AI Font Blocks Scraping Bots",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Apps and Software"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "90f5c5e5ce4a6b6e561fca0b604e25c1d3709e07197c4cf1e1ce858171bd1c10"
+    },
+    {
       "slot_key": "2026-12-12/06:00",
       "idempotency_key": "2026-12-12/06:00",
       "day": "2026-12-12",
@@ -7571,6 +7587,11 @@
   ],
   "days": {
     "2026-12-12": {
+      "2026-12-12/08:00": {
+        "slug": "sans-ai-font-blocks-scraping-bots",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-12/06:00": {
         "slug": "skyro-bayad-bill-payments-philippines",
         "status": "published",

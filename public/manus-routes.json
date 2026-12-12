@@ -29,10 +29,6 @@
       "title": "Thank You for Subscribing | Viper.ph"
     },
     {
-      "path": "/sans-ai-font-blocks-scraping-bots/",
-      "title": "Sans AI Font Blocks Scraping Bots | Viper.ph"
-    },
-    {
       "path": "/category/ph-tech/",
       "title": "PH Tech | Viper.ph"
     },
@@ -319,6 +315,10 @@
     {
       "path": "/category/auto/",
       "title": "Auto | Viper.ph"
+    },
+    {
+      "path": "/sans-ai-font-blocks-scraping-bots/",
+      "title": "Sans AI Font Blocks Scraping Bots | Viper.ph"
     },
     {
       "path": "/skyro-bayad-bill-payments-philippines/",
