@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-12/10:00",
+      "idempotency_key": "2026-12-12/10:00",
+      "day": "2026-12-12",
+      "slot": "10:00",
+      "slug": "changi-airport-data-breach-passenger-records",
+      "title": "Changi Breach Exposes Passenger Data",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "International Tech"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "65353457ef823d0fc176015da277f4735afe0aa71ea646be0e4aebc6d1b7ca12"
+    },
+    {
       "slot_key": "2026-12-12/08:00",
       "idempotency_key": "2026-12-12/08:00",
       "day": "2026-12-12",
@@ -7587,6 +7603,11 @@
   ],
   "days": {
     "2026-12-12": {
+      "2026-12-12/10:00": {
+        "slug": "changi-airport-data-breach-passenger-records",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-12/08:00": {
         "slug": "sans-ai-font-blocks-scraping-bots",
         "status": "published",

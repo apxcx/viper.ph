@@ -1,5 +1,32 @@
 [
   {
+    "slug": "changi-airport-data-breach-passenger-records",
+    "title": "Changi Breach Exposes Passenger Data",
+    "date": "2026-12-12T10:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "International Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/changi-airport-data-breach-passenger-records/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/changi-airport-data-breach-passenger-records/image-1.webp?v=202612121000",
+      "articles/2026/12/changi-airport-data-breach-passenger-records/image-2.webp?v=202612121000",
+      "articles/2026/12/changi-airport-data-breach-passenger-records/image-3.webp?v=202612121000",
+      "articles/2026/12/changi-airport-data-breach-passenger-records/image-4.webp?v=202612121000"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/changi-airport-data-breach-passenger-records/featured.webp?v=202612121000",
+    "imageAlt": "Singapore Changi Airport Terminal 4 interior",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/changi-airport-data-breach-passenger-records/",
+    "description": "Changi Airport says a cloud breach exposed booking and passport data tied to about 1.7 million passengers, while flights continued normally today.",
+    "bodySha256": "65353457ef823d0fc176015da277f4735afe0aa71ea646be0e4aebc6d1b7ca12",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "sans-ai-font-blocks-scraping-bots",
     "title": "Sans AI Font Blocks Scraping Bots",
     "date": "2026-12-12T08:00:00+08:00",
