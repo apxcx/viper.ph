@@ -21,7 +21,23 @@
       ],
       "source_count": 2,
       "body_image_count": 4,
-      "content_sha256": "ab1989db216b430e38940d673b5b2d0e9003ea9283e5a0b4631e3477b5b865cb"
+      "content_sha256": "6bad25c7a62162f1234642d89689d15a9979dd2d92e37fde2036546e63c3c6ae"
+    },
+    {
+      "slot_key": "legacy/2026-12-11/5-best-foot-rests-philippines-2026-review",
+      "idempotency_key": "legacy/2026-12-11/5-best-foot-rests-philippines-2026-review",
+      "day": "2026-12-11",
+      "slot": "legacy",
+      "slug": "5-best-foot-rests-philippines-2026-review",
+      "title": "5 Best Foot Rests in the Philippines (2026): Level Up Your WFH Setup",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 1,
+      "body_image_count": 19,
+      "content_sha256": "3437f031040e95defce69aa914d92f9bd52d1bb6e194cba1b24b8edca5807024"
     },
     {
       "slot_key": "2026-12-11/10:00",
@@ -7562,6 +7578,11 @@
       }
     },
     "2026-12-11": {
+      "legacy/2026-12-11/5-best-foot-rests-philippines-2026-review": {
+        "slug": "5-best-foot-rests-philippines-2026-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-12-11/10:00": {
         "slug": "asus-ai-day-manila-local-hardware",
         "status": "published",
