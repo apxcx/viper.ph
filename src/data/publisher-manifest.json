@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-12/06:00",
+      "idempotency_key": "2026-12-12/06:00",
+      "day": "2026-12-12",
+      "slot": "06:00",
+      "slug": "skyro-bayad-bill-payments-philippines",
+      "title": "Skyro Adds Bayad Bill Payments",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Fintech and Banking Tech"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "ab1989db216b430e38940d673b5b2d0e9003ea9283e5a0b4631e3477b5b865cb"
+    },
+    {
       "slot_key": "2026-12-11/10:00",
       "idempotency_key": "2026-12-11/10:00",
       "day": "2026-12-11",
@@ -7538,6 +7554,13 @@
     }
   ],
   "days": {
+    "2026-12-12": {
+      "2026-12-12/06:00": {
+        "slug": "skyro-bayad-bill-payments-philippines",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-12-11": {
       "2026-12-11/10:00": {
         "slug": "asus-ai-day-manila-local-hardware",

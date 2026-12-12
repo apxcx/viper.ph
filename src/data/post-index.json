@@ -1,5 +1,32 @@
 [
   {
+    "slug": "skyro-bayad-bill-payments-philippines",
+    "title": "Skyro Adds Bayad Bill Payments",
+    "date": "2026-12-12T06:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "Fintech and Banking Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/skyro-bayad-bill-payments-philippines/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/skyro-bayad-bill-payments-philippines/image-1.webp?v=202612120600",
+      "articles/2026/12/skyro-bayad-bill-payments-philippines/image-2.webp?v=202612120600",
+      "articles/2026/12/skyro-bayad-bill-payments-philippines/image-3.webp?v=202612120600",
+      "articles/2026/12/skyro-bayad-bill-payments-philippines/image-4.webp?v=202612120600"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/skyro-bayad-bill-payments-philippines/featured.webp?v=202612120600",
+    "imageAlt": "Mobile bill payment at a payment counter",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/skyro-bayad-bill-payments-philippines/",
+    "description": "Skyro and Bayad add in-app bill payments for eligible SkyroCredit users, covering 30 billers and reminders for recurring expenses in the Philippines.",
+    "bodySha256": "ab1989db216b430e38940d673b5b2d0e9003ea9283e5a0b4631e3477b5b865cb",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "asus-ai-day-manila-local-hardware",
     "title": "ASUS AI Day Manila Spotlights Local AI Hardware",
     "date": "2026-12-11T10:00:00+08:00",
