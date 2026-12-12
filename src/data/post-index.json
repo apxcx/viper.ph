@@ -65,18 +65,18 @@
     "tags": [],
     "imageKey": "articles/2026/12/skyro-bayad-bill-payments-philippines/featured.webp",
     "imageKeys": [
-      "articles/2026/12/skyro-bayad-bill-payments-philippines/image-1.webp?v=202612120600",
-      "articles/2026/12/skyro-bayad-bill-payments-philippines/image-2.webp?v=202612120600",
-      "articles/2026/12/skyro-bayad-bill-payments-philippines/image-3.webp?v=202612120600",
-      "articles/2026/12/skyro-bayad-bill-payments-philippines/image-4.webp?v=202612120600"
+      "articles/2026/12/skyro-bayad-bill-payments-philippines/image-1.webp?v=202612120919",
+      "articles/2026/12/skyro-bayad-bill-payments-philippines/image-2.webp?v=202612120919",
+      "articles/2026/12/skyro-bayad-bill-payments-philippines/image-3.webp?v=202612120919",
+      "articles/2026/12/skyro-bayad-bill-payments-philippines/image-4.webp?v=202612120919"
     ],
-    "image": "https://viper.ph/api/media/articles/2026/12/skyro-bayad-bill-payments-philippines/featured.webp?v=202612120600",
-    "imageAlt": "Mobile bill payment at a payment counter",
+    "image": "https://viper.ph/api/media/articles/2026/12/skyro-bayad-bill-payments-philippines/featured.webp?v=202612120919",
+    "imageAlt": "Skyro and Bayad partnership signing",
     "imageWidth": 1280,
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/skyro-bayad-bill-payments-philippines/",
     "description": "Skyro and Bayad add in-app bill payments for eligible SkyroCredit users, covering 30 billers and reminders for recurring expenses in the Philippines.",
-    "bodySha256": "6bad25c7a62162f1234642d89689d15a9979dd2d92e37fde2036546e63c3c6ae",
+    "bodySha256": "126d57124ecb7d1756908f0354bd100f761508516dd4c6f2a839c8abeb7f115f",
     "publisherStatus": "published",
     "publicationSlot": "06:00"
   },
