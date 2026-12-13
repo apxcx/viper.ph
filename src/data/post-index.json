@@ -38,18 +38,18 @@
     "tags": [],
     "imageKey": "articles/2026/12/adb-engtek-laguna-data-center-plant/featured.webp",
     "imageKeys": [
-      "articles/2026/12/adb-engtek-laguna-data-center-plant/image-1.webp?v=202612130800",
-      "articles/2026/12/adb-engtek-laguna-data-center-plant/image-2.webp?v=202612130800",
-      "articles/2026/12/adb-engtek-laguna-data-center-plant/image-3.webp?v=202612130800",
-      "articles/2026/12/adb-engtek-laguna-data-center-plant/image-4.webp?v=202612130800"
+      "articles/2026/12/adb-engtek-laguna-data-center-plant/image-1.webp?v=202612130955",
+      "articles/2026/12/adb-engtek-laguna-data-center-plant/image-2.webp?v=202612130955",
+      "articles/2026/12/adb-engtek-laguna-data-center-plant/image-3.webp?v=202612130955",
+      "articles/2026/12/adb-engtek-laguna-data-center-plant/image-4.webp?v=202612130955"
     ],
-    "image": "https://viper.ph/api/media/articles/2026/12/adb-engtek-laguna-data-center-plant/featured.webp?v=202612130800",
-    "imageAlt": "Data center server racks showing digital infrastructure demand",
+    "image": "https://viper.ph/api/media/articles/2026/12/adb-engtek-laguna-data-center-plant/featured.webp?v=202612130955",
+    "imageAlt": "ADB and EngTek representatives at an investment signing ceremony",
     "imageWidth": 1280,
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/adb-engtek-laguna-data-center-plant/",
     "description": "ADB is investing $27 million in EngTek’s Laguna plant to expand liquid-cooling production, create jobs, and strengthen Philippine data infrastructure.",
-    "bodySha256": "edf6f493bfedff2267993fe6e82bf4ca5fa07ec5f0ae349bddf43c17d3b5d45a",
+    "bodySha256": "09266e7a0ea7e683aa3564781e48db2eee28b4c760023d545e57918fefdac8d5",
     "publisherStatus": "published",
     "publicationSlot": "08:00"
   },
