@@ -12,11 +12,11 @@ seo_title: AI Safety Legislation Gains Insider Push | Viper
 seo_description: Former Anthropic and OpenAI safety staff joined Encode to advise lawmakers on frontier AI rules, compute limits, evaluations, and whistleblowers.
 canonical_url: https://viper.ph/ai-safety-insiders-legislation-encode/
 featured_image_key: articles/2026/12/ai-safety-insiders-legislation-encode/featured.webp
-featured_image_url: https://viper.ph/api/media/articles/2026/12/ai-safety-insiders-legislation-encode/featured.webp?v=202612131000
-featured_image_alt: California State Capitol building at blue hour
-featured_image_license: CC BY-SA 4.0
-featured_image_credit: Dllu via Wikimedia Commons
-featured_image_source_url: https://commons.wikimedia.org/wiki/File%3ABlue_hour_front_view_of_California_State_Capitol_dllu_2018.jpg
+featured_image_url: https://viper.ph/api/media/articles/2026/12/ai-safety-insiders-legislation-encode/featured.webp?v=202612131001
+featured_image_alt: AI security shield beside a circuit-patterned face
+featured_image_license: Publisher-provided asset; reuse authorized
+featured_image_credit: Viper.ph publisher-supplied image
+featured_image_source_url: https://viper.ph/ai-safety-insiders-legislation-encode/
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
