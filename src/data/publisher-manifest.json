@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-13/06:00",
+      "idempotency_key": "2026-12-13/06:00",
+      "day": "2026-12-13",
+      "slot": "06:00",
+      "slug": "dost-3d-printed-house-philippines",
+      "title": "DOST Tests 3D-Printed Housing",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "PH Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "aa813ca40c66fed0d1ab22a6f037bb5057cdd3a963fd6ffa7420c67ac45fda81"
+    },
+    {
       "slot_key": "2026-12-12/10:00",
       "idempotency_key": "2026-12-12/10:00",
       "day": "2026-12-12",
@@ -7602,6 +7618,13 @@
     }
   ],
   "days": {
+    "2026-12-13": {
+      "2026-12-13/06:00": {
+        "slug": "dost-3d-printed-house-philippines",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-12-12": {
       "2026-12-12/10:00": {
         "slug": "changi-airport-data-breach-passenger-records",
