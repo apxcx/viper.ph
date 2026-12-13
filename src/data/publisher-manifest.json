@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-13/10:00",
+      "idempotency_key": "2026-12-13/10:00",
+      "day": "2026-12-13",
+      "slot": "10:00",
+      "slug": "ai-safety-insiders-legislation-encode",
+      "title": "AI Safety Insiders Push New Laws",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "AI"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "dec5eb4f5e62955c3faa184cda46e675f72eebeb0f46006d7d605259785a9507"
+    },
+    {
       "slot_key": "2026-12-13/08:00",
       "idempotency_key": "2026-12-13/08:00",
       "day": "2026-12-13",
@@ -7635,6 +7651,11 @@
   ],
   "days": {
     "2026-12-13": {
+      "2026-12-13/10:00": {
+        "slug": "ai-safety-insiders-legislation-encode",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-13/08:00": {
         "slug": "adb-engtek-laguna-data-center-plant",
         "status": "published",

@@ -1,5 +1,32 @@
 [
   {
+    "slug": "ai-safety-insiders-legislation-encode",
+    "title": "AI Safety Insiders Push New Laws",
+    "date": "2026-12-13T10:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "AI"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/ai-safety-insiders-legislation-encode/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/ai-safety-insiders-legislation-encode/image-1.webp?v=202612131000",
+      "articles/2026/12/ai-safety-insiders-legislation-encode/image-2.webp?v=202612131000",
+      "articles/2026/12/ai-safety-insiders-legislation-encode/image-3.webp?v=202612131000",
+      "articles/2026/12/ai-safety-insiders-legislation-encode/image-4.webp?v=202612131000"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/ai-safety-insiders-legislation-encode/featured.webp?v=202612131000",
+    "imageAlt": "California State Capitol building at blue hour",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/ai-safety-insiders-legislation-encode/",
+    "description": "Former Anthropic and OpenAI safety staff joined Encode to advise lawmakers on frontier AI rules, compute limits, evaluations, and whistleblowers.",
+    "bodySha256": "dec5eb4f5e62955c3faa184cda46e675f72eebeb0f46006d7d605259785a9507",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "adb-engtek-laguna-data-center-plant",
     "title": "ADB Backs Laguna Data-Center Plant",
     "date": "2026-12-13T08:00:00+08:00",
