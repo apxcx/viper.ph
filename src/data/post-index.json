@@ -1,5 +1,32 @@
 [
   {
+    "slug": "adb-engtek-laguna-data-center-plant",
+    "title": "ADB Backs Laguna Data-Center Plant",
+    "date": "2026-12-13T08:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "PH Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/adb-engtek-laguna-data-center-plant/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/adb-engtek-laguna-data-center-plant/image-1.webp?v=202612130800",
+      "articles/2026/12/adb-engtek-laguna-data-center-plant/image-2.webp?v=202612130800",
+      "articles/2026/12/adb-engtek-laguna-data-center-plant/image-3.webp?v=202612130800",
+      "articles/2026/12/adb-engtek-laguna-data-center-plant/image-4.webp?v=202612130800"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/adb-engtek-laguna-data-center-plant/featured.webp?v=202612130800",
+    "imageAlt": "Data center server racks showing digital infrastructure demand",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/adb-engtek-laguna-data-center-plant/",
+    "description": "ADB is investing $27 million in EngTek’s Laguna plant to expand liquid-cooling production, create jobs, and strengthen Philippine data infrastructure.",
+    "bodySha256": "edf6f493bfedff2267993fe6e82bf4ca5fa07ec5f0ae349bddf43c17d3b5d45a",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "dost-3d-printed-house-philippines",
     "title": "DOST Tests 3D-Printed Housing",
     "date": "2026-12-13T06:00:00+08:00",

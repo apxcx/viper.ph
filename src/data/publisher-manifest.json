@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-13/08:00",
+      "idempotency_key": "2026-12-13/08:00",
+      "day": "2026-12-13",
+      "slot": "08:00",
+      "slug": "adb-engtek-laguna-data-center-plant",
+      "title": "ADB Backs Laguna Data-Center Plant",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "PH Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "edf6f493bfedff2267993fe6e82bf4ca5fa07ec5f0ae349bddf43c17d3b5d45a"
+    },
+    {
       "slot_key": "2026-12-13/06:00",
       "idempotency_key": "2026-12-13/06:00",
       "day": "2026-12-13",
@@ -7619,6 +7635,11 @@
   ],
   "days": {
     "2026-12-13": {
+      "2026-12-13/08:00": {
+        "slug": "adb-engtek-laguna-data-center-plant",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-13/06:00": {
         "slug": "dost-3d-printed-house-philippines",
         "status": "published",
