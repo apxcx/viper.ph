@@ -65,18 +65,18 @@
     "tags": [],
     "imageKey": "articles/2026/12/dost-3d-printed-house-philippines/featured.webp",
     "imageKeys": [
-      "articles/2026/12/dost-3d-printed-house-philippines/image-1.webp?v=202612130600",
-      "articles/2026/12/dost-3d-printed-house-philippines/image-2.webp?v=202612130600",
-      "articles/2026/12/dost-3d-printed-house-philippines/image-3.webp?v=202612130600",
-      "articles/2026/12/dost-3d-printed-house-philippines/image-4.webp?v=202612130600"
+      "articles/2026/12/dost-3d-printed-house-philippines/image-1.webp?v=202612130950",
+      "articles/2026/12/dost-3d-printed-house-philippines/image-2.webp?v=202612130950",
+      "articles/2026/12/dost-3d-printed-house-philippines/image-3.webp?v=202612130950",
+      "articles/2026/12/dost-3d-printed-house-philippines/image-4.webp?v=202612130950"
     ],
-    "image": "https://viper.ph/api/media/articles/2026/12/dost-3d-printed-house-philippines/featured.webp?v=202612130600",
-    "imageAlt": "3D concrete printer building a wall for a house",
+    "image": "https://viper.ph/api/media/articles/2026/12/dost-3d-printed-house-philippines/featured.webp?v=202612130950",
+    "imageAlt": "DOST 3D-printed house with officials at the technology launch",
     "imageWidth": 1280,
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/dost-3d-printed-house-philippines/",
     "description": "DOST has unveiled a 28-square-meter 3D-printed house in Taguig as researchers test construction speed, strength, safety, and future housing uses.",
-    "bodySha256": "aa813ca40c66fed0d1ab22a6f037bb5057cdd3a963fd6ffa7420c67ac45fda81",
+    "bodySha256": "7cb584399e238da20301c1174adbfcd7e4f06e19994f622a41cf76e14fe1b235",
     "publisherStatus": "published",
     "publicationSlot": "06:00"
   },
