@@ -1,5 +1,32 @@
 [
   {
+    "slug": "cebu-digital-skills-graduates",
+    "title": "Cebu Graduates 275 Digital Skills Trainees",
+    "date": "2026-12-14T06:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "PH Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/cebu-digital-skills-graduates/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/cebu-digital-skills-graduates/image-1.webp?v=202612140809",
+      "articles/2026/12/cebu-digital-skills-graduates/image-2.webp?v=202612140809",
+      "articles/2026/12/cebu-digital-skills-graduates/image-3.webp?v=202612140809",
+      "articles/2026/12/cebu-digital-skills-graduates/image-4.webp?v=202612140809"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/cebu-digital-skills-graduates/featured.webp?v=202612140809",
+    "imageAlt": "Students using tablets in an Iloilo computer lab",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/cebu-digital-skills-graduates/",
+    "description": "Cebu graduates 275 trainees in data analytics, content creation, and contact center work, pairing digital skills with job support and TESDA pathways.",
+    "bodySha256": "f60776a8d3e78a3e06a2cb1f4d14cf49250c98c507da6d621e72c93478744e99",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "ai-safety-insiders-legislation-encode",
     "title": "AI Safety Insiders Push New Laws",
     "date": "2026-12-13T10:00:00+08:00",

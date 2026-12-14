@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-14/06:00",
+      "idempotency_key": "2026-12-14/06:00",
+      "day": "2026-12-14",
+      "slot": "06:00",
+      "slug": "cebu-digital-skills-graduates",
+      "title": "Cebu Graduates 275 Digital Skills Trainees",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "PH Tech"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "f60776a8d3e78a3e06a2cb1f4d14cf49250c98c507da6d621e72c93478744e99"
+    },
+    {
       "slot_key": "2026-12-13/10:00",
       "idempotency_key": "2026-12-13/10:00",
       "day": "2026-12-13",
@@ -7650,6 +7666,13 @@
     }
   ],
   "days": {
+    "2026-12-14": {
+      "2026-12-14/06:00": {
+        "slug": "cebu-digital-skills-graduates",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-12-13": {
       "2026-12-13/10:00": {
         "slug": "ai-safety-insiders-legislation-encode",
