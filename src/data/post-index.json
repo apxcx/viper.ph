@@ -189,6 +189,33 @@
     "publicationSlot": "10:00"
   },
   {
+    "slug": "maximize-your-desk-desktop-shelving-organizing-guide-review",
+    "title": "Maximize Your Desk: The Ultimate Guide to Desktop Shelving & Organizing",
+    "date": "2026-12-12T09:00:00+08:00",
+    "modified": null,
+    "author": "The Dig Editorial Team",
+    "categories": [
+      "Reviews"
+    ],
+    "tags": [
+      "monitor stands",
+      "desk organization",
+      "ergonomic office",
+      "work from home",
+      "desk setup"
+    ],
+    "imageKey": "articles/2026/12/maximize-your-desk-desktop-shelving-organizing-guide-review/image1.png",
+    "imageKeys": [],
+    "image": "https://viper.ph/media/articles/2026/12/maximize-your-desk-desktop-shelving-organizing-guide-review/image1.png",
+    "imageAlt": "Heavy-duty dual-monitor wooden desk shelf with adjustable legs",
+    "imageWidth": 532,
+    "imageHeight": 486,
+    "sourceUrl": "https://viper.ph/maximize-your-desk-desktop-shelving-organizing-guide-review/",
+    "description": "Compare four desktop shelving and organizing solutions for work-from-home setups, including dual-monitor shelves, adjustable risers, and multi-layer storage racks.",
+    "bodySha256": "d98a37de42293850097488dd521e9fc3f681d342f7afe8293ff927a74b3b301d",
+    "publisherStatus": "legacy-migrated"
+  },
+  {
     "slug": "sans-ai-font-blocks-scraping-bots",
     "title": "Sans AI Font Blocks Scraping Bots",
     "date": "2026-12-12T08:00:00+08:00",
