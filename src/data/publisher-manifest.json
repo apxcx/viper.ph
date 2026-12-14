@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-14/08:00",
+      "idempotency_key": "2026-12-14/08:00",
+      "day": "2026-12-14",
+      "slot": "08:00",
+      "slug": "salmon-bill-payment-cashback-philippines",
+      "title": "Salmon Adds Cashback to Bill Payments",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Fintech and Banking Tech"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "3f91f4397483b57ea50252cc0305617ad9b2010b681e4c06202fb8ac97e8e749"
+    },
+    {
       "slot_key": "2026-12-14/06:00",
       "idempotency_key": "2026-12-14/06:00",
       "day": "2026-12-14",
@@ -7667,6 +7683,11 @@
   ],
   "days": {
     "2026-12-14": {
+      "2026-12-14/08:00": {
+        "slug": "salmon-bill-payment-cashback-philippines",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-14/06:00": {
         "slug": "cebu-digital-skills-graduates",
         "status": "published",
