@@ -27,6 +27,33 @@
     "publicationSlot": "10:00"
   },
   {
+    "slug": "benq-screenbar-halo-review-philippines-2026",
+    "title": "BenQ ScreenBar Halo Review: Premium Monitor Lightbar for Philippine Workspaces",
+    "date": "2026-12-14T09:00:00+08:00",
+    "modified": null,
+    "author": "The Dig Editorial Team",
+    "categories": [
+      "Reviews"
+    ],
+    "tags": [
+      "monitor lightbar",
+      "BenQ ScreenBar Halo",
+      "ergonomic office",
+      "work from home",
+      "desk setup"
+    ],
+    "imageKey": "articles/2026/12/benq-screenbar-halo-review-philippines-2026/image1.png",
+    "imageKeys": [],
+    "image": "https://viper.ph/media/articles/2026/12/benq-screenbar-halo-review-philippines-2026/image1.png",
+    "imageAlt": "BenQ ScreenBar Halo monitor lightbar with wireless controller",
+    "imageWidth": 549,
+    "imageHeight": 549,
+    "sourceUrl": "https://viper.ph/benq-screenbar-halo-review-philippines-2026/",
+    "description": "The BenQ ScreenBar Halo adds front and back lighting, automatic dimming, and a wireless controller to a home office or gaming setup.",
+    "bodySha256": "389ab263e29717b8bda468925f821137f60262db7e3018e046f2502801820660",
+    "publisherStatus": "legacy-migrated"
+  },
+  {
     "slug": "salmon-bill-payment-cashback-philippines",
     "title": "Salmon Adds Cashback to Bill Payments",
     "date": "2026-12-14T08:00:00+08:00",
