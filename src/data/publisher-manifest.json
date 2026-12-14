@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-14/10:00",
+      "idempotency_key": "2026-12-14/10:00",
+      "day": "2026-12-14",
+      "slot": "10:00",
+      "slug": "house-budget-transparency-portal-2027",
+      "title": "House Readies Budget Transparency Portal",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "PH Tech"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "6019e0961a6ba059fe5becdec1d7bd35dfc52ab19c9cb5e45405d2f604bc00fe"
+    },
+    {
       "slot_key": "2026-12-14/08:00",
       "idempotency_key": "2026-12-14/08:00",
       "day": "2026-12-14",
@@ -7683,6 +7699,11 @@
   ],
   "days": {
     "2026-12-14": {
+      "2026-12-14/10:00": {
+        "slug": "house-budget-transparency-portal-2027",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-14/08:00": {
         "slug": "salmon-bill-payment-cashback-philippines",
         "status": "published",

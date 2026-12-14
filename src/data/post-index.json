@@ -1,5 +1,32 @@
 [
   {
+    "slug": "house-budget-transparency-portal-2027",
+    "title": "House Readies Budget Transparency Portal",
+    "date": "2026-12-14T10:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "PH Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/house-budget-transparency-portal-2027/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/house-budget-transparency-portal-2027/image-1.webp?v=202612140809",
+      "articles/2026/12/house-budget-transparency-portal-2027/image-2.webp?v=202612140809",
+      "articles/2026/12/house-budget-transparency-portal-2027/image-3.webp?v=202612140809",
+      "articles/2026/12/house-budget-transparency-portal-2027/image-4.webp?v=202612140809"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/house-budget-transparency-portal-2027/featured.webp?v=202612140809",
+    "imageAlt": "Philippine House of Representatives gavel",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/house-budget-transparency-portal-2027/",
+    "description": "The House says its online budget portal will let Filipinos search proposed 2027 projects and open supporting documents as bicameral talks continue.",
+    "bodySha256": "6019e0961a6ba059fe5becdec1d7bd35dfc52ab19c9cb5e45405d2f604bc00fe",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "salmon-bill-payment-cashback-philippines",
     "title": "Salmon Adds Cashback to Bill Payments",
     "date": "2026-12-14T08:00:00+08:00",
