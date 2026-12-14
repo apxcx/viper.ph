@@ -104,6 +104,22 @@
       "content_sha256": "7cb584399e238da20301c1174adbfcd7e4f06e19994f622a41cf76e14fe1b235"
     },
     {
+      "slot_key": "legacy/2026-12-12/maximize-your-desk-desktop-shelving-organizing-guide-review",
+      "idempotency_key": "legacy/2026-12-12/maximize-your-desk-desktop-shelving-organizing-guide-review",
+      "day": "2026-12-12",
+      "slot": "legacy",
+      "slug": "maximize-your-desk-desktop-shelving-organizing-guide-review",
+      "title": "Maximize Your Desk: The Ultimate Guide to Desktop Shelving & Organizing",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 1,
+      "body_image_count": 15,
+      "content_sha256": "d98a37de42293850097488dd521e9fc3f681d342f7afe8293ff927a74b3b301d"
+    },
+    {
       "slot_key": "2026-12-12/10:00",
       "idempotency_key": "2026-12-12/10:00",
       "day": "2026-12-12",
@@ -7733,6 +7749,11 @@
       }
     },
     "2026-12-12": {
+      "legacy/2026-12-12/maximize-your-desk-desktop-shelving-organizing-guide-review": {
+        "slug": "maximize-your-desk-desktop-shelving-organizing-guide-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-12-12/10:00": {
         "slug": "changi-airport-data-breach-passenger-records",
         "status": "published",
