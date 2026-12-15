@@ -12,11 +12,11 @@ seo_title: "Acer Predator Atlas 8 in PH | Viper"
 seo_description: "Acer brings the Predator Atlas 8 to the Philippines at ₱94,999, with an 8-inch 120Hz screen, Intel Arc graphics, and a GCash launch offer for local gamers."
 canonical_url: "https://viper.ph/acer-predator-atlas-8-philippines/"
 featured_image_key: "articles/2026/12/acer-predator-atlas-8-philippines/featured.webp"
-featured_image_url: "https://viper.ph/api/media/articles/2026/12/acer-predator-atlas-8-philippines/featured.webp?v=202612151000"
-featured_image_alt: "Acer Predator Atlas 8 gaming handheld front and back"
-featured_image_license: "Official or publisher-provided editorial image; attribution retained"
-featured_image_credit: "YugaTech"
-featured_image_source_url: "https://www.yugatech.com/gaming-consoles/acer-predator-atlas-8-gaming-handheld-now-available-in-ph/"
+featured_image_url: "https://viper.ph/api/media/articles/2026/12/acer-predator-atlas-8-philippines/featured.webp?v=202612150842"
+featured_image_alt: "Acer Predator Atlas 8 gaming handheld on a Predator display stand"
+featured_image_license: "Publisher-provided asset; reuse authorized"
+featured_image_credit: "Viper.ph publisher-supplied image"
+featured_image_source_url: "https://viper.ph/acer-predator-atlas-8-philippines/"
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
