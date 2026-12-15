@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-15/10:00",
+      "idempotency_key": "2026-12-15/10:00",
+      "day": "2026-12-15",
+      "slot": "10:00",
+      "slug": "acer-predator-atlas-8-philippines",
+      "title": "Acer Predator Atlas 8 Lands in PH",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Gadgets"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "64e28df45e84c5c1b7432653008ac4cdd967a1e8db8055f0f4c6e4a7f241f2a4"
+    },
+    {
       "slot_key": "2026-12-15/08:00",
       "idempotency_key": "2026-12-15/08:00",
       "day": "2026-12-15",
@@ -7779,6 +7795,11 @@
   ],
   "days": {
     "2026-12-15": {
+      "2026-12-15/10:00": {
+        "slug": "acer-predator-atlas-8-philippines",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-15/08:00": {
         "slug": "maya-digital-banking-backup-philippines",
         "status": "published",

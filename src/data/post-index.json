@@ -1,5 +1,32 @@
 [
   {
+    "slug": "acer-predator-atlas-8-philippines",
+    "title": "Acer Predator Atlas 8 Lands in PH",
+    "date": "2026-12-15T10:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "Gadgets"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/acer-predator-atlas-8-philippines/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/acer-predator-atlas-8-philippines/image-1.webp?v=202612151000",
+      "articles/2026/12/acer-predator-atlas-8-philippines/image-2.webp?v=202612151000",
+      "articles/2026/12/acer-predator-atlas-8-philippines/image-3.webp?v=202612151000",
+      "articles/2026/12/acer-predator-atlas-8-philippines/image-4.webp?v=202612151000"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/acer-predator-atlas-8-philippines/featured.webp?v=202612151000",
+    "imageAlt": "Acer Predator Atlas 8 gaming handheld front and back",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/acer-predator-atlas-8-philippines/",
+    "description": "Acer brings the Predator Atlas 8 to the Philippines at ₱94,999, with an 8-inch 120Hz screen, Intel Arc graphics, and a GCash launch offer for local gamers.",
+    "bodySha256": "64e28df45e84c5c1b7432653008ac4cdd967a1e8db8055f0f4c6e4a7f241f2a4",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "maya-digital-banking-backup-philippines",
     "title": "Maya Builds Backup for Digital Banking",
     "date": "2026-12-15T08:00:00+08:00",
