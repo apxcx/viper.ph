@@ -8,6 +8,38 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-15/06:00",
+      "idempotency_key": "2026-12-15/06:00",
+      "day": "2026-12-15",
+      "slot": "06:00",
+      "slug": "zimbra-email-security-philippines",
+      "title": "Zimbra Urges PH Firms to Tighten Email Security",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Apps and Software"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "453ee558c2bc8c0f5fc511835db15c9be6d831991ea5a5f4f413ed850574b350"
+    },
+    {
+      "slot_key": "legacy/2026-12-14/benq-screenbar-halo-review-philippines-2026",
+      "idempotency_key": "legacy/2026-12-14/benq-screenbar-halo-review-philippines-2026",
+      "day": "2026-12-14",
+      "slot": "legacy",
+      "slug": "benq-screenbar-halo-review-philippines-2026",
+      "title": "BenQ ScreenBar Halo Review: Premium Monitor Lightbar for Philippine Workspaces",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "389ab263e29717b8bda468925f821137f60262db7e3018e046f2502801820660"
+    },
+    {
       "slot_key": "2026-12-14/10:00",
       "idempotency_key": "2026-12-14/10:00",
       "day": "2026-12-14",
@@ -54,6 +86,22 @@
       "source_count": 2,
       "body_image_count": 4,
       "content_sha256": "df7c5e73c7da1729180b1151cfc87f9a27002dc63f1149b921ca99d4b1cb42bf"
+    },
+    {
+      "slot_key": "legacy/2026-12-13/5-best-keyboard-wrist-rests-philippines-2026-review",
+      "idempotency_key": "legacy/2026-12-13/5-best-keyboard-wrist-rests-philippines-2026-review",
+      "day": "2026-12-13",
+      "slot": "legacy",
+      "slug": "5-best-keyboard-wrist-rests-philippines-2026-review",
+      "title": "5 Best Keyboard Wrist Rests in the Philippines (2026)",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 1,
+      "body_image_count": 19,
+      "content_sha256": "eb648638f052e6eb4ac8221de3aab105a8bca2d8eb0c2f55e789f5c831b75f6b"
     },
     {
       "slot_key": "2026-12-13/10:00",
@@ -7714,7 +7762,19 @@
     }
   ],
   "days": {
+    "2026-12-15": {
+      "2026-12-15/06:00": {
+        "slug": "zimbra-email-security-philippines",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-12-14": {
+      "legacy/2026-12-14/benq-screenbar-halo-review-philippines-2026": {
+        "slug": "benq-screenbar-halo-review-philippines-2026",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-12-14/10:00": {
         "slug": "house-budget-transparency-portal-2027",
         "status": "published",
@@ -7732,6 +7792,11 @@
       }
     },
     "2026-12-13": {
+      "legacy/2026-12-13/5-best-keyboard-wrist-rests-philippines-2026-review": {
+        "slug": "5-best-keyboard-wrist-rests-philippines-2026-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-12-13/10:00": {
         "slug": "ai-safety-insiders-legislation-encode",
         "status": "published",

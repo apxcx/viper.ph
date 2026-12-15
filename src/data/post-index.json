@@ -1,5 +1,32 @@
 [
   {
+    "slug": "zimbra-email-security-philippines",
+    "title": "Zimbra Urges PH Firms to Tighten Email Security",
+    "date": "2026-12-15T06:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "Apps and Software"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/zimbra-email-security-philippines/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/zimbra-email-security-philippines/image-1.webp?v=202612150600",
+      "articles/2026/12/zimbra-email-security-philippines/image-2.webp?v=202612150600",
+      "articles/2026/12/zimbra-email-security-philippines/image-3.webp?v=202612150600",
+      "articles/2026/12/zimbra-email-security-philippines/image-4.webp?v=202612150600"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/zimbra-email-security-philippines/featured.webp?v=202612150600",
+    "imageAlt": "Zimbra collaboration and email security logo",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/zimbra-email-security-philippines/",
+    "description": "Zimbra urges Philippine firms to secure email as ASEAN data-sharing rules near, citing phishing risks and the need for stronger access controls now.",
+    "bodySha256": "453ee558c2bc8c0f5fc511835db15c9be6d831991ea5a5f4f413ed850574b350",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "house-budget-transparency-portal-2027",
     "title": "House Readies Budget Transparency Portal",
     "date": "2026-12-14T10:00:00+08:00",
