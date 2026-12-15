@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-15/08:00",
+      "idempotency_key": "2026-12-15/08:00",
+      "day": "2026-12-15",
+      "slot": "08:00",
+      "slug": "maya-digital-banking-backup-philippines",
+      "title": "Maya Builds Backup for Digital Banking",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Fintech and Banking Tech"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "0984f0bb810b9b8bcf2893032c66f7f57e4e04f5b21d40f4c3fdb176368da748"
+    },
+    {
       "slot_key": "2026-12-15/06:00",
       "idempotency_key": "2026-12-15/06:00",
       "day": "2026-12-15",
@@ -7763,6 +7779,11 @@
   ],
   "days": {
     "2026-12-15": {
+      "2026-12-15/08:00": {
+        "slug": "maya-digital-banking-backup-philippines",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-15/06:00": {
         "slug": "zimbra-email-security-philippines",
         "status": "published",

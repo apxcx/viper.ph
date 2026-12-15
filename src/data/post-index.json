@@ -1,5 +1,32 @@
 [
   {
+    "slug": "maya-digital-banking-backup-philippines",
+    "title": "Maya Builds Backup for Digital Banking",
+    "date": "2026-12-15T08:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "Fintech and Banking Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/maya-digital-banking-backup-philippines/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/maya-digital-banking-backup-philippines/image-1.webp?v=202612150800",
+      "articles/2026/12/maya-digital-banking-backup-philippines/image-2.webp?v=202612150800",
+      "articles/2026/12/maya-digital-banking-backup-philippines/image-3.webp?v=202612150800",
+      "articles/2026/12/maya-digital-banking-backup-philippines/image-4.webp?v=202612150800"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/maya-digital-banking-backup-philippines/featured.webp?v=202612150800",
+    "imageAlt": "VITRO data center facility supporting Philippine digital infrastructure",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/maya-digital-banking-backup-philippines/",
+    "description": "Maya is adding geographically separate VITRO data-center backup sites to help keep Philippine banking and payment services available during outages.",
+    "bodySha256": "0984f0bb810b9b8bcf2893032c66f7f57e4e04f5b21d40f4c3fdb176368da748",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "zimbra-email-security-philippines",
     "title": "Zimbra Urges PH Firms to Tighten Email Security",
     "date": "2026-12-15T06:00:00+08:00",
