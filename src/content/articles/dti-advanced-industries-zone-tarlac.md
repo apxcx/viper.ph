@@ -12,11 +12,11 @@ seo_title: "Tarlac Advanced Industries Zone | Viper"
 seo_description: "DTI backs a proposed Tarlac advanced-industries zone for semiconductors, critical materials, research, skilled jobs, and higher-value Philippine tech."
 canonical_url: "https://viper.ph/dti-advanced-industries-zone-tarlac/"
 featured_image_key: "articles/2026/12/dti-advanced-industries-zone-tarlac/featured.webp"
-featured_image_url: "https://viper.ph/api/media/articles/2026/12/dti-advanced-industries-zone-tarlac/featured.webp?v=202612160758"
-featured_image_alt: "New Clark City landscape in Tarlac"
-featured_image_license: "Official or publisher-provided editorial image; attribution retained"
-featured_image_credit: "Bases Conversion and Development Authority"
-featured_image_source_url: "https://www.bcda.gov.ph/"
+featured_image_url: "https://viper.ph/api/media/articles/2026/12/dti-advanced-industries-zone-tarlac/featured.webp?v=202612160827"
+featured_image_alt: "Makati business district cityscape"
+featured_image_license: "Publisher-provided asset; reuse authorized"
+featured_image_credit: "Viper.ph publisher-supplied image"
+featured_image_source_url: "https://viper.ph/dti-advanced-industries-zone-tarlac/"
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
