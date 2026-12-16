@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-16/08:00",
+      "idempotency_key": "2026-12-16/08:00",
+      "day": "2026-12-16",
+      "slot": "08:00",
+      "slug": "bpi-apple-pay-philippines",
+      "title": "BPI Joins Apple Pay in the Philippines",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Fintech and Banking Tech"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "518ad39f8b818d31684b3dc8d975c877d600ad4ce96f5a009970c63c90a365bb"
+    },
+    {
       "slot_key": "2026-12-16/06:00",
       "idempotency_key": "2026-12-16/06:00",
       "day": "2026-12-16",
@@ -22,6 +38,22 @@
       "source_count": 2,
       "body_image_count": 4,
       "content_sha256": "48ccabfe204e3afdd2af7a97e7b9d7480804498a7944400b02e7edf99adf3580"
+    },
+    {
+      "slot_key": "legacy/2026-12-15/orico-hsq-m1-monitor-stand-review-philippines-2026",
+      "idempotency_key": "legacy/2026-12-15/orico-hsq-m1-monitor-stand-review-philippines-2026",
+      "day": "2026-12-15",
+      "slot": "legacy",
+      "slug": "orico-hsq-m1-monitor-stand-review-philippines-2026",
+      "title": "Orico HSQ-M1 Monitor Stand Review: The Sleek Setup",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "41bc91c904845b9c8b3a02c30f75f649a14c92d75fafc98aa33b97608ab4dfbf"
     },
     {
       "slot_key": "2026-12-15/10:00",
@@ -7811,6 +7843,11 @@
   ],
   "days": {
     "2026-12-16": {
+      "2026-12-16/08:00": {
+        "slug": "bpi-apple-pay-philippines",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-16/06:00": {
         "slug": "dti-advanced-industries-zone-tarlac",
         "status": "published",
@@ -7818,6 +7855,11 @@
       }
     },
     "2026-12-15": {
+      "legacy/2026-12-15/orico-hsq-m1-monitor-stand-review-philippines-2026": {
+        "slug": "orico-hsq-m1-monitor-stand-review-philippines-2026",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-12-15/10:00": {
         "slug": "acer-predator-atlas-8-philippines",
         "status": "published",

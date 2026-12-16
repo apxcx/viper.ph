@@ -1,5 +1,32 @@
 [
   {
+    "slug": "bpi-apple-pay-philippines",
+    "title": "BPI Joins Apple Pay in the Philippines",
+    "date": "2026-12-16T08:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "Fintech and Banking Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/bpi-apple-pay-philippines/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/bpi-apple-pay-philippines/image-1.webp?v=202612160758",
+      "articles/2026/12/bpi-apple-pay-philippines/image-2.webp?v=202612160758",
+      "articles/2026/12/bpi-apple-pay-philippines/image-3.webp?v=202612160758",
+      "articles/2026/12/bpi-apple-pay-philippines/image-4.webp?v=202612160758"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/bpi-apple-pay-philippines/featured.webp?v=202612160758",
+    "imageAlt": "BPI Apple Pay logo for Philippine cardholders",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/bpi-apple-pay-philippines/",
+    "description": "BPI now lets eligible Philippine cardholders add debit, Omni, and Free+ cards to Apple Pay for secure contactless purchases on supported devices.",
+    "bodySha256": "518ad39f8b818d31684b3dc8d975c877d600ad4ce96f5a009970c63c90a365bb",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "dti-advanced-industries-zone-tarlac",
     "title": "DTI Backs Advanced Zone in Tarlac",
     "date": "2026-12-16T06:00:00+08:00",
