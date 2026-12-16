@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-16/10:00",
+      "idempotency_key": "2026-12-16/10:00",
+      "day": "2026-12-16",
+      "slot": "10:00",
+      "slug": "apple-icloud-plus-philippines-bundle",
+      "title": "Apple Bundles TV and Arcade in iCloud+",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Apps and Software"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "c935827bc4df1089b774c96a549c82d4d07a77e88cae54ec4f8c1c614f47a5d8"
+    },
+    {
       "slot_key": "2026-12-16/08:00",
       "idempotency_key": "2026-12-16/08:00",
       "day": "2026-12-16",
@@ -7843,6 +7859,11 @@
   ],
   "days": {
     "2026-12-16": {
+      "2026-12-16/10:00": {
+        "slug": "apple-icloud-plus-philippines-bundle",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-16/08:00": {
         "slug": "bpi-apple-pay-philippines",
         "status": "published",

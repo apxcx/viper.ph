@@ -1,5 +1,32 @@
 [
   {
+    "slug": "apple-icloud-plus-philippines-bundle",
+    "title": "Apple Bundles TV and Arcade in iCloud+",
+    "date": "2026-12-16T10:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "Apps and Software"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/apple-icloud-plus-philippines-bundle/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/apple-icloud-plus-philippines-bundle/image-1.webp?v=202612160758",
+      "articles/2026/12/apple-icloud-plus-philippines-bundle/image-2.webp?v=202612160758",
+      "articles/2026/12/apple-icloud-plus-philippines-bundle/image-3.webp?v=202612160758",
+      "articles/2026/12/apple-icloud-plus-philippines-bundle/image-4.webp?v=202612160758"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/apple-icloud-plus-philippines-bundle/featured.webp?v=202612160758",
+    "imageAlt": "iCloud+ with Apple TV and Apple Arcade on Apple devices",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/apple-icloud-plus-philippines-bundle/",
+    "description": "Apple’s Philippine iCloud+ plan now combines storage, Apple TV, Apple Arcade, Music Select, and privacy features from ₱59 monthly for Philippine users.",
+    "bodySha256": "c935827bc4df1089b774c96a549c82d4d07a77e88cae54ec4f8c1c614f47a5d8",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "bpi-apple-pay-philippines",
     "title": "BPI Joins Apple Pay in the Philippines",
     "date": "2026-12-16T08:00:00+08:00",
