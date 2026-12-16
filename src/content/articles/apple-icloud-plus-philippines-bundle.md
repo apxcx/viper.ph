@@ -12,11 +12,11 @@ seo_title: "Apple iCloud+ Bundle in PH | Viper"
 seo_description: "Apple’s Philippine iCloud+ plan now combines storage, Apple TV, Apple Arcade, Music Select, and privacy features from ₱59 monthly for Philippine users."
 canonical_url: "https://viper.ph/apple-icloud-plus-philippines-bundle/"
 featured_image_key: "articles/2026/12/apple-icloud-plus-philippines-bundle/featured.webp"
-featured_image_url: "https://viper.ph/api/media/articles/2026/12/apple-icloud-plus-philippines-bundle/featured.webp?v=202612160758"
-featured_image_alt: "iCloud+ with Apple TV and Apple Arcade on Apple devices"
-featured_image_license: "Official or publisher-provided editorial image; attribution retained"
-featured_image_credit: "Apple"
-featured_image_source_url: "https://www.apple.com/my/icloud/"
+featured_image_url: "https://viper.ph/api/media/articles/2026/12/apple-icloud-plus-philippines-bundle/featured.webp?v=202612160835"
+featured_image_alt: "iCloud+ with Apple TV, Apple Arcade, and Apple Music Select"
+featured_image_license: "Publisher-provided asset; reuse authorized"
+featured_image_credit: "Viper.ph publisher-supplied image"
+featured_image_source_url: "https://viper.ph/apple-icloud-plus-philippines-bundle/"
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
