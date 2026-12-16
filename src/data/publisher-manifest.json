@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-16/06:00",
+      "idempotency_key": "2026-12-16/06:00",
+      "day": "2026-12-16",
+      "slot": "06:00",
+      "slug": "dti-advanced-industries-zone-tarlac",
+      "title": "DTI Backs Advanced Zone in Tarlac",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "PH Tech"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "48ccabfe204e3afdd2af7a97e7b9d7480804498a7944400b02e7edf99adf3580"
+    },
+    {
       "slot_key": "2026-12-15/10:00",
       "idempotency_key": "2026-12-15/10:00",
       "day": "2026-12-15",
@@ -7794,6 +7810,13 @@
     }
   ],
   "days": {
+    "2026-12-16": {
+      "2026-12-16/06:00": {
+        "slug": "dti-advanced-industries-zone-tarlac",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-12-15": {
       "2026-12-15/10:00": {
         "slug": "acer-predator-atlas-8-philippines",

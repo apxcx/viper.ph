@@ -1,5 +1,32 @@
 [
   {
+    "slug": "dti-advanced-industries-zone-tarlac",
+    "title": "DTI Backs Advanced Zone in Tarlac",
+    "date": "2026-12-16T06:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "PH Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/dti-advanced-industries-zone-tarlac/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/dti-advanced-industries-zone-tarlac/image-1.webp?v=202612160758",
+      "articles/2026/12/dti-advanced-industries-zone-tarlac/image-2.webp?v=202612160758",
+      "articles/2026/12/dti-advanced-industries-zone-tarlac/image-3.webp?v=202612160758",
+      "articles/2026/12/dti-advanced-industries-zone-tarlac/image-4.webp?v=202612160758"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/dti-advanced-industries-zone-tarlac/featured.webp?v=202612160758",
+    "imageAlt": "New Clark City landscape in Tarlac",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/dti-advanced-industries-zone-tarlac/",
+    "description": "DTI backs a proposed Tarlac advanced-industries zone for semiconductors, critical materials, research, skilled jobs, and higher-value Philippine tech.",
+    "bodySha256": "48ccabfe204e3afdd2af7a97e7b9d7480804498a7944400b02e7edf99adf3580",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "acer-predator-atlas-8-philippines",
     "title": "Acer Predator Atlas 8 Lands in PH",
     "date": "2026-12-15T10:00:00+08:00",
