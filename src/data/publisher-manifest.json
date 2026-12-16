@@ -8,6 +8,23 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-17/06:00",
+      "idempotency_key": "2026-12-17/06:00",
+      "day": "2026-12-17",
+      "slot": "06:00",
+      "slug": "philippine-shoppers-going-digital",
+      "title": "Philippine Shoppers Go Digital",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "E-commerce",
+        "Fintech and Banking Tech"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "2faeaf78eaf6024d78475404421425157d83e6a399e1e4ce6ae13d6c8d6d3ba3"
+    },
+    {
       "slot_key": "2026-12-16/10:00",
       "idempotency_key": "2026-12-16/10:00",
       "day": "2026-12-16",
@@ -7858,6 +7875,13 @@
     }
   ],
   "days": {
+    "2026-12-17": {
+      "2026-12-17/06:00": {
+        "slug": "philippine-shoppers-going-digital",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-12-16": {
       "2026-12-16/10:00": {
         "slug": "apple-icloud-plus-philippines-bundle",
