@@ -12,11 +12,11 @@ seo_title: "BPI Apple Pay Philippines | Viper"
 seo_description: "BPI now lets eligible Philippine cardholders add debit, Omni, and Free+ cards to Apple Pay for secure contactless purchases on supported devices."
 canonical_url: "https://viper.ph/bpi-apple-pay-philippines/"
 featured_image_key: "articles/2026/12/bpi-apple-pay-philippines/featured.webp"
-featured_image_url: "https://viper.ph/api/media/articles/2026/12/bpi-apple-pay-philippines/featured.webp?v=202612160758"
-featured_image_alt: "BPI Apple Pay logo for Philippine cardholders"
-featured_image_license: "Official or publisher-provided editorial image; attribution retained"
-featured_image_credit: "GMA News"
-featured_image_source_url: "https://www.gmanetwork.com/news/money/companies/1012650/bpi-joins-apple-pay/story/"
+featured_image_url: "https://viper.ph/api/media/articles/2026/12/bpi-apple-pay-philippines/featured.webp?v=202612160831"
+featured_image_alt: "BPI debit card in Apple Wallet on an iPhone and Apple Watch"
+featured_image_license: "Publisher-provided asset; reuse authorized"
+featured_image_credit: "Viper.ph publisher-supplied image"
+featured_image_source_url: "https://viper.ph/bpi-apple-pay-philippines/"
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
