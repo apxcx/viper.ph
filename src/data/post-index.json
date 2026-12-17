@@ -1,5 +1,33 @@
 [
   {
+    "slug": "micron-apple-memory-partnership",
+    "title": "Micron and Apple Expand U.S. Memory Pact",
+    "date": "2026-12-17T08:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "International Tech",
+      "Gadgets"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/micron-apple-memory-partnership/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/micron-apple-memory-partnership/image-1.webp?v=202612170800",
+      "articles/2026/12/micron-apple-memory-partnership/image-2.webp?v=202612170800",
+      "articles/2026/12/micron-apple-memory-partnership/image-3.webp?v=202612170800",
+      "articles/2026/12/micron-apple-memory-partnership/image-4.webp?v=202612170800"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/micron-apple-memory-partnership/featured.webp?v=202612170800",
+    "imageAlt": "Close-up of a semiconductor circuit board representing memory manufacturing",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/micron-apple-memory-partnership/",
+    "description": "Apple and Micron expand a U.S. memory partnership for future Apple 5G modems, with LPDDR5X production planned in Virginia from 2028 as chip demand rises.",
+    "bodySha256": "590d44f3c4203f8ed2bb50f875ed1af9c5b3f23a1ba0cf38a604e6491f154a9a",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "philippine-shoppers-going-digital",
     "title": "Philippine Shoppers Go Digital",
     "date": "2026-12-17T06:00:00+08:00",

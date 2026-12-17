@@ -8,6 +8,23 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-17/08:00",
+      "idempotency_key": "2026-12-17/08:00",
+      "day": "2026-12-17",
+      "slot": "08:00",
+      "slug": "micron-apple-memory-partnership",
+      "title": "Micron and Apple Expand U.S. Memory Pact",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "International Tech",
+        "Gadgets"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "590d44f3c4203f8ed2bb50f875ed1af9c5b3f23a1ba0cf38a604e6491f154a9a"
+    },
+    {
       "slot_key": "2026-12-17/06:00",
       "idempotency_key": "2026-12-17/06:00",
       "day": "2026-12-17",
@@ -23,6 +40,22 @@
       "source_count": 2,
       "body_image_count": 4,
       "content_sha256": "2faeaf78eaf6024d78475404421425157d83e6a399e1e4ce6ae13d6c8d6d3ba3"
+    },
+    {
+      "slot_key": "legacy/2026-12-16/stance-relieve-seat-cushion-review-philippines-2026",
+      "idempotency_key": "legacy/2026-12-16/stance-relieve-seat-cushion-review-philippines-2026",
+      "day": "2026-12-16",
+      "slot": "legacy",
+      "slug": "stance-relieve-seat-cushion-review-philippines-2026",
+      "title": "Stance Relieve Seat Cushion Review: U-Shaped Comfort for Long Shifts",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 2,
+      "body_image_count": 3,
+      "content_sha256": "3ca5ff838aae02a4f09a9b6857d125ece77881744aad1389cb3ef16d463ad173"
     },
     {
       "slot_key": "2026-12-16/10:00",
@@ -7876,6 +7909,11 @@
   ],
   "days": {
     "2026-12-17": {
+      "2026-12-17/08:00": {
+        "slug": "micron-apple-memory-partnership",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-17/06:00": {
         "slug": "philippine-shoppers-going-digital",
         "status": "published",
@@ -7883,6 +7921,11 @@
       }
     },
     "2026-12-16": {
+      "legacy/2026-12-16/stance-relieve-seat-cushion-review-philippines-2026": {
+        "slug": "stance-relieve-seat-cushion-review-philippines-2026",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-12-16/10:00": {
         "slug": "apple-icloud-plus-philippines-bundle",
         "status": "published",
