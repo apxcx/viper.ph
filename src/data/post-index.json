@@ -1,5 +1,34 @@
 [
   {
+    "slug": "lg-quad-color-ai-tv",
+    "title": "LG Unveils 116-Inch Quad Color AI TV",
+    "date": "2026-12-17T10:00:00+08:00",
+    "modified": null,
+    "author": "Viper Editorial Team",
+    "categories": [
+      "Gadgets",
+      "AI",
+      "Tech Events"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/lg-quad-color-ai-tv/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/lg-quad-color-ai-tv/image-1.webp?v=202612171000",
+      "articles/2026/12/lg-quad-color-ai-tv/image-2.webp?v=202612171000",
+      "articles/2026/12/lg-quad-color-ai-tv/image-3.webp?v=202612171000",
+      "articles/2026/12/lg-quad-color-ai-tv/image-4.webp?v=202612171000"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/lg-quad-color-ai-tv/featured.webp?v=202612171000",
+    "imageAlt": "Large-screen television in a modern living room representing LG’s new AI display technology",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/lg-quad-color-ai-tv/",
+    "description": "LG unveils a 116-inch Quad Color Micro RGB AI TV with cyan-enhanced color control, Alpha 11 processing, gaming features, and Agentic AI ahead of CES 2027.",
+    "bodySha256": "02bcc654947055d9467b5ee9c6cb4fa7db5483d7a06af33ede4e38a9afcb35a4",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "micron-apple-memory-partnership",
     "title": "Micron and Apple Expand U.S. Memory Pact",
     "date": "2026-12-17T08:00:00+08:00",

@@ -8,6 +8,24 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-17/10:00",
+      "idempotency_key": "2026-12-17/10:00",
+      "day": "2026-12-17",
+      "slot": "10:00",
+      "slug": "lg-quad-color-ai-tv",
+      "title": "LG Unveils 116-Inch Quad Color AI TV",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Gadgets",
+        "AI",
+        "Tech Events"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "02bcc654947055d9467b5ee9c6cb4fa7db5483d7a06af33ede4e38a9afcb35a4"
+    },
+    {
       "slot_key": "2026-12-17/08:00",
       "idempotency_key": "2026-12-17/08:00",
       "day": "2026-12-17",
@@ -7909,6 +7927,11 @@
   ],
   "days": {
     "2026-12-17": {
+      "2026-12-17/10:00": {
+        "slug": "lg-quad-color-ai-tv",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-17/08:00": {
         "slug": "micron-apple-memory-partnership",
         "status": "published",
