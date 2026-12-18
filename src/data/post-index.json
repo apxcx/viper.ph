@@ -1,5 +1,32 @@
 [
   {
+    "slug": "apper-anthropic-select-partner-philippines",
+    "title": "Philippine Firm Joins Anthropic Select Partner Tier",
+    "date": "2026-12-18T08:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "AI"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/apper-anthropic-select-partner-philippines/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/apper-anthropic-select-partner-philippines/image-1.webp?v=202612180800",
+      "articles/2026/12/apper-anthropic-select-partner-philippines/image-2.webp?v=202612180800",
+      "articles/2026/12/apper-anthropic-select-partner-philippines/image-3.webp?v=202612180800",
+      "articles/2026/12/apper-anthropic-select-partner-philippines/image-4.webp?v=202612180800"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/apper-anthropic-select-partner-philippines/featured.webp?v=202612180800",
+    "imageAlt": "Technology team collaborating on an enterprise AI project",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/apper-anthropic-select-partner-philippines/",
+    "description": "Apper AI Solutions says its Anthropic Select status could help Philippine firms export higher-value AI engineering and business automation services.",
+    "bodySha256": "6380cfc1db4a5e1c7be9083d257c4ad77aa045ea6020477c92de35c486175dc0",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "techflation-philippine-firms-2027",
     "title": "Techflation to Raise Philippine IT Costs in 2027",
     "date": "2026-12-18T06:00:00+08:00",

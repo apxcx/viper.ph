@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-18/08:00",
+      "idempotency_key": "2026-12-18/08:00",
+      "day": "2026-12-18",
+      "slot": "08:00",
+      "slug": "apper-anthropic-select-partner-philippines",
+      "title": "Philippine Firm Joins Anthropic Select Partner Tier",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "AI"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "6380cfc1db4a5e1c7be9083d257c4ad77aa045ea6020477c92de35c486175dc0"
+    },
+    {
       "slot_key": "2026-12-18/06:00",
       "idempotency_key": "2026-12-18/06:00",
       "day": "2026-12-18",
@@ -22,6 +38,22 @@
       "source_count": 1,
       "body_image_count": 4,
       "content_sha256": "8312e83c782c126e5df9370a316a4d61705196ccdaf78856ebd20d8d167731b2"
+    },
+    {
+      "slot_key": "legacy/2026-12-17/stance-cradle-pro-ergonomic-office-chair-review-philippines-2026",
+      "idempotency_key": "legacy/2026-12-17/stance-cradle-pro-ergonomic-office-chair-review-philippines-2026",
+      "day": "2026-12-17",
+      "slot": "legacy",
+      "slug": "stance-cradle-pro-ergonomic-office-chair-review-philippines-2026",
+      "title": "Stance Cradle Pro Ergonomic Office Chair Review: Elevating Workspace Comfort",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "25b33e3bd20d2897b9b8d38237428eeceea423509bff668e54d7ed6446783543"
     },
     {
       "slot_key": "2026-12-17/10:00",
@@ -7943,6 +7975,11 @@
   ],
   "days": {
     "2026-12-18": {
+      "2026-12-18/08:00": {
+        "slug": "apper-anthropic-select-partner-philippines",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-18/06:00": {
         "slug": "techflation-philippine-firms-2027",
         "status": "published",
@@ -7950,6 +7987,11 @@
       }
     },
     "2026-12-17": {
+      "legacy/2026-12-17/stance-cradle-pro-ergonomic-office-chair-review-philippines-2026": {
+        "slug": "stance-cradle-pro-ergonomic-office-chair-review-philippines-2026",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-12-17/10:00": {
         "slug": "lg-quad-color-ai-tv",
         "status": "published",
