@@ -1,5 +1,32 @@
 [
   {
+    "slug": "techflation-philippine-firms-2027",
+    "title": "Techflation to Raise Philippine IT Costs in 2027",
+    "date": "2026-12-18T06:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "International Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/techflation-philippine-firms-2027/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/techflation-philippine-firms-2027/image-1.webp?v=202612180600",
+      "articles/2026/12/techflation-philippine-firms-2027/image-2.webp?v=202612180600",
+      "articles/2026/12/techflation-philippine-firms-2027/image-3.webp?v=202612180600",
+      "articles/2026/12/techflation-philippine-firms-2027/image-4.webp?v=202612180600"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/techflation-philippine-firms-2027/featured.webp?v=202612180600",
+    "imageAlt": "Laptop and analytics dashboard representing rising technology spending",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/techflation-philippine-firms-2027/",
+    "description": "IDC says firms expect technology costs to rise in 2027 as chip, cloud, computing, storage, and data-center demand outpaces supply across markets.",
+    "bodySha256": "8312e83c782c126e5df9370a316a4d61705196ccdaf78856ebd20d8d167731b2",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "lg-quad-color-ai-tv",
     "title": "LG Unveils 116-Inch Quad Color AI TV",
     "date": "2026-12-17T10:00:00+08:00",

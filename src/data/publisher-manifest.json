@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-18/06:00",
+      "idempotency_key": "2026-12-18/06:00",
+      "day": "2026-12-18",
+      "slot": "06:00",
+      "slug": "techflation-philippine-firms-2027",
+      "title": "Techflation to Raise Philippine IT Costs in 2027",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "International Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "8312e83c782c126e5df9370a316a4d61705196ccdaf78856ebd20d8d167731b2"
+    },
+    {
       "slot_key": "2026-12-17/10:00",
       "idempotency_key": "2026-12-17/10:00",
       "day": "2026-12-17",
@@ -7926,6 +7942,13 @@
     }
   ],
   "days": {
+    "2026-12-18": {
+      "2026-12-18/06:00": {
+        "slug": "techflation-philippine-firms-2027",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-12-17": {
       "2026-12-17/10:00": {
         "slug": "lg-quad-color-ai-tv",
