@@ -65,18 +65,18 @@
     "tags": [],
     "imageKey": "articles/2026/12/techflation-philippine-firms-2027/featured.webp",
     "imageKeys": [
-      "articles/2026/12/techflation-philippine-firms-2027/image-1.webp?v=202612180600",
-      "articles/2026/12/techflation-philippine-firms-2027/image-2.webp?v=202612180600",
-      "articles/2026/12/techflation-philippine-firms-2027/image-3.webp?v=202612180600",
-      "articles/2026/12/techflation-philippine-firms-2027/image-4.webp?v=202612180600"
+      "articles/2026/12/techflation-philippine-firms-2027/image-1.webp?v=202612180839",
+      "articles/2026/12/techflation-philippine-firms-2027/image-2.webp?v=202612180839",
+      "articles/2026/12/techflation-philippine-firms-2027/image-3.webp?v=202612180839",
+      "articles/2026/12/techflation-philippine-firms-2027/image-4.webp?v=202612180839"
     ],
-    "image": "https://viper.ph/api/media/articles/2026/12/techflation-philippine-firms-2027/featured.webp?v=202612180600",
-    "imageAlt": "Laptop and analytics dashboard representing rising technology spending",
+    "image": "https://viper.ph/api/media/articles/2026/12/techflation-philippine-firms-2027/featured.webp?v=202612180839",
+    "imageAlt": "Technology professional working in a server room",
     "imageWidth": 1280,
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/techflation-philippine-firms-2027/",
     "description": "IDC says firms expect technology costs to rise in 2027 as chip, cloud, computing, storage, and data-center demand outpaces supply across markets.",
-    "bodySha256": "8312e83c782c126e5df9370a316a4d61705196ccdaf78856ebd20d8d167731b2",
+    "bodySha256": "0f4309da05e79c03ff7f256a42cf39e4b9d90ec2d9602d4ff2be38b1f0564529",
     "publisherStatus": "published",
     "publicationSlot": "06:00"
   },
