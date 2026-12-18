@@ -38,18 +38,18 @@
     "tags": [],
     "imageKey": "articles/2026/12/apper-anthropic-select-partner-philippines/featured.webp",
     "imageKeys": [
-      "articles/2026/12/apper-anthropic-select-partner-philippines/image-1.webp?v=202612180800",
-      "articles/2026/12/apper-anthropic-select-partner-philippines/image-2.webp?v=202612180800",
-      "articles/2026/12/apper-anthropic-select-partner-philippines/image-3.webp?v=202612180800",
-      "articles/2026/12/apper-anthropic-select-partner-philippines/image-4.webp?v=202612180800"
+      "articles/2026/12/apper-anthropic-select-partner-philippines/image-1.webp?v=202612180846",
+      "articles/2026/12/apper-anthropic-select-partner-philippines/image-2.webp?v=202612180846",
+      "articles/2026/12/apper-anthropic-select-partner-philippines/image-3.webp?v=202612180846",
+      "articles/2026/12/apper-anthropic-select-partner-philippines/image-4.webp?v=202612180846"
     ],
-    "image": "https://viper.ph/api/media/articles/2026/12/apper-anthropic-select-partner-philippines/featured.webp?v=202612180800",
-    "imageAlt": "Technology team collaborating on an enterprise AI project",
+    "image": "https://viper.ph/api/media/articles/2026/12/apper-anthropic-select-partner-philippines/featured.webp?v=202612180846",
+    "imageAlt": "Apper AI Solutions Select Services Partner for Claude",
     "imageWidth": 1280,
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/apper-anthropic-select-partner-philippines/",
     "description": "Apper AI Solutions says its Anthropic Select status could help Philippine firms export higher-value AI engineering and business automation services.",
-    "bodySha256": "6380cfc1db4a5e1c7be9083d257c4ad77aa045ea6020477c92de35c486175dc0",
+    "bodySha256": "f1173de69babd306fd82c968bdc5ba3f9934d7116852782013e94bd4be480c5d",
     "publisherStatus": "published",
     "publicationSlot": "08:00"
   },
