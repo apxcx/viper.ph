@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-18/10:00",
+      "idempotency_key": "2026-12-18/10:00",
+      "day": "2026-12-18",
+      "slot": "10:00",
+      "slug": "oneplus-turbo-7-pro-185hz-display",
+      "title": "OnePlus Turbo 7 Pro Brings 185Hz Display",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Gadgets"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "7692d349c4158c11b347cff0cff858afb6d093c32424b3faa2dc5bf63b834613"
+    },
+    {
       "slot_key": "2026-12-18/08:00",
       "idempotency_key": "2026-12-18/08:00",
       "day": "2026-12-18",
@@ -7975,6 +7991,11 @@
   ],
   "days": {
     "2026-12-18": {
+      "2026-12-18/10:00": {
+        "slug": "oneplus-turbo-7-pro-185hz-display",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-18/08:00": {
         "slug": "apper-anthropic-select-partner-philippines",
         "status": "published",
