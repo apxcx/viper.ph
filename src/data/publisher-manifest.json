@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-19/08:00",
+      "idempotency_key": "2026-12-19/08:00",
+      "day": "2026-12-19",
+      "slot": "08:00",
+      "slug": "vivo-christmas-devices-philippines",
+      "title": "vivo Puts Camera Phones on Filipino Holiday Lists",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Gadgets"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "d6b977c5162dd9f02326edb3826cdcc707e5932c407523caff1b37871a381c4e"
+    },
+    {
       "slot_key": "2026-12-19/06:00",
       "idempotency_key": "2026-12-19/06:00",
       "day": "2026-12-19",
@@ -8007,6 +8023,11 @@
   ],
   "days": {
     "2026-12-19": {
+      "2026-12-19/08:00": {
+        "slug": "vivo-christmas-devices-philippines",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-19/06:00": {
         "slug": "vinfast-kinet-electric-motorcycle-philippines",
         "status": "published",

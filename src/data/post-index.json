@@ -1,5 +1,32 @@
 [
   {
+    "slug": "vivo-christmas-devices-philippines",
+    "title": "vivo Puts Camera Phones on Filipino Holiday Lists",
+    "date": "2026-12-19T08:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "Gadgets"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/vivo-christmas-devices-philippines/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/vivo-christmas-devices-philippines/image-1.webp?v=202612190904",
+      "articles/2026/12/vivo-christmas-devices-philippines/image-2.webp?v=202612190904",
+      "articles/2026/12/vivo-christmas-devices-philippines/image-3.webp?v=202612190904",
+      "articles/2026/12/vivo-christmas-devices-philippines/image-4.webp?v=202612190904"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/vivo-christmas-devices-philippines/featured.webp?v=202612190904",
+    "imageAlt": "vivo smartphones and cameras featured in a Philippine holiday lineup",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/vivo-christmas-devices-philippines/",
+    "description": "vivo’s Philippine holiday lineup spans the X500, V80, and V80 Lite, with camera features, a ₱2,000 V80 FE discount, and new accessories to match.",
+    "bodySha256": "d6b977c5162dd9f02326edb3826cdcc707e5932c407523caff1b37871a381c4e",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "vinfast-kinet-electric-motorcycle-philippines",
     "title": "VinFast Launches Kinet E-Motorcycle in PH",
     "date": "2026-12-19T06:00:00+08:00",
