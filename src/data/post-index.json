@@ -1,5 +1,32 @@
 [
   {
+    "slug": "vinfast-kinet-electric-motorcycle-philippines",
+    "title": "VinFast Launches Kinet E-Motorcycle in PH",
+    "date": "2026-12-19T06:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "Electric Vehicles"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/vinfast-kinet-electric-motorcycle-philippines/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/vinfast-kinet-electric-motorcycle-philippines/image-1.webp?v=202612190904",
+      "articles/2026/12/vinfast-kinet-electric-motorcycle-philippines/image-2.webp?v=202612190904",
+      "articles/2026/12/vinfast-kinet-electric-motorcycle-philippines/image-3.webp?v=202612190904",
+      "articles/2026/12/vinfast-kinet-electric-motorcycle-philippines/image-4.webp?v=202612190904"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/vinfast-kinet-electric-motorcycle-philippines/featured.webp?v=202612190904",
+    "imageAlt": "VinFast Kinet electric motorcycle in the Philippines",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/vinfast-kinet-electric-motorcycle-philippines/",
+    "description": "VinFast launches the Kinet electric motorcycle in the Philippines at ₱77,900, with a ₱4,000 promo, 145-km range, and showroom support for daily mobility.",
+    "bodySha256": "acf541a389b6ca2015df43742d08169177f187a0a89e35b15ed4317472a71b0c",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "oneplus-turbo-7-pro-185hz-display",
     "title": "OnePlus Turbo 7 Pro Brings 185Hz Display",
     "date": "2026-12-18T10:00:00+08:00",

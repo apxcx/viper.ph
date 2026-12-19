@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-19/06:00",
+      "idempotency_key": "2026-12-19/06:00",
+      "day": "2026-12-19",
+      "slot": "06:00",
+      "slug": "vinfast-kinet-electric-motorcycle-philippines",
+      "title": "VinFast Launches Kinet E-Motorcycle in PH",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Electric Vehicles"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "acf541a389b6ca2015df43742d08169177f187a0a89e35b15ed4317472a71b0c"
+    },
+    {
       "slot_key": "2026-12-18/10:00",
       "idempotency_key": "2026-12-18/10:00",
       "day": "2026-12-18",
@@ -7990,6 +8006,13 @@
     }
   ],
   "days": {
+    "2026-12-19": {
+      "2026-12-19/06:00": {
+        "slug": "vinfast-kinet-electric-motorcycle-philippines",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-12-18": {
       "2026-12-18/10:00": {
         "slug": "oneplus-turbo-7-pro-185hz-display",
