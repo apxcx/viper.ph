@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-19/10:00",
+      "idempotency_key": "2026-12-19/10:00",
+      "day": "2026-12-19",
+      "slot": "10:00",
+      "slug": "eff-just-the-links-ai-search-extension",
+      "title": "EFF Gives Users a Way to Hide AI Search",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Apps and Software"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "e7cff7576a2c5d90c4f84d833aa847861bdc322dd75448b4baf9f54583296184"
+    },
+    {
       "slot_key": "2026-12-19/08:00",
       "idempotency_key": "2026-12-19/08:00",
       "day": "2026-12-19",
@@ -8023,6 +8039,11 @@
   ],
   "days": {
     "2026-12-19": {
+      "2026-12-19/10:00": {
+        "slug": "eff-just-the-links-ai-search-extension",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-19/08:00": {
         "slug": "vivo-christmas-devices-philippines",
         "status": "published",

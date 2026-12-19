@@ -1,5 +1,32 @@
 [
   {
+    "slug": "eff-just-the-links-ai-search-extension",
+    "title": "EFF Gives Users a Way to Hide AI Search",
+    "date": "2026-12-19T10:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "Apps and Software"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/eff-just-the-links-ai-search-extension/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/eff-just-the-links-ai-search-extension/image-1.webp?v=202612190904",
+      "articles/2026/12/eff-just-the-links-ai-search-extension/image-2.webp?v=202612190904",
+      "articles/2026/12/eff-just-the-links-ai-search-extension/image-3.webp?v=202612190904",
+      "articles/2026/12/eff-just-the-links-ai-search-extension/image-4.webp?v=202612190904"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/eff-just-the-links-ai-search-extension/featured.webp?v=202612190904",
+    "imageAlt": "EFF Just the Links extension for hiding AI search summaries",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/eff-just-the-links-ai-search-extension/",
+    "description": "EFF launched Just the Links, a browser extension that removes AI summaries from Google and Bing while giving users more control over search pages.",
+    "bodySha256": "e7cff7576a2c5d90c4f84d833aa847861bdc322dd75448b4baf9f54583296184",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "vivo-christmas-devices-philippines",
     "title": "vivo Puts Camera Phones on Filipino Holiday Lists",
     "date": "2026-12-19T08:00:00+08:00",
