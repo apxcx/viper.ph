@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-20/06:00",
+      "idempotency_key": "2026-12-20/06:00",
+      "day": "2026-12-20",
+      "slot": "06:00",
+      "slug": "xiaomi-first-brand-operated-store-philippines",
+      "title": "Xiaomi Opens First Brand Store in PH",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Gadgets"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "1e5d64c11a56c0b5bd3755749a2bd9b3b692c7332be89c619c7ef78eca427b88"
+    },
+    {
       "slot_key": "2026-12-19/10:00",
       "idempotency_key": "2026-12-19/10:00",
       "day": "2026-12-19",
@@ -8038,6 +8054,13 @@
     }
   ],
   "days": {
+    "2026-12-20": {
+      "2026-12-20/06:00": {
+        "slug": "xiaomi-first-brand-operated-store-philippines",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-12-19": {
       "2026-12-19/10:00": {
         "slug": "eff-just-the-links-ai-search-extension",

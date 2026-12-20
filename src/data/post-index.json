@@ -1,5 +1,32 @@
 [
   {
+    "slug": "xiaomi-first-brand-operated-store-philippines",
+    "title": "Xiaomi Opens First Brand Store in PH",
+    "date": "2026-12-20T06:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "Gadgets"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/xiaomi-first-brand-operated-store-philippines/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/xiaomi-first-brand-operated-store-philippines/image-1.webp?v=202612201100",
+      "articles/2026/12/xiaomi-first-brand-operated-store-philippines/image-2.webp?v=202612201100",
+      "articles/2026/12/xiaomi-first-brand-operated-store-philippines/image-3.webp?v=202612201100",
+      "articles/2026/12/xiaomi-first-brand-operated-store-philippines/image-4.webp?v=202612201100"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/xiaomi-first-brand-operated-store-philippines/featured.webp?v=202612201100",
+    "imageAlt": "Xiaomi first brand-operated store at One Ayala in Makati",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/xiaomi-first-brand-operated-store-philippines/",
+    "description": "Xiaomi opened its first directly operated Philippine store at One Ayala, giving shoppers a wider look at phones, AIoT devices, and smart-home products.",
+    "bodySha256": "1e5d64c11a56c0b5bd3755749a2bd9b3b692c7332be89c619c7ef78eca427b88",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "eff-just-the-links-ai-search-extension",
     "title": "EFF Gives Users a Way to Hide AI Search",
     "date": "2026-12-19T10:00:00+08:00",
