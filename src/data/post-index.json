@@ -1,5 +1,32 @@
 [
   {
+    "slug": "smart-infinity-pldt-home-device-bundles",
+    "title": "Smart Infinity Adds PLDT Home Bundles",
+    "date": "2026-12-20T10:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "Telcos and Internet"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/smart-infinity-pldt-home-device-bundles/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/smart-infinity-pldt-home-device-bundles/image-1.webp?v=202612201100",
+      "articles/2026/12/smart-infinity-pldt-home-device-bundles/image-2.webp?v=202612201100",
+      "articles/2026/12/smart-infinity-pldt-home-device-bundles/image-3.webp?v=202612201100",
+      "articles/2026/12/smart-infinity-pldt-home-device-bundles/image-4.webp?v=202612201100"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/smart-infinity-pldt-home-device-bundles/featured.webp?v=202612201100",
+    "imageAlt": "Smart Infinity and PLDT Home device bundle offer",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/smart-infinity-pldt-home-device-bundles/",
+    "description": "Smart Infinity and PLDT Home offer eligible subscribers Apple Watch or Samsung bundles, plus unlimited data, lifestyle credits, and roaming data.",
+    "bodySha256": "22aa8c91981df0a43f28b193993afc39379c3c8fa8602b8b4d137f66fc82bef7",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "infinix-hot-70-pro-5g-philippines",
     "title": "Infinix HOT 70 Pro 5G Lands in PH",
     "date": "2026-12-20T08:00:00+08:00",

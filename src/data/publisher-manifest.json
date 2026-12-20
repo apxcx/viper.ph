@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-20/10:00",
+      "idempotency_key": "2026-12-20/10:00",
+      "day": "2026-12-20",
+      "slot": "10:00",
+      "slug": "smart-infinity-pldt-home-device-bundles",
+      "title": "Smart Infinity Adds PLDT Home Bundles",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Telcos and Internet"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "22aa8c91981df0a43f28b193993afc39379c3c8fa8602b8b4d137f66fc82bef7"
+    },
+    {
       "slot_key": "2026-12-20/08:00",
       "idempotency_key": "2026-12-20/08:00",
       "day": "2026-12-20",
@@ -8071,6 +8087,11 @@
   ],
   "days": {
     "2026-12-20": {
+      "2026-12-20/10:00": {
+        "slug": "smart-infinity-pldt-home-device-bundles",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-20/08:00": {
         "slug": "infinix-hot-70-pro-5g-philippines",
         "status": "published",
