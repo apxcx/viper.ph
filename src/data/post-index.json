@@ -1,5 +1,32 @@
 [
   {
+    "slug": "infinix-hot-70-pro-5g-philippines",
+    "title": "Infinix HOT 70 Pro 5G Lands in PH",
+    "date": "2026-12-20T08:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "Gadgets"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/infinix-hot-70-pro-5g-philippines/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/infinix-hot-70-pro-5g-philippines/image-1.webp?v=202612201100",
+      "articles/2026/12/infinix-hot-70-pro-5g-philippines/image-2.webp?v=202612201100",
+      "articles/2026/12/infinix-hot-70-pro-5g-philippines/image-3.webp?v=202612201100",
+      "articles/2026/12/infinix-hot-70-pro-5g-philippines/image-4.webp?v=202612201100"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/infinix-hot-70-pro-5g-philippines/featured.webp?v=202612201100",
+    "imageAlt": "Infinix HOT 70 Pro 5G smartphone lineup",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/infinix-hot-70-pro-5g-philippines/",
+    "description": "Infinix expands its Philippine HOT 70 lineup with the HOT 70 Pro 5G, bringing a 50MP Sony camera, 5G connectivity, IP68 protection, and bold design.",
+    "bodySha256": "1529d77354e8e315d8a599848be64eca1a4009b953b74b5de5b519486a0ba5e5",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "xiaomi-first-brand-operated-store-philippines",
     "title": "Xiaomi Opens First Brand Store in PH",
     "date": "2026-12-20T06:00:00+08:00",
