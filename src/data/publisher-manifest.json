@@ -28,16 +28,16 @@
       "idempotency_key": "2026-12-20/08:00",
       "day": "2026-12-20",
       "slot": "08:00",
-      "slug": "infinix-hot-70-pro-5g-philippines",
-      "title": "Infinix HOT 70 Pro 5G Lands in PH",
+      "slug": "samsung-solve-for-tomorrow-philippines-winners",
+      "title": "Samsung Honors Filipino STEM Winners",
       "status": "published",
       "managed": true,
       "categories": [
-        "Gadgets"
+        "Tech Events"
       ],
       "source_count": 2,
       "body_image_count": 4,
-      "content_sha256": "1529d77354e8e315d8a599848be64eca1a4009b953b74b5de5b519486a0ba5e5"
+      "content_sha256": "b99c59c35f0ac52f73ba3a4bb76f020666dd2f0e0d02eb2a0c23282a29559804"
     },
     {
       "slot_key": "2026-12-20/06:00",
@@ -8093,7 +8093,7 @@
         "managed": true
       },
       "2026-12-20/08:00": {
-        "slug": "infinix-hot-70-pro-5g-philippines",
+        "slug": "samsung-solve-for-tomorrow-philippines-winners",
         "status": "published",
         "managed": true
       },
