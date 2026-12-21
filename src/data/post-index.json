@@ -1,5 +1,60 @@
 [
   {
+    "slug": "best-multi-device-charging-stations-home-work-desk-review",
+    "title": "Powered Up: The Best Multi-Device Charging Stations to Declutter Your Home Work Desk",
+    "date": "2026-12-27T09:00:00+08:00",
+    "modified": null,
+    "author": "The Dig Editorial Team",
+    "categories": [
+      "Reviews"
+    ],
+    "tags": [
+      "charging station",
+      "power strip",
+      "desk setup",
+      "home office",
+      "work from home",
+      "USB charger"
+    ],
+    "imageKey": "articles/2026/12/best-multi-device-charging-stations-home-work-desk-review/image1.png",
+    "imageKeys": [],
+    "image": "https://viper.ph/media/articles/2026/12/best-multi-device-charging-stations-home-work-desk-review/image1.png",
+    "imageAlt": "Anker 525 desktop charging station with AC outlets and USB ports",
+    "imageWidth": 550,
+    "imageHeight": 552,
+    "sourceUrl": "https://viper.ph/best-multi-device-charging-stations-home-work-desk-review/",
+    "description": "Compare Anker, Orico, Baseus, LDNIO, and AKAVO multi-device charging stations for a cleaner, more organized Filipino work-from-home desk.",
+    "bodySha256": "8fb3e7535220de748cc0627dd743e64659d3db124948e993f8ddb474eb13088a",
+    "publisherStatus": "legacy-migrated"
+  },
+  {
+    "slug": "orico-2-5-inch-sata-ssd-hdd-enclosure-review",
+    "title": "Reviving Old Drives: A Comprehensive Look at ORICO External 2.5 Inch SATA SSD/HDD Enclosure",
+    "date": "2026-12-26T09:00:00+08:00",
+    "modified": null,
+    "author": "The Dig Editorial Team",
+    "categories": [
+      "Reviews"
+    ],
+    "tags": [
+      "ssd enclosures",
+      "external storage",
+      "computer accessories",
+      "desk setup",
+      "work from home"
+    ],
+    "imageKey": "articles/2026/12/orico-2-5-inch-sata-ssd-hdd-enclosure-review/image1.png",
+    "imageKeys": [],
+    "image": "https://viper.ph/media/articles/2026/12/orico-2-5-inch-sata-ssd-hdd-enclosure-review/image1.png",
+    "imageAlt": "ORICO external 2.5-inch SATA SSD and HDD enclosure",
+    "imageWidth": 550,
+    "imageHeight": 550,
+    "sourceUrl": "https://viper.ph/orico-2-5-inch-sata-ssd-hdd-enclosure-review/",
+    "description": "Turn spare 2.5-inch SATA SSDs and HDDs into convenient portable storage with the ORICO External 2.5 Inch SATA SSD/HDD Enclosure. This practical accessory makes it easier to recover files from old drives, transfer data, create backups, and expand storage for your WFH setup.",
+    "bodySha256": "3301aa9d84134ae343370227208d514dab2fc71d7075178a59df243badf2cc0d",
+    "publisherStatus": "legacy-migrated"
+  },
+  {
     "slug": "rapoo-ev250-silent-wireless-ergonomic-mouse-review",
     "title": "Rapoo EV250 Silent Wireless Ergonomic Mouse Review",
     "date": "2026-12-25T09:00:00+08:00",
@@ -1860,29 +1915,6 @@
     "bodySha256": "18a5ec869f128211a812a7d2027c7fbe54a94fe174f3c728e672b5e746b71e29",
     "publisherStatus": "published",
     "publicationSlot": "10:00"
-  },
-  {
-    "slug": "orico-2-5-inch-sata-ssd-hdd-enclosure-review",
-    "title": "Reviving Old Drives: A Comprehensive Look at ORICO External 2.5 Inch SATA SSD/HDD Enclosure",
-    "date": "2026-12-05T09:00:00+08:00",
-    "modified": null,
-    "author": "The Dig Editorial Team",
-    "categories": [
-      "Reviews"
-    ],
-    "tags": [
-      "ssd enclosures"
-    ],
-    "imageKey": "articles/2026/12/orico-2-5-inch-sata-ssd-hdd-enclosure-review/featured.jpg",
-    "imageKeys": [],
-    "image": "https://viper.ph/media/articles/2026/12/orico-2-5-inch-sata-ssd-hdd-enclosure-review/featured.jpg",
-    "imageAlt": "ORICO external 2.5-inch SATA SSD HDD enclosure beside a laptop",
-    "imageWidth": 800,
-    "imageHeight": 567,
-    "sourceUrl": "https://viper.ph/orico-2-5-inch-sata-ssd-hdd-enclosure-review/",
-    "description": "Turn spare 2.5-inch SATA SSDs and HDDs into convenient portable storage with the ORICO External 2.5 Inch SATA SSD/HDD Enclosure. This practical accessory makes it easier to recover files from old drives, transfer data, create backups, and expand storage for your WFH setup.",
-    "bodySha256": "00ebd38837efe93ab85b1c5de1a2f45e34ab17d3ad41de6ba4614eed2ae23386",
-    "publisherStatus": "legacy-migrated"
   },
   {
     "slug": "maya-mobile-check-deposit",
