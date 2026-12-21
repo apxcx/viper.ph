@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-21/10:00",
+      "idempotency_key": "2026-12-21/10:00",
+      "day": "2026-12-21",
+      "slot": "10:00",
+      "slug": "foreign-ecommerce-ph-retailers",
+      "title": "Foreign E-Commerce Pressures PH Retailers",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "E-commerce"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "8dacb9eff502afc276097668429b695456c5654439099ff0c4693ff8f70b32a3"
+    },
+    {
       "slot_key": "2026-12-21/08:00",
       "idempotency_key": "2026-12-21/08:00",
       "day": "2026-12-21",
@@ -8119,6 +8135,11 @@
   ],
   "days": {
     "2026-12-21": {
+      "2026-12-21/10:00": {
+        "slug": "foreign-ecommerce-ph-retailers",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-21/08:00": {
         "slug": "australia-home-affairs-cyber-incident",
         "status": "published",
