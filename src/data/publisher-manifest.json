@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-21/08:00",
+      "idempotency_key": "2026-12-21/08:00",
+      "day": "2026-12-21",
+      "slot": "08:00",
+      "slug": "australia-home-affairs-cyber-incident",
+      "title": "Australia Home Affairs Hit by Cyber Incident",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "International Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "487588e2555dd47e6664a3d35d7dc92a3fb35c903b5b6260ecc4abccf1e70e5a"
+    },
+    {
       "slot_key": "2026-12-21/06:00",
       "idempotency_key": "2026-12-21/06:00",
       "day": "2026-12-21",
@@ -8103,6 +8119,11 @@
   ],
   "days": {
     "2026-12-21": {
+      "2026-12-21/08:00": {
+        "slug": "australia-home-affairs-cyber-incident",
+        "status": "published",
+        "managed": true
+      },
       "2026-12-21/06:00": {
         "slug": "ai-deepfake-scams-filipinos",
         "status": "published",
