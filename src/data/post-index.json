@@ -55,6 +55,60 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "google-nest-audio-review-specs-sound-price",
+    "title": "Google Nest Audio Review: A Symphony of Smart Convenience",
+    "date": "2026-12-31T09:00:00+08:00",
+    "modified": null,
+    "author": "The Dig Editorial Team",
+    "categories": [
+      "Reviews"
+    ],
+    "tags": [
+      "google nest audio",
+      "smart speaker",
+      "speaker",
+      "Google Assistant",
+      "smart home"
+    ],
+    "imageKey": "articles/2026/12/google-nest-audio-review-specs-sound-price/image1.png",
+    "imageKeys": [],
+    "image": "https://viper.ph/media/articles/2026/12/google-nest-audio-review-specs-sound-price/image1.png",
+    "imageAlt": "Google Nest Audio smart speaker",
+    "imageWidth": 553,
+    "imageHeight": 549,
+    "sourceUrl": "https://viper.ph/google-nest-audio-review-specs-sound-price/",
+    "description": "Review the Google Nest Audio smart speaker, covering its sound, Media EQ tuning, recycled-material design, Google Assistant, stereo pairing, and smart-home integration.",
+    "bodySha256": "3259d2806eab215df1b8691ab74156b33ce5e8e00dddbdcf02d1d7d3bf3aa12c",
+    "publisherStatus": "legacy-migrated"
+  },
+  {
+    "slug": "amazon-echo-dot-5th-gen-review-sound-features",
+    "title": "Amazon Echo Dot (5th Gen) Review: Bigger Sound, Smarter Home",
+    "date": "2026-12-30T09:00:00+08:00",
+    "modified": null,
+    "author": "The Dig Editorial Team",
+    "categories": [
+      "Reviews"
+    ],
+    "tags": [
+      "echo dot",
+      "smart speaker",
+      "speaker",
+      "Alexa",
+      "smart home"
+    ],
+    "imageKey": "articles/2026/12/amazon-echo-dot-5th-gen-review-sound-features/image1.png",
+    "imageKeys": [],
+    "image": "https://viper.ph/media/articles/2026/12/amazon-echo-dot-5th-gen-review-sound-features/image1.png",
+    "imageAlt": "Amazon Echo Dot 5th Gen smart speaker",
+    "imageWidth": 559,
+    "imageHeight": 550,
+    "sourceUrl": "https://viper.ph/amazon-echo-dot-5th-gen-review-sound-features/",
+    "description": "Review the Amazon Echo Dot (5th Gen), covering its larger speaker, temperature sensor, tap gestures, Alexa smart-home controls, and eero Built-in feature.",
+    "bodySha256": "daa830aa0c58856c91ae2431981f6ef9c9f8bb348e70ebbe57b7a2d3791f2b5c",
+    "publisherStatus": "legacy-migrated"
+  },
+  {
     "slug": "mi-computer-monitor-light-bar-review",
     "title": "Xiaomi Mi Computer Monitor Light Bar Review",
     "date": "2026-12-29T09:00:00+08:00",
@@ -8491,33 +8545,6 @@
     "bodySha256": "87bbd53f6cd21ad1464e5b37b9b6b8ed0630646026c7bb24c5b68349319dfd2c"
   },
   {
-    "slug": "google-nest-audio-review-specs-sound-price",
-    "title": "Comprehensive Review: Google Nest Audio Smart Speaker",
-    "date": "2026-10-02T11:34:21+08:00",
-    "modified": "2026-10-09T14:04:46+08:00",
-    "author": "The Dig Editorial Team",
-    "categories": [
-      "Reviews"
-    ],
-    "tags": [
-      "Google Nest Audio",
-      "smart home speaker",
-      "audio review",
-      "smart speaker specs",
-      "Google Nest pricing"
-    ],
-    "imageKey": "articles/2026/10/google-nest-audio-review-specs-sound-price/google-nest-audio-2.png",
-    "imageKeys": [],
-    "image": "https://viper.ph/media/articles/2026/10/google-nest-audio-review-specs-sound-price/google-nest-audio-2.png",
-    "imageAlt": "google nest audio smart speaker",
-    "imageWidth": 1024,
-    "imageHeight": 576,
-    "sourceUrl": "https://dig.ph/google-nest-audio-review-specs-sound-price/",
-    "description": "Upgrade your home audio with the Google Nest Audio. Check out specs, pricing details, and our complete review of this smart home speaker.",
-    "bodySha256": "d6dd26a675c9667d62b63caa35d9c5f9862daff6efb00cc2f42cd0b816bbf3c7",
-    "publisherStatus": "legacy-migrated"
-  },
-  {
     "slug": "ibm-bob-self-hosted-ai-coding-agent",
     "title": "IBM Bob Moves AI Coding On-Premises",
     "date": "2026-10-02T10:00:00",
@@ -10351,33 +10378,6 @@
     "sourceUrl": "https://viper.ph/apple-watch-series-12-health-sensing-system/",
     "description": "Apple Watch Series 12 adds a new Health Sensing System, S11 chip, improved heart-rate tracking, and a new readiness score.",
     "bodySha256": "c30f6fbbe8fda63a390db802c43bc4ba36c14fa348a4a5378f6505b06c7c8583"
-  },
-  {
-    "slug": "amazon-echo-dot-5th-gen-review-sound-features",
-    "title": "Review: Elevating Smart Living with the Amazon Echo Dot (5th Gen)",
-    "date": "2026-09-11T09:00:00+08:00",
-    "modified": "2026-10-09T13:35:53+08:00",
-    "author": "The Dig Editorial Team",
-    "categories": [
-      "Reviews"
-    ],
-    "tags": [
-      "Amazon Echo Dot 5th Gen",
-      "smart speaker review",
-      "Alexa speaker",
-      "smart home audio",
-      "Echo Dot upgraded audio"
-    ],
-    "imageKey": "articles/2026/10/amazon-echo-dot-5th-gen-review-sound-features/809c461915e440faa544c7cb2c67acbc.png_720x720q80.png_-e1787886105876-2.webp",
-    "imageKeys": [],
-    "image": "https://viper.ph/media/articles/2026/10/amazon-echo-dot-5th-gen-review-sound-features/809c461915e440faa544c7cb2c67acbc.png_720x720q80.png_-e1787886105876-2.webp",
-    "imageAlt": "Amazon Echo Dot 5th Gen",
-    "imageWidth": 720,
-    "imageHeight": 552,
-    "sourceUrl": "https://dig.ph/amazon-echo-dot-5th-gen-review-sound-features/",
-    "description": "Is the Amazon Echo Dot 5th Gen worth it? Check out our in-depth review highlighting its upgraded audio, built-in sensors, and everyday utility.",
-    "bodySha256": "2343cebdbe930db284cd1a266822fb2cd21080438c4226a7dba3d85e0337deb2",
-    "publisherStatus": "legacy-migrated"
   },
   {
     "slug": "capcut-660-million-users-capcut-world-2026",
