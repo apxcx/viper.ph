@@ -1,5 +1,32 @@
 [
   {
+    "slug": "sonos-era-100-review-powerful-sound-smart-features",
+    "title": "Sonos Era 100 Review: Compact Sound, Massive Impact",
+    "date": "2027-01-01T09:00:00+08:00",
+    "modified": null,
+    "author": "The Dig Editorial Team",
+    "categories": [
+      "Reviews"
+    ],
+    "tags": [
+      "smart speaker",
+      "sonos era 100",
+      "speaker",
+      "wireless audio",
+      "smart home"
+    ],
+    "imageKey": "articles/2027/01/sonos-era-100-review-powerful-sound-smart-features/image1.png",
+    "imageKeys": [],
+    "image": "https://viper.ph/media/articles/2027/01/sonos-era-100-review-powerful-sound-smart-features/image1.png",
+    "imageAlt": "Sonos Era 100 wireless smart speaker",
+    "imageWidth": 561,
+    "imageHeight": 558,
+    "sourceUrl": "https://viper.ph/sonos-era-100-review-powerful-sound-smart-features/",
+    "description": "Review the Sonos Era 100 smart speaker, covering its compact design, room-filling sound, Bluetooth and Wi-Fi connectivity, voice control, stereo pairing, and Trueplay tuning.",
+    "bodySha256": "80d78b2a0946b5b49440d93f489c4d957d11427de791e8216a019fb108f4551b",
+    "publisherStatus": "legacy-migrated"
+  },
+  {
     "slug": "mi-computer-monitor-light-bar-review",
     "title": "Xiaomi Mi Computer Monitor Light Bar Review",
     "date": "2026-12-29T09:00:00+08:00",
@@ -6757,33 +6784,6 @@
     "sourceUrl": "https://viper.ph/eu-eases-2035-car-emissions-target/",
     "description": "EU lawmakers agree to ease proposed 2035 car emissions targets, allowing low-carbon EU steel to count toward part of the expected reductions.",
     "bodySha256": "32572db09b1c3ec206c1d98a52ab54fd42636be9f7d67840d475154a19a790f7"
-  },
-  {
-    "slug": "sonos-era-100-review-powerful-sound-smart-features",
-    "title": "Elevate Your Listening Experience: A Comprehensive Look at the Sonos Era 100",
-    "date": "2026-10-22T09:00:00+08:00",
-    "modified": "2026-10-22T09:00:00+08:00",
-    "author": "The Dig Editorial Team",
-    "categories": [
-      "Reviews"
-    ],
-    "tags": [
-      "Sonos Era 100",
-      "wireless smart speaker",
-      "acoustic performance",
-      "Bluetooth speaker review",
-      "smart home audio"
-    ],
-    "imageKey": "articles/2026/10/sonos-era-100-review-powerful-sound-smart-features/7eec2be9810fee44109d17793eb7f07e.png_720x720q80.png_-2-2.webp",
-    "imageKeys": [],
-    "image": "https://viper.ph/media/articles/2026/10/sonos-era-100-review-powerful-sound-smart-features/7eec2be9810fee44109d17793eb7f07e.png_720x720q80.png_-2-2.webp",
-    "imageAlt": "sonos era 100",
-    "imageWidth": 600,
-    "imageHeight": 600,
-    "sourceUrl": "https://dig.ph/sonos-era-100-review-powerful-sound-smart-features/",
-    "description": "Discover the Sonos Era 100 wireless smart speaker. Read our in-depth review covering its acoustic performance, Bluetooth, price, and where to buy.",
-    "bodySha256": "fcacc72e57541f52e74e3af491ce77ea9278a862df82addff71caa15a163ce07",
-    "publisherStatus": "legacy-migrated"
   },
   {
     "slug": "nvidia-openshell-safe-ai-agent-infrastructure",
