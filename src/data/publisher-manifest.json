@@ -8,6 +8,22 @@
   ],
   "entries": [
     {
+      "slot_key": "2026-12-21/06:00",
+      "idempotency_key": "2026-12-21/06:00",
+      "day": "2026-12-21",
+      "slot": "06:00",
+      "slug": "ai-deepfake-scams-filipinos",
+      "title": "AI Deepfake Scams Put Filipinos on Alert",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "AI"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "927686efcdb62260449bd7a84e7d208a5bf284b9e6a53b4d4f87c845bab324af"
+    },
+    {
       "slot_key": "2026-12-20/10:00",
       "idempotency_key": "2026-12-20/10:00",
       "day": "2026-12-20",
@@ -8086,6 +8102,13 @@
     }
   ],
   "days": {
+    "2026-12-21": {
+      "2026-12-21/06:00": {
+        "slug": "ai-deepfake-scams-filipinos",
+        "status": "published",
+        "managed": true
+      }
+    },
     "2026-12-20": {
       "2026-12-20/10:00": {
         "slug": "smart-infinity-pldt-home-device-bundles",

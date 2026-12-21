@@ -1,5 +1,32 @@
 [
   {
+    "slug": "ai-deepfake-scams-filipinos",
+    "title": "AI Deepfake Scams Put Filipinos on Alert",
+    "date": "2026-12-21T06:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "AI"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/ai-deepfake-scams-filipinos/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/ai-deepfake-scams-filipinos/image-1.webp?v=202612210600",
+      "articles/2026/12/ai-deepfake-scams-filipinos/image-2.webp?v=202612210600",
+      "articles/2026/12/ai-deepfake-scams-filipinos/image-3.webp?v=202612210600",
+      "articles/2026/12/ai-deepfake-scams-filipinos/image-4.webp?v=202612210600"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/ai-deepfake-scams-filipinos/featured.webp?v=202612210600",
+    "imageAlt": "Editorial visual about AI deepfake scams and identity deception",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/ai-deepfake-scams-filipinos/",
+    "description": "A Filipino victim's deepfake case shows how AI scams can exploit trust, while experts urge people to verify unknown calls, videos, and messages daily.",
+    "bodySha256": "927686efcdb62260449bd7a84e7d208a5bf284b9e6a53b4d4f87c845bab324af",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "smart-infinity-pldt-home-device-bundles",
     "title": "Smart Infinity Adds PLDT Home Bundles",
     "date": "2026-12-20T10:00:00+08:00",
