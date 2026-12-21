@@ -38,18 +38,18 @@
     "tags": [],
     "imageKey": "articles/2026/12/australia-home-affairs-cyber-incident/featured.webp",
     "imageKeys": [
-      "articles/2026/12/australia-home-affairs-cyber-incident/image-1.webp?v=202612210800",
-      "articles/2026/12/australia-home-affairs-cyber-incident/image-2.webp?v=202612210800",
-      "articles/2026/12/australia-home-affairs-cyber-incident/image-3.webp?v=202612210800",
-      "articles/2026/12/australia-home-affairs-cyber-incident/image-4.webp?v=202612210800"
+      "articles/2026/12/australia-home-affairs-cyber-incident/image-1.webp?v=202612210840",
+      "articles/2026/12/australia-home-affairs-cyber-incident/image-2.webp?v=202612210840",
+      "articles/2026/12/australia-home-affairs-cyber-incident/image-3.webp?v=202612210840",
+      "articles/2026/12/australia-home-affairs-cyber-incident/image-4.webp?v=202612210840"
     ],
-    "image": "https://viper.ph/api/media/articles/2026/12/australia-home-affairs-cyber-incident/featured.webp?v=202612210800",
+    "image": "https://viper.ph/api/media/articles/2026/12/australia-home-affairs-cyber-incident/featured.webp?v=202612210840",
     "imageAlt": "Australia cyber incident visual with government and digital security imagery",
     "imageWidth": 1280,
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/australia-home-affairs-cyber-incident/",
     "description": "Australia's Home Affairs department took some portals offline after a cyber incident, highlighting how quickly AI-assisted attacks can spread nationwide.",
-    "bodySha256": "487588e2555dd47e6664a3d35d7dc92a3fb35c903b5b6260ecc4abccf1e70e5a",
+    "bodySha256": "7f45cc48e71c98485d935f1473ecf47fdb420c699293f32ba690891f045fb7ca",
     "publisherStatus": "published",
     "publicationSlot": "08:00"
   },
