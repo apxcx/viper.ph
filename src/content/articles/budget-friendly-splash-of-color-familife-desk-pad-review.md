@@ -33,6 +33,10 @@ source_scheduled_date: '2026-12-21T09:00:00+08:00'
 redirect_mapping:
   destination: https://viper.ph/budget-friendly-splash-of-color-familife-desk-pad-review/
   status: not_applicable
+sources:
+- title: User-provided Lazada product link
+  url: https://s.lazada.com.ph/s.ZhFXa9?c=d&t=p-i4p2t5G-sRAt1Z8
+  publisher: User-provided
 images:
 - url: https://viper.ph/media/articles/2026/12/budget-friendly-splash-of-color-familife-desk-pad-review/image2.png
   alt: FAMILIFE desk pad with keyboard and mouse beneath a desktop monitor
@@ -64,6 +68,7 @@ images:
 <h2 class="wp-block-heading">FAMILIFE 60×40cm Plain Color Anti-Slip Leather Office Desk Pad</h2>
 <p class="wp-block-paragraph"><strong>Make / Model:</strong> FAMILIFE / 60×40cm Plain Color Anti-Slip Leather Office Desk Pad</p>
 <p class="wp-block-paragraph"><strong>Price Range:</strong> ₱129.00 – ₱259.00 (Lazada)</p>
+<p class="wp-block-paragraph"><strong>Retail Link:</strong> <a href="https://s.lazada.com.ph/s.ZhFXa9?c=d&amp;t=p-i4p2t5G-sRAt1Z8" rel="noopener" target="_blank">Lazada</a></p>
 <p class="wp-block-paragraph">The 60×40cm footprint gives a keyboard and mouse enough room to move naturally while still fitting comfortably on most home-office desks. Its anti-slip backing helps keep the mat in place during everyday typing and mouse movements, while the PVC leather surface adds a cleaner, more polished look to the workspace.</p>
 <figure class="wp-block-image size-large"><img loading="lazy" decoding="async" width="543" height="543" src="https://viper.ph/media/articles/2026/12/budget-friendly-splash-of-color-familife-desk-pad-review/image1.png" alt="FAMILIFE green 60 by 40 centimeter anti-slip leather office desk pad on a home office desk" /></figure>
 <figure class="wp-block-image size-large"><img loading="lazy" decoding="async" width="543" height="549" src="https://viper.ph/media/articles/2026/12/budget-friendly-splash-of-color-familife-desk-pad-review/image2.png" alt="FAMILIFE desk pad with keyboard and mouse beneath a desktop monitor" /></figure>
