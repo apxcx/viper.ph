@@ -11,18 +11,18 @@
     "tags": [],
     "imageKey": "articles/2026/12/foreign-ecommerce-ph-retailers/featured.webp",
     "imageKeys": [
-      "articles/2026/12/foreign-ecommerce-ph-retailers/image-1.webp?v=202612211000",
-      "articles/2026/12/foreign-ecommerce-ph-retailers/image-2.webp?v=202612211000",
-      "articles/2026/12/foreign-ecommerce-ph-retailers/image-3.webp?v=202612211000",
-      "articles/2026/12/foreign-ecommerce-ph-retailers/image-4.webp?v=202612211000"
+      "articles/2026/12/foreign-ecommerce-ph-retailers/image-1.webp?v=202612210840",
+      "articles/2026/12/foreign-ecommerce-ph-retailers/image-2.webp?v=202612210840",
+      "articles/2026/12/foreign-ecommerce-ph-retailers/image-3.webp?v=202612210840",
+      "articles/2026/12/foreign-ecommerce-ph-retailers/image-4.webp?v=202612210840"
     ],
-    "image": "https://viper.ph/api/media/articles/2026/12/foreign-ecommerce-ph-retailers/featured.webp?v=202612211000",
+    "image": "https://viper.ph/api/media/articles/2026/12/foreign-ecommerce-ph-retailers/featured.webp?v=202612210840",
     "imageAlt": "E-commerce delivery scene illustrating pressure on Philippine retailers",
     "imageWidth": 1280,
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/foreign-ecommerce-ph-retailers/",
     "description": "Foreign e-commerce platforms are winning Filipino shoppers with lower prices, while local retailers seek fairer tax rules and stronger support nationwide.",
-    "bodySha256": "8dacb9eff502afc276097668429b695456c5654439099ff0c4693ff8f70b32a3",
+    "bodySha256": "3d17885e46bc180e0b299a980ff07cbd1d11c4695e5e1d9a3211c1f7b9681826",
     "publisherStatus": "published",
     "publicationSlot": "10:00"
   },
