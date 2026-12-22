@@ -8,6 +8,198 @@
   ],
   "entries": [
     {
+      "slot_key": "legacy/2027-01-02/xiaomi-smart-speaker-ir-control-review",
+      "idempotency_key": "legacy/2027-01-02/xiaomi-smart-speaker-ir-control-review",
+      "day": "2027-01-02",
+      "slot": "legacy",
+      "slug": "xiaomi-smart-speaker-ir-control-review",
+      "title": "Transforming Your Home Office Experience: Xiaomi Smart Speaker (IR Control) Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "50c7d726734d1473e1637c1324d94642067b97cd4ff0708aae1b1a1751624769"
+    },
+    {
+      "slot_key": "legacy/2027-01-01/sonos-era-100-review-powerful-sound-smart-features",
+      "idempotency_key": "legacy/2027-01-01/sonos-era-100-review-powerful-sound-smart-features",
+      "day": "2027-01-01",
+      "slot": "legacy",
+      "slug": "sonos-era-100-review-powerful-sound-smart-features",
+      "title": "Sonos Era 100 Review: Compact Sound, Massive Impact",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "80d78b2a0946b5b49440d93f489c4d957d11427de791e8216a019fb108f4551b"
+    },
+    {
+      "slot_key": "legacy/2026-12-31/google-nest-audio-review-specs-sound-price",
+      "idempotency_key": "legacy/2026-12-31/google-nest-audio-review-specs-sound-price",
+      "day": "2026-12-31",
+      "slot": "legacy",
+      "slug": "google-nest-audio-review-specs-sound-price",
+      "title": "Google Nest Audio Review: A Symphony of Smart Convenience",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "3259d2806eab215df1b8691ab74156b33ce5e8e00dddbdcf02d1d7d3bf3aa12c"
+    },
+    {
+      "slot_key": "legacy/2026-12-30/amazon-echo-dot-5th-gen-review-sound-features",
+      "idempotency_key": "legacy/2026-12-30/amazon-echo-dot-5th-gen-review-sound-features",
+      "day": "2026-12-30",
+      "slot": "legacy",
+      "slug": "amazon-echo-dot-5th-gen-review-sound-features",
+      "title": "Amazon Echo Dot (5th Gen) Review: Bigger Sound, Smarter Home",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "daa830aa0c58856c91ae2431981f6ef9c9f8bb348e70ebbe57b7a2d3791f2b5c"
+    },
+    {
+      "slot_key": "legacy/2026-12-29/mi-computer-monitor-light-bar-review",
+      "idempotency_key": "legacy/2026-12-29/mi-computer-monitor-light-bar-review",
+      "day": "2026-12-29",
+      "slot": "legacy",
+      "slug": "mi-computer-monitor-light-bar-review",
+      "title": "Xiaomi Mi Computer Monitor Light Bar Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "1fe89abb6ef429fd041472db0689a1d94ccd39aa4d06ea59b3b57af3f525f0b3"
+    },
+    {
+      "slot_key": "legacy/2026-12-28/storage-king-2-tier-desktop-storage-organizer-review",
+      "idempotency_key": "legacy/2026-12-28/storage-king-2-tier-desktop-storage-organizer-review",
+      "day": "2026-12-28",
+      "slot": "legacy",
+      "slug": "storage-king-2-tier-desktop-storage-organizer-review",
+      "title": "The Storage King: 2-Tier Desktop Storage Organizer Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "7bfd7b6c3071bbb0d92327ad80539c6b17ac4b66196fa9c670f8a1f2d7277027"
+    },
+    {
+      "slot_key": "legacy/2026-12-27/best-multi-device-charging-stations-home-work-desk-review",
+      "idempotency_key": "legacy/2026-12-27/best-multi-device-charging-stations-home-work-desk-review",
+      "day": "2026-12-27",
+      "slot": "legacy",
+      "slug": "best-multi-device-charging-stations-home-work-desk-review",
+      "title": "Powered Up: The Best Multi-Device Charging Stations to Declutter Your Home Work Desk",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 4,
+      "body_image_count": 20,
+      "content_sha256": "8fb3e7535220de748cc0627dd743e64659d3db124948e993f8ddb474eb13088a"
+    },
+    {
+      "slot_key": "legacy/2026-12-26/orico-2-5-inch-sata-ssd-hdd-enclosure-review",
+      "idempotency_key": "legacy/2026-12-26/orico-2-5-inch-sata-ssd-hdd-enclosure-review",
+      "day": "2026-12-26",
+      "slot": "legacy",
+      "slug": "orico-2-5-inch-sata-ssd-hdd-enclosure-review",
+      "title": "Reviving Old Drives: A Comprehensive Look at ORICO External 2.5 Inch SATA SSD/HDD Enclosure",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "3301aa9d84134ae343370227208d514dab2fc71d7075178a59df243badf2cc0d"
+    },
+    {
+      "slot_key": "legacy/2026-12-25/rapoo-ev250-silent-wireless-ergonomic-mouse-review",
+      "idempotency_key": "legacy/2026-12-25/rapoo-ev250-silent-wireless-ergonomic-mouse-review",
+      "day": "2026-12-25",
+      "slot": "legacy",
+      "slug": "rapoo-ev250-silent-wireless-ergonomic-mouse-review",
+      "title": "Rapoo EV250 Silent Wireless Ergonomic Mouse Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "5fb1e3c91d144d00f3c93e036c99582c52339e731b31d7fc9764e582d8505455"
+    },
+    {
+      "slot_key": "legacy/2026-12-24/level-up-your-wfh-setup-bilbil-63-inch-l-shape-standing-desk-review",
+      "idempotency_key": "legacy/2026-12-24/level-up-your-wfh-setup-bilbil-63-inch-l-shape-standing-desk-review",
+      "day": "2026-12-24",
+      "slot": "legacy",
+      "slug": "level-up-your-wfh-setup-bilbil-63-inch-l-shape-standing-desk-review",
+      "title": "Level Up Your WFH Setup: BilBil 63-inch L-Shape Electric Standing Desk Review!",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "dc603ecc279c8a7e4f7e8b91c3d2724e3cbf26db899da7a15468d3a857eb7969"
+    },
+    {
+      "slot_key": "legacy/2026-12-23/streamline-your-workspace-deli-mg-3-tier-mesh-storage-rack-review",
+      "idempotency_key": "legacy/2026-12-23/streamline-your-workspace-deli-mg-3-tier-mesh-storage-rack-review",
+      "day": "2026-12-23",
+      "slot": "legacy",
+      "slug": "streamline-your-workspace-deli-mg-3-tier-mesh-storage-rack-review",
+      "title": "Streamline Your Workspace: A Review of the Deli / M&G 3-Tier Mesh Desktop Storage Rack with Sliding Trays",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "7bc73dbb8df88effb96a3a5de237f600067f321180fff90dcb7c1bd7adbd79fe"
+    },
+    {
+      "slot_key": "legacy/2026-12-22/ergonomic-memory-foam-seat-cushion-set-review",
+      "idempotency_key": "legacy/2026-12-22/ergonomic-memory-foam-seat-cushion-set-review",
+      "day": "2026-12-22",
+      "slot": "legacy",
+      "slug": "ergonomic-memory-foam-seat-cushion-set-review",
+      "title": "Ergonomic Memory Foam Seat Cushion Set Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "eb39e05b3b6c3232c361e62582bf9f899b735fd238a18d4b54e20a5ec6351d44"
+    },
+    {
       "slot_key": "2026-12-22/06:00",
       "idempotency_key": "2026-12-22/06:00",
       "day": "2026-12-22",
@@ -23,6 +215,22 @@
       "source_count": 1,
       "body_image_count": 4,
       "content_sha256": "7b29a076d81e6124fc67ed1adbacc416698355ce1c6f25b40e44214c900dfae3"
+    },
+    {
+      "slot_key": "legacy/2026-12-21/budget-friendly-splash-of-color-familife-desk-pad-review",
+      "idempotency_key": "legacy/2026-12-21/budget-friendly-splash-of-color-familife-desk-pad-review",
+      "day": "2026-12-21",
+      "slot": "legacy",
+      "slug": "budget-friendly-splash-of-color-familife-desk-pad-review",
+      "title": "The Budget-Friendly Splash of Color: FAMILIFE Desk Pad Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "fdf7674af325383596983b32085665436193dfe9a64ad915e67990cef4438c94"
     },
     {
       "slot_key": "2026-12-21/10:00",
@@ -73,6 +281,22 @@
       "content_sha256": "ce000146634018f93f622b96df3e2591cd3e9df178a5795662c2b1e6fcf4feb2"
     },
     {
+      "slot_key": "legacy/2026-12-20/top-5-standing-desks-workspace-2026-review",
+      "idempotency_key": "legacy/2026-12-20/top-5-standing-desks-workspace-2026-review",
+      "day": "2026-12-20",
+      "slot": "legacy",
+      "slug": "top-5-standing-desks-workspace-2026-review",
+      "title": "Top 5 Standing Desks for Your Workspace in 2026",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 2,
+      "body_image_count": 19,
+      "content_sha256": "da5505ddd25d548068bdfb0d3774b84e2f400ccee0c7ec07fd2e3ff33619c1a4"
+    },
+    {
       "slot_key": "2026-12-20/10:00",
       "idempotency_key": "2026-12-20/10:00",
       "day": "2026-12-20",
@@ -121,6 +345,22 @@
       "content_sha256": "1e5d64c11a56c0b5bd3755749a2bd9b3b692c7332be89c619c7ef78eca427b88"
     },
     {
+      "slot_key": "legacy/2026-12-19/yeelight-screen-light-bar-pro-review-philippines-2026",
+      "idempotency_key": "legacy/2026-12-19/yeelight-screen-light-bar-pro-review-philippines-2026",
+      "day": "2026-12-19",
+      "slot": "legacy",
+      "slug": "yeelight-screen-light-bar-pro-review-philippines-2026",
+      "title": "Yeelight Screen Light Bar Pro Review: Color-Accurate Lighting for Your Desk",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "b0a844775f6e4d5993805d880dd743e121c1be02c6ca8961e16ae6c5a118a0ad"
+    },
+    {
       "slot_key": "2026-12-19/10:00",
       "idempotency_key": "2026-12-19/10:00",
       "day": "2026-12-19",
@@ -167,6 +407,22 @@
       "source_count": 1,
       "body_image_count": 4,
       "content_sha256": "acf541a389b6ca2015df43742d08169177f187a0a89e35b15ed4317472a71b0c"
+    },
+    {
+      "slot_key": "legacy/2026-12-18/kahoy-classic-solid-wood-desk-shelf-review-philippines-2026",
+      "idempotency_key": "legacy/2026-12-18/kahoy-classic-solid-wood-desk-shelf-review-philippines-2026",
+      "day": "2026-12-18",
+      "slot": "legacy",
+      "slug": "kahoy-classic-solid-wood-desk-shelf-review-philippines-2026",
+      "title": "The Kahoy Classic: Solid Wood Desk Shelf Review",
+      "status": "legacy-migrated",
+      "managed": false,
+      "categories": [
+        "Reviews"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "2c0ab1a1ede88a166fe5056c151698694a5f547c0f2be5774a09548c79b86731"
     },
     {
       "slot_key": "2026-12-18/10:00",
@@ -987,22 +1243,6 @@
       "source_count": 1,
       "body_image_count": 4,
       "content_sha256": "4cc3b31669c0ac4f34025c3f5bd60fe4893bd71ac4227653b4d75d2d2a2746b1"
-    },
-    {
-      "slot_key": "legacy/2026-12-05/orico-2-5-inch-sata-ssd-hdd-enclosure-review",
-      "idempotency_key": "legacy/2026-12-05/orico-2-5-inch-sata-ssd-hdd-enclosure-review",
-      "day": "2026-12-05",
-      "slot": "legacy",
-      "slug": "orico-2-5-inch-sata-ssd-hdd-enclosure-review",
-      "title": "Reviving Old Drives: A Comprehensive Look at ORICO External 2.5 Inch SATA SSD/HDD Enclosure",
-      "status": "legacy-migrated",
-      "managed": false,
-      "categories": [
-        "Reviews"
-      ],
-      "source_count": 0,
-      "body_image_count": 3,
-      "content_sha256": "00ebd38837efe93ab85b1c5de1a2f45e34ab17d3ad41de6ba4614eed2ae23386"
     },
     {
       "slot_key": "2026-12-05/10:00",
@@ -3856,22 +4096,6 @@
       "content_sha256": "fd60c0ccc021581f5f57620ca7c09bcf2123576a947ee12617113811e487a6f0"
     },
     {
-      "slot_key": "legacy/2026-10-22/sonos-era-100-review-powerful-sound-smart-features",
-      "idempotency_key": "legacy/2026-10-22/sonos-era-100-review-powerful-sound-smart-features",
-      "day": "2026-10-22",
-      "slot": "legacy",
-      "slug": "sonos-era-100-review-powerful-sound-smart-features",
-      "title": "Elevate Your Listening Experience: A Comprehensive Look at the Sonos Era 100",
-      "status": "legacy-migrated",
-      "managed": false,
-      "categories": [
-        "Reviews"
-      ],
-      "source_count": 0,
-      "body_image_count": 3,
-      "content_sha256": "fcacc72e57541f52e74e3af491ce77ea9278a862df82addff71caa15a163ce07"
-    },
-    {
       "slot_key": "2026-10-22/10:00",
       "idempotency_key": "2026-10-22/10:00",
       "day": "2026-10-22",
@@ -5134,22 +5358,6 @@
       "source_count": 0,
       "body_image_count": 0,
       "content_sha256": "87bbd53f6cd21ad1464e5b37b9b6b8ed0630646026c7bb24c5b68349319dfd2c"
-    },
-    {
-      "slot_key": "legacy/2026-10-02/google-nest-audio-review-specs-sound-price",
-      "idempotency_key": "legacy/2026-10-02/google-nest-audio-review-specs-sound-price",
-      "day": "2026-10-02",
-      "slot": "legacy",
-      "slug": "google-nest-audio-review-specs-sound-price",
-      "title": "Comprehensive Review: Google Nest Audio Smart Speaker",
-      "status": "legacy-migrated",
-      "managed": false,
-      "categories": [
-        "Reviews"
-      ],
-      "source_count": 0,
-      "body_image_count": 6,
-      "content_sha256": "d6dd26a675c9667d62b63caa35d9c5f9862daff6efb00cc2f42cd0b816bbf3c7"
     },
     {
       "slot_key": "2026-10-02/10:00",
@@ -6494,22 +6702,6 @@
       "source_count": 0,
       "body_image_count": 0,
       "content_sha256": "af66303fc9bbd7198f82f7f1bee585dd8105a7b265cb760a795ae809f089ac00"
-    },
-    {
-      "slot_key": "legacy/2026-09-11/amazon-echo-dot-5th-gen-review-sound-features",
-      "idempotency_key": "legacy/2026-09-11/amazon-echo-dot-5th-gen-review-sound-features",
-      "day": "2026-09-11",
-      "slot": "legacy",
-      "slug": "amazon-echo-dot-5th-gen-review-sound-features",
-      "title": "Review: Elevating Smart Living with the Amazon Echo Dot (5th Gen)",
-      "status": "legacy-migrated",
-      "managed": false,
-      "categories": [
-        "Reviews"
-      ],
-      "source_count": 0,
-      "body_image_count": 6,
-      "content_sha256": "2343cebdbe930db284cd1a266822fb2cd21080438c4226a7dba3d85e0337deb2"
     },
     {
       "slot_key": "2026-09-11/10:00",
@@ -8151,7 +8343,89 @@
     }
   ],
   "days": {
+    "2027-01-02": {
+      "legacy/2027-01-02/xiaomi-smart-speaker-ir-control-review": {
+        "slug": "xiaomi-smart-speaker-ir-control-review",
+        "status": "legacy-migrated",
+        "managed": false
+      }
+    },
+    "2027-01-01": {
+      "legacy/2027-01-01/sonos-era-100-review-powerful-sound-smart-features": {
+        "slug": "sonos-era-100-review-powerful-sound-smart-features",
+        "status": "legacy-migrated",
+        "managed": false
+      }
+    },
+    "2026-12-31": {
+      "legacy/2026-12-31/google-nest-audio-review-specs-sound-price": {
+        "slug": "google-nest-audio-review-specs-sound-price",
+        "status": "legacy-migrated",
+        "managed": false
+      }
+    },
+    "2026-12-30": {
+      "legacy/2026-12-30/amazon-echo-dot-5th-gen-review-sound-features": {
+        "slug": "amazon-echo-dot-5th-gen-review-sound-features",
+        "status": "legacy-migrated",
+        "managed": false
+      }
+    },
+    "2026-12-29": {
+      "legacy/2026-12-29/mi-computer-monitor-light-bar-review": {
+        "slug": "mi-computer-monitor-light-bar-review",
+        "status": "legacy-migrated",
+        "managed": false
+      }
+    },
+    "2026-12-28": {
+      "legacy/2026-12-28/storage-king-2-tier-desktop-storage-organizer-review": {
+        "slug": "storage-king-2-tier-desktop-storage-organizer-review",
+        "status": "legacy-migrated",
+        "managed": false
+      }
+    },
+    "2026-12-27": {
+      "legacy/2026-12-27/best-multi-device-charging-stations-home-work-desk-review": {
+        "slug": "best-multi-device-charging-stations-home-work-desk-review",
+        "status": "legacy-migrated",
+        "managed": false
+      }
+    },
+    "2026-12-26": {
+      "legacy/2026-12-26/orico-2-5-inch-sata-ssd-hdd-enclosure-review": {
+        "slug": "orico-2-5-inch-sata-ssd-hdd-enclosure-review",
+        "status": "legacy-migrated",
+        "managed": false
+      }
+    },
+    "2026-12-25": {
+      "legacy/2026-12-25/rapoo-ev250-silent-wireless-ergonomic-mouse-review": {
+        "slug": "rapoo-ev250-silent-wireless-ergonomic-mouse-review",
+        "status": "legacy-migrated",
+        "managed": false
+      }
+    },
+    "2026-12-24": {
+      "legacy/2026-12-24/level-up-your-wfh-setup-bilbil-63-inch-l-shape-standing-desk-review": {
+        "slug": "level-up-your-wfh-setup-bilbil-63-inch-l-shape-standing-desk-review",
+        "status": "legacy-migrated",
+        "managed": false
+      }
+    },
+    "2026-12-23": {
+      "legacy/2026-12-23/streamline-your-workspace-deli-mg-3-tier-mesh-storage-rack-review": {
+        "slug": "streamline-your-workspace-deli-mg-3-tier-mesh-storage-rack-review",
+        "status": "legacy-migrated",
+        "managed": false
+      }
+    },
     "2026-12-22": {
+      "legacy/2026-12-22/ergonomic-memory-foam-seat-cushion-set-review": {
+        "slug": "ergonomic-memory-foam-seat-cushion-set-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-12-22/06:00": {
         "slug": "ai-hacking-kits-speed-up-cyberattacks",
         "status": "published",
@@ -8159,6 +8433,11 @@
       }
     },
     "2026-12-21": {
+      "legacy/2026-12-21/budget-friendly-splash-of-color-familife-desk-pad-review": {
+        "slug": "budget-friendly-splash-of-color-familife-desk-pad-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-12-21/10:00": {
         "slug": "foreign-ecommerce-ph-retailers",
         "status": "published",
@@ -8176,6 +8455,11 @@
       }
     },
     "2026-12-20": {
+      "legacy/2026-12-20/top-5-standing-desks-workspace-2026-review": {
+        "slug": "top-5-standing-desks-workspace-2026-review",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-12-20/10:00": {
         "slug": "smart-infinity-pldt-home-device-bundles",
         "status": "published",
@@ -8193,6 +8477,11 @@
       }
     },
     "2026-12-19": {
+      "legacy/2026-12-19/yeelight-screen-light-bar-pro-review-philippines-2026": {
+        "slug": "yeelight-screen-light-bar-pro-review-philippines-2026",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-12-19/10:00": {
         "slug": "eff-just-the-links-ai-search-extension",
         "status": "published",
@@ -8210,6 +8499,11 @@
       }
     },
     "2026-12-18": {
+      "legacy/2026-12-18/kahoy-classic-solid-wood-desk-shelf-review-philippines-2026": {
+        "slug": "kahoy-classic-solid-wood-desk-shelf-review-philippines-2026",
+        "status": "legacy-migrated",
+        "managed": false
+      },
       "2026-12-18/10:00": {
         "slug": "oneplus-turbo-7-pro-185hz-display",
         "status": "published",
@@ -8491,11 +8785,6 @@
       }
     },
     "2026-12-05": {
-      "legacy/2026-12-05/orico-2-5-inch-sata-ssd-hdd-enclosure-review": {
-        "slug": "orico-2-5-inch-sata-ssd-hdd-enclosure-review",
-        "status": "legacy-migrated",
-        "managed": false
-      },
       "2026-12-05/10:00": {
         "slug": "philippine-banks-core-modernization-2027",
         "status": "published",
@@ -9459,11 +9748,6 @@
       }
     },
     "2026-10-22": {
-      "legacy/2026-10-22/sonos-era-100-review-powerful-sound-smart-features": {
-        "slug": "sonos-era-100-review-powerful-sound-smart-features",
-        "status": "legacy-migrated",
-        "managed": false
-      },
       "2026-10-22/10:00": {
         "slug": "eu-eases-2035-car-emissions-target",
         "status": "legacy-migrated",
@@ -9899,11 +10183,6 @@
       }
     },
     "2026-10-02": {
-      "legacy/2026-10-02/google-nest-audio-review-specs-sound-price": {
-        "slug": "google-nest-audio-review-specs-sound-price",
-        "status": "legacy-migrated",
-        "managed": false
-      },
       "2026-10-02/10:00": {
         "slug": "ibm-bob-self-hosted-ai-coding-agent",
         "status": "legacy-migrated",
@@ -10366,11 +10645,6 @@
       }
     },
     "2026-09-11": {
-      "legacy/2026-09-11/amazon-echo-dot-5th-gen-review-sound-features": {
-        "slug": "amazon-echo-dot-5th-gen-review-sound-features",
-        "status": "legacy-migrated",
-        "managed": false
-      },
       "2026-09-11/10:00": {
         "slug": "apple-watch-series-12-health-sensing-system",
         "status": "legacy-migrated",

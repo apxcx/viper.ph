@@ -332,6 +332,34 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "ai-hacking-kits-speed-up-cyberattacks",
+    "title": "AI Hacking Kits Speed Up Cyberattacks",
+    "date": "2026-12-22T06:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "AI",
+      "International Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/ai-hacking-kits-speed-up-cyberattacks/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/ai-hacking-kits-speed-up-cyberattacks/image-1.webp?v=202612220600",
+      "articles/2026/12/ai-hacking-kits-speed-up-cyberattacks/image-2.webp?v=202612220600",
+      "articles/2026/12/ai-hacking-kits-speed-up-cyberattacks/image-3.webp?v=202612220600",
+      "articles/2026/12/ai-hacking-kits-speed-up-cyberattacks/image-4.webp?v=202612220600"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/ai-hacking-kits-speed-up-cyberattacks/featured.webp?v=202612220600",
+    "imageAlt": "Editorial visual of an AI-powered cyberattack dashboard",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/ai-hacking-kits-speed-up-cyberattacks/",
+    "description": "AI-powered hacking kits are helping criminals automate cyberattacks, but experts say patching systems and using two-step logins still block many threats.",
+    "bodySha256": "7b29a076d81e6124fc67ed1adbacc416698355ce1c6f25b40e44214c900dfae3",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "foreign-ecommerce-ph-retailers",
     "title": "Foreign E-Commerce Pressures PH Retailers",
     "date": "2026-12-21T10:00:00+08:00",

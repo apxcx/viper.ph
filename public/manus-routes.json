@@ -265,6 +265,10 @@
       "title": "Reviews — Page 12 | Viper.ph"
     },
     {
+      "path": "/category/reviews/page/13/",
+      "title": "Reviews — Page 13 | Viper.ph"
+    },
+    {
       "path": "/category/tech-news/",
       "title": "Tech News | Viper.ph"
     },
@@ -333,12 +337,64 @@
       "title": "Auto | Viper.ph"
     },
     {
+      "path": "/xiaomi-smart-speaker-ir-control-review/",
+      "title": "Transforming Your Home Office Experience: Xiaomi Smart Speaker (IR Control) Review | Viper.ph"
+    },
+    {
+      "path": "/sonos-era-100-review-powerful-sound-smart-features/",
+      "title": "Sonos Era 100 Review: Compact Sound, Massive Impact | Viper.ph"
+    },
+    {
+      "path": "/google-nest-audio-review-specs-sound-price/",
+      "title": "Google Nest Audio Review: A Symphony of Smart Convenience | Viper.ph"
+    },
+    {
+      "path": "/amazon-echo-dot-5th-gen-review-sound-features/",
+      "title": "Amazon Echo Dot (5th Gen) Review: Bigger Sound, Smarter Home | Viper.ph"
+    },
+    {
+      "path": "/mi-computer-monitor-light-bar-review/",
+      "title": "Xiaomi Mi Computer Monitor Light Bar Review | Viper.ph"
+    },
+    {
+      "path": "/storage-king-2-tier-desktop-storage-organizer-review/",
+      "title": "The Storage King: 2-Tier Desktop Storage Organizer Review | Viper.ph"
+    },
+    {
+      "path": "/best-multi-device-charging-stations-home-work-desk-review/",
+      "title": "Powered Up: The Best Multi-Device Charging Stations to Declutter Your Home Work Desk | Viper.ph"
+    },
+    {
+      "path": "/orico-2-5-inch-sata-ssd-hdd-enclosure-review/",
+      "title": "Reviving Old Drives: A Comprehensive Look at ORICO External 2.5 Inch SATA SSD/HDD Enclosure | Viper.ph"
+    },
+    {
+      "path": "/rapoo-ev250-silent-wireless-ergonomic-mouse-review/",
+      "title": "Rapoo EV250 Silent Wireless Ergonomic Mouse Review | Viper.ph"
+    },
+    {
+      "path": "/level-up-your-wfh-setup-bilbil-63-inch-l-shape-standing-desk-review/",
+      "title": "Level Up Your WFH Setup: BilBil 63-inch L-Shape Electric Standing Desk Review! | Viper.ph"
+    },
+    {
+      "path": "/streamline-your-workspace-deli-mg-3-tier-mesh-storage-rack-review/",
+      "title": "Streamline Your Workspace: A Review of the Deli / M&G 3-Tier Mesh Desktop Storage Rack with Sliding Trays | Viper.ph"
+    },
+    {
+      "path": "/ergonomic-memory-foam-seat-cushion-set-review/",
+      "title": "Ergonomic Memory Foam Seat Cushion Set Review | Viper.ph"
+    },
+    {
       "path": "/ai-hacking-kits-speed-up-cyberattacks/",
       "title": "AI Hacking Kits Speed Up Cyberattacks | Viper.ph"
     },
     {
       "path": "/foreign-ecommerce-ph-retailers/",
       "title": "Foreign E-Commerce Pressures PH Retailers | Viper.ph"
+    },
+    {
+      "path": "/budget-friendly-splash-of-color-familife-desk-pad-review/",
+      "title": "The Budget-Friendly Splash of Color: FAMILIFE Desk Pad Review | Viper.ph"
     },
     {
       "path": "/australia-home-affairs-cyber-incident/",
@@ -353,6 +409,10 @@
       "title": "Smart Infinity Adds PLDT Home Bundles | Viper.ph"
     },
     {
+      "path": "/top-5-standing-desks-workspace-2026-review/",
+      "title": "Top 5 Standing Desks for Your Workspace in 2026 | Viper.ph"
+    },
+    {
       "path": "/samsung-solve-for-tomorrow-philippines-winners/",
       "title": "Samsung Honors Filipino STEM Winners | Viper.ph"
     },
@@ -365,6 +425,10 @@
       "title": "EFF Gives Users a Way to Hide AI Search | Viper.ph"
     },
     {
+      "path": "/yeelight-screen-light-bar-pro-review-philippines-2026/",
+      "title": "Yeelight Screen Light Bar Pro Review: Color-Accurate Lighting for Your Desk | Viper.ph"
+    },
+    {
       "path": "/vivo-christmas-devices-philippines/",
       "title": "vivo Puts Camera Phones on Filipino Holiday Lists | Viper.ph"
     },
@@ -375,6 +439,10 @@
     {
       "path": "/oneplus-turbo-7-pro-185hz-display/",
       "title": "OnePlus Turbo 7 Pro Brings 185Hz Display | Viper.ph"
+    },
+    {
+      "path": "/kahoy-classic-solid-wood-desk-shelf-review-philippines-2026/",
+      "title": "The Kahoy Classic: Solid Wood Desk Shelf Review | Viper.ph"
     },
     {
       "path": "/apper-anthropic-select-partner-philippines/",
@@ -579,10 +647,6 @@
     {
       "path": "/philippine-banks-core-modernization-2027/",
       "title": "Philippine Banks Put Core Modernization First | Viper.ph"
-    },
-    {
-      "path": "/orico-2-5-inch-sata-ssd-hdd-enclosure-review/",
-      "title": "Reviving Old Drives: A Comprehensive Look at ORICO External 2.5 Inch SATA SSD/HDD Enclosure | Viper.ph"
     },
     {
       "path": "/maya-mobile-check-deposit/",
@@ -1285,10 +1349,6 @@
       "title": "EU Eases 2035 Car Emissions Target | Viper.ph"
     },
     {
-      "path": "/sonos-era-100-review-powerful-sound-smart-features/",
-      "title": "Elevate Your Listening Experience: A Comprehensive Look at the Sonos Era 100 | Viper.ph"
-    },
-    {
       "path": "/nvidia-openshell-safe-ai-agent-infrastructure/",
       "title": "NVIDIA Builds Safety Into AI Agent Infrastructure | Viper.ph"
     },
@@ -1599,10 +1659,6 @@
     {
       "path": "/dict-probes-philippine-submarine-cable-disruption/",
       "title": "DICT Probes Philippine Submarine-Cable Disruption | Viper.ph"
-    },
-    {
-      "path": "/google-nest-audio-review-specs-sound-price/",
-      "title": "Comprehensive Review: Google Nest Audio Smart Speaker | Viper.ph"
     },
     {
       "path": "/ibm-bob-self-hosted-ai-coding-agent/",
@@ -1943,10 +1999,6 @@
     {
       "path": "/apple-watch-series-12-health-sensing-system/",
       "title": "Apple Watch Series 12 Adds Health Sensing | Viper.ph"
-    },
-    {
-      "path": "/amazon-echo-dot-5th-gen-review-sound-features/",
-      "title": "Review: Elevating Smart Living with the Amazon Echo Dot (5th Gen) | Viper.ph"
     },
     {
       "path": "/capcut-660-million-users-capcut-world-2026/",
