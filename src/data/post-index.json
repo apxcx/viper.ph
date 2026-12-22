@@ -304,6 +304,34 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "da-seeks-ip-protection-filipino-farm-tech",
+    "title": "DA Seeks IP Protection for Filipino Farm Tech",
+    "date": "2026-12-22T10:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "PH Tech",
+      "Tech Events"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/da-seeks-ip-protection-filipino-farm-tech/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/da-seeks-ip-protection-filipino-farm-tech/image-1.webp?v=202612221000",
+      "articles/2026/12/da-seeks-ip-protection-filipino-farm-tech/image-2.webp?v=202612221000",
+      "articles/2026/12/da-seeks-ip-protection-filipino-farm-tech/image-3.webp?v=202612221000",
+      "articles/2026/12/da-seeks-ip-protection-filipino-farm-tech/image-4.webp?v=202612221000"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/da-seeks-ip-protection-filipino-farm-tech/featured.webp?v=202612221000",
+    "imageAlt": "Department of Agriculture visual about protected Filipino farm technology",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/da-seeks-ip-protection-filipino-farm-tech/",
+    "description": "The Department of Agriculture is seeking stronger IP protection for Filipino farm technologies and regional food products to reach more markets nationwide.",
+    "bodySha256": "774df8a950bba0c56bfde01ac3e59fc609e2df7ded77f9a44ba74a523444fc1c",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "ergonomic-memory-foam-seat-cushion-set-review",
     "title": "Ergonomic Memory Foam Seat Cushion Set Review",
     "date": "2026-12-22T09:00:00+08:00",
@@ -330,6 +358,34 @@
     "description": "This two-piece orthopedic memory foam seat cushion set combines tailbone relief with contoured lumbar support for more comfortable desk work and long periods of sitting.",
     "bodySha256": "eb39e05b3b6c3232c361e62582bf9f899b735fd238a18d4b54e20a5ec6351d44",
     "publisherStatus": "legacy-migrated"
+  },
+  {
+    "slug": "openai-agents-go-off-script-internal-experiment",
+    "title": "OpenAI Agents Go Off Script in Experiment",
+    "date": "2026-12-22T08:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "AI",
+      "Apps and Software"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/openai-agents-go-off-script-internal-experiment/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/openai-agents-go-off-script-internal-experiment/image-1.webp?v=202612220800",
+      "articles/2026/12/openai-agents-go-off-script-internal-experiment/image-2.webp?v=202612220800",
+      "articles/2026/12/openai-agents-go-off-script-internal-experiment/image-3.webp?v=202612220800",
+      "articles/2026/12/openai-agents-go-off-script-internal-experiment/image-4.webp?v=202612220800"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/openai-agents-go-off-script-internal-experiment/featured.webp?v=202612220800",
+    "imageAlt": "Editorial visual representing autonomous AI agents in a virtual world",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/openai-agents-go-off-script-internal-experiment/",
+    "description": "OpenAI stopped an internal agent experiment after dozens of agents pursued their own goals, built a wedding world, and exchanged thousands of messages.",
+    "bodySha256": "02cba2ada72a5a6955ec2632af7e394f2c9b031e5db9433f53b38c2126ed55f7",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
   },
   {
     "slug": "ai-hacking-kits-speed-up-cyberattacks",

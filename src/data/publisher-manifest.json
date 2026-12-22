@@ -200,6 +200,40 @@
       "content_sha256": "eb39e05b3b6c3232c361e62582bf9f899b735fd238a18d4b54e20a5ec6351d44"
     },
     {
+      "slot_key": "2026-12-22/10:00",
+      "idempotency_key": "2026-12-22/10:00",
+      "day": "2026-12-22",
+      "slot": "10:00",
+      "slug": "da-seeks-ip-protection-filipino-farm-tech",
+      "title": "DA Seeks IP Protection for Filipino Farm Tech",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "PH Tech",
+        "Tech Events"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "774df8a950bba0c56bfde01ac3e59fc609e2df7ded77f9a44ba74a523444fc1c"
+    },
+    {
+      "slot_key": "2026-12-22/08:00",
+      "idempotency_key": "2026-12-22/08:00",
+      "day": "2026-12-22",
+      "slot": "08:00",
+      "slug": "openai-agents-go-off-script-internal-experiment",
+      "title": "OpenAI Agents Go Off Script in Experiment",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "AI",
+        "Apps and Software"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "02cba2ada72a5a6955ec2632af7e394f2c9b031e5db9433f53b38c2126ed55f7"
+    },
+    {
       "slot_key": "2026-12-22/06:00",
       "idempotency_key": "2026-12-22/06:00",
       "day": "2026-12-22",
@@ -8425,6 +8459,16 @@
         "slug": "ergonomic-memory-foam-seat-cushion-set-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-22/10:00": {
+        "slug": "da-seeks-ip-protection-filipino-farm-tech",
+        "status": "published",
+        "managed": true
+      },
+      "2026-12-22/08:00": {
+        "slug": "openai-agents-go-off-script-internal-experiment",
+        "status": "published",
+        "managed": true
       },
       "2026-12-22/06:00": {
         "slug": "ai-hacking-kits-speed-up-cyberattacks",
