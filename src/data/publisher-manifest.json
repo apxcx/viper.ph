@@ -184,6 +184,23 @@
       "content_sha256": "7bc73dbb8df88effb96a3a5de237f600067f321180fff90dcb7c1bd7adbd79fe"
     },
     {
+      "slot_key": "2026-12-23/10:00",
+      "idempotency_key": "2026-12-23/10:00",
+      "day": "2026-12-23",
+      "slot": "10:00",
+      "slug": "philippine-ev-incentive-rules",
+      "title": "DTI Signs Philippine EV Incentive Rules",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Electric Vehicles",
+        "PH Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "69984102e5c4b731d330d4391279d229f4a59b3e1be9af1801d0e2f4b8ee9333"
+    },
+    {
       "slot_key": "2026-12-23/08:00",
       "idempotency_key": "2026-12-23/08:00",
       "day": "2026-12-23",
@@ -8486,6 +8503,11 @@
         "slug": "streamline-your-workspace-deli-mg-3-tier-mesh-storage-rack-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-23/10:00": {
+        "slug": "philippine-ev-incentive-rules",
+        "status": "published",
+        "managed": true
       },
       "2026-12-23/08:00": {
         "slug": "philippines-ai-training-hubs",
