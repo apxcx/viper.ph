@@ -304,6 +304,34 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "openai-voyager-select-partners",
+    "title": "OpenAI Opens Voyager to Select Partners",
+    "date": "2026-12-23T06:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "AI",
+      "Apps and Software"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/openai-voyager-select-partners/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/openai-voyager-select-partners/image-1.webp?v=202612230600",
+      "articles/2026/12/openai-voyager-select-partners/image-2.webp?v=202612230600",
+      "articles/2026/12/openai-voyager-select-partners/image-3.webp?v=202612230600",
+      "articles/2026/12/openai-voyager-select-partners/image-4.webp?v=202612230600"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/openai-voyager-select-partners/featured.webp?v=202612230600",
+    "imageAlt": "OpenAI Voyager visual representing early access to advanced AI models",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/openai-voyager-select-partners/",
+    "description": "OpenAI’s Voyager program gives select partners access to advanced GPT-Ada models, offering early AI experiments to AMD, Shopify, and Epic Games today.",
+    "bodySha256": "f079e04e0b907168f7407fb9ff0da99231d8070ccb020fb2821d61e1fdad0962",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "da-seeks-ip-protection-filipino-farm-tech",
     "title": "DA Seeks IP Protection for Filipino Farm Tech",
     "date": "2026-12-22T10:00:00+08:00",

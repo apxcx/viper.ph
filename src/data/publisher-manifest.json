@@ -184,6 +184,23 @@
       "content_sha256": "7bc73dbb8df88effb96a3a5de237f600067f321180fff90dcb7c1bd7adbd79fe"
     },
     {
+      "slot_key": "2026-12-23/06:00",
+      "idempotency_key": "2026-12-23/06:00",
+      "day": "2026-12-23",
+      "slot": "06:00",
+      "slug": "openai-voyager-select-partners",
+      "title": "OpenAI Opens Voyager to Select Partners",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "AI",
+        "Apps and Software"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "f079e04e0b907168f7407fb9ff0da99231d8070ccb020fb2821d61e1fdad0962"
+    },
+    {
       "slot_key": "legacy/2026-12-22/ergonomic-memory-foam-seat-cushion-set-review",
       "idempotency_key": "legacy/2026-12-22/ergonomic-memory-foam-seat-cushion-set-review",
       "day": "2026-12-22",
@@ -8452,6 +8469,11 @@
         "slug": "streamline-your-workspace-deli-mg-3-tier-mesh-storage-rack-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-23/06:00": {
+        "slug": "openai-voyager-select-partners",
+        "status": "published",
+        "managed": true
       }
     },
     "2026-12-22": {
