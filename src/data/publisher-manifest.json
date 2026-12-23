@@ -184,6 +184,23 @@
       "content_sha256": "7bc73dbb8df88effb96a3a5de237f600067f321180fff90dcb7c1bd7adbd79fe"
     },
     {
+      "slot_key": "2026-12-23/08:00",
+      "idempotency_key": "2026-12-23/08:00",
+      "day": "2026-12-23",
+      "slot": "08:00",
+      "slug": "philippines-ai-training-hubs",
+      "title": "Philippines Plans 11 More AI Training Hubs",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "PH Tech",
+        "AI"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "574ea8c45d1cfdfef85a4c2c9a683f04b9622e13f024a317c452ec33cb78ba80"
+    },
+    {
       "slot_key": "2026-12-23/06:00",
       "idempotency_key": "2026-12-23/06:00",
       "day": "2026-12-23",
@@ -8469,6 +8486,11 @@
         "slug": "streamline-your-workspace-deli-mg-3-tier-mesh-storage-rack-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-23/08:00": {
+        "slug": "philippines-ai-training-hubs",
+        "status": "published",
+        "managed": true
       },
       "2026-12-23/06:00": {
         "slug": "openai-voyager-select-partners",

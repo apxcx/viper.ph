@@ -304,6 +304,34 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "philippines-ai-training-hubs",
+    "title": "Philippines Plans 11 More AI Training Hubs",
+    "date": "2026-12-23T08:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "PH Tech",
+      "AI"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/philippines-ai-training-hubs/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/philippines-ai-training-hubs/image-1.webp?v=202612230800",
+      "articles/2026/12/philippines-ai-training-hubs/image-2.webp?v=202612230800",
+      "articles/2026/12/philippines-ai-training-hubs/image-3.webp?v=202612230800",
+      "articles/2026/12/philippines-ai-training-hubs/image-4.webp?v=202612230800"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/philippines-ai-training-hubs/featured.webp?v=202612230800",
+    "imageAlt": "Filipino professionals learning AI skills in a modern training facility",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/philippines-ai-training-hubs/",
+    "description": "ADVANCED AI Academy plans 11 more Philippine training facilities after its Manila center became the first BOI-registered AI learning hub nationwide.",
+    "bodySha256": "574ea8c45d1cfdfef85a4c2c9a683f04b9622e13f024a317c452ec33cb78ba80",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "openai-voyager-select-partners",
     "title": "OpenAI Opens Voyager to Select Partners",
     "date": "2026-12-23T06:00:00+08:00",
