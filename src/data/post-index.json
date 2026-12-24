@@ -276,6 +276,34 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "wiz-ai-taglish-voice-ai-philippines",
+    "title": "WIZ.AI Brings Taglish Voice AI to PH Firms",
+    "date": "2026-12-24T08:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "AI",
+      "PH Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/wiz-ai-taglish-voice-ai-philippines/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/wiz-ai-taglish-voice-ai-philippines/image-1.webp?v=202612240800",
+      "articles/2026/12/wiz-ai-taglish-voice-ai-philippines/image-2.webp?v=202612240800",
+      "articles/2026/12/wiz-ai-taglish-voice-ai-philippines/image-3.webp?v=202612240800",
+      "articles/2026/12/wiz-ai-taglish-voice-ai-philippines/image-4.webp?v=202612240800"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/wiz-ai-taglish-voice-ai-philippines/featured.webp?v=202612240800",
+    "imageAlt": "Filipino customer-service agent using voice AI in a modern contact center",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/wiz-ai-taglish-voice-ai-philippines/",
+    "description": "WIZ.AI’s Unison Manila voice model supports Filipino, Taglish, and English while helping regulated firms keep customer call data in the Philippines.",
+    "bodySha256": "0e0cfecd111d66e15c9c649b9cd0692e9e4de422fe3450582294b9bdb6260427",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "managers-ai-workplace-employee-trust",
     "title": "Managers Turn to AI, Employees Push Back",
     "date": "2026-12-24T06:00:00+08:00",

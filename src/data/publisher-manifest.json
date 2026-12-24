@@ -168,6 +168,23 @@
       "content_sha256": "dc603ecc279c8a7e4f7e8b91c3d2724e3cbf26db899da7a15468d3a857eb7969"
     },
     {
+      "slot_key": "2026-12-24/08:00",
+      "idempotency_key": "2026-12-24/08:00",
+      "day": "2026-12-24",
+      "slot": "08:00",
+      "slug": "wiz-ai-taglish-voice-ai-philippines",
+      "title": "WIZ.AI Brings Taglish Voice AI to PH Firms",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "AI",
+        "PH Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "0e0cfecd111d66e15c9c649b9cd0692e9e4de422fe3450582294b9bdb6260427"
+    },
+    {
       "slot_key": "2026-12-24/06:00",
       "idempotency_key": "2026-12-24/06:00",
       "day": "2026-12-24",
@@ -8512,6 +8529,11 @@
         "slug": "level-up-your-wfh-setup-bilbil-63-inch-l-shape-standing-desk-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-24/08:00": {
+        "slug": "wiz-ai-taglish-voice-ai-philippines",
+        "status": "published",
+        "managed": true
       },
       "2026-12-24/06:00": {
         "slug": "managers-ai-workplace-employee-trust",
