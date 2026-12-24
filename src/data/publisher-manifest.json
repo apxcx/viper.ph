@@ -168,6 +168,22 @@
       "content_sha256": "dc603ecc279c8a7e4f7e8b91c3d2724e3cbf26db899da7a15468d3a857eb7969"
     },
     {
+      "slot_key": "2026-12-24/06:00",
+      "idempotency_key": "2026-12-24/06:00",
+      "day": "2026-12-24",
+      "slot": "06:00",
+      "slug": "managers-ai-workplace-employee-trust",
+      "title": "Managers Turn to AI, Employees Push Back",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "AI"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "fca6139aad9637c92db5ad7d91c51a4a7d226fb10331df39907ecd2625b64b48"
+    },
+    {
       "slot_key": "legacy/2026-12-23/streamline-your-workspace-deli-mg-3-tier-mesh-storage-rack-review",
       "idempotency_key": "legacy/2026-12-23/streamline-your-workspace-deli-mg-3-tier-mesh-storage-rack-review",
       "day": "2026-12-23",
@@ -8496,6 +8512,11 @@
         "slug": "level-up-your-wfh-setup-bilbil-63-inch-l-shape-standing-desk-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-24/06:00": {
+        "slug": "managers-ai-workplace-employee-trust",
+        "status": "published",
+        "managed": true
       }
     },
     "2026-12-23": {

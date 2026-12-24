@@ -276,6 +276,33 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "managers-ai-workplace-employee-trust",
+    "title": "Managers Turn to AI, Employees Push Back",
+    "date": "2026-12-24T06:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "AI"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/managers-ai-workplace-employee-trust/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/managers-ai-workplace-employee-trust/image-1.webp?v=202612240600",
+      "articles/2026/12/managers-ai-workplace-employee-trust/image-2.webp?v=202612240600",
+      "articles/2026/12/managers-ai-workplace-employee-trust/image-3.webp?v=202612240600",
+      "articles/2026/12/managers-ai-workplace-employee-trust/image-4.webp?v=202612240600"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/managers-ai-workplace-employee-trust/featured.webp?v=202612240600",
+    "imageAlt": "Filipino manager reviewing an AI-assisted workplace message in a modern office",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/managers-ai-workplace-employee-trust/",
+    "description": "Managers are using AI to write messages, track work, and present updates, but employees say automated communication can feel impersonal and disrespectful.",
+    "bodySha256": "fca6139aad9637c92db5ad7d91c51a4a7d226fb10331df39907ecd2625b64b48",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "philippine-ev-incentive-rules",
     "title": "DTI Signs Philippine EV Incentive Rules",
     "date": "2026-12-23T10:00:00+08:00",
