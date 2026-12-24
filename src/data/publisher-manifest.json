@@ -152,6 +152,22 @@
       "content_sha256": "5fb1e3c91d144d00f3c93e036c99582c52339e731b31d7fc9764e582d8505455"
     },
     {
+      "slot_key": "2026-12-25/10:00",
+      "idempotency_key": "2026-12-25/10:00",
+      "day": "2026-12-25",
+      "slot": "10:00",
+      "slug": "ai-cyberattacks-incident-response-capacity",
+      "title": "AI Cyberattacks Overwhelm Incident Response Teams",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "International Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "494d29fcecb7db4450e1ede11d617c2f7b8299ad32155393f46e03470a786db3"
+    },
+    {
       "slot_key": "2026-12-25/08:00",
       "idempotency_key": "2026-12-25/08:00",
       "day": "2026-12-25",
@@ -8571,6 +8587,11 @@
         "slug": "rapoo-ev250-silent-wireless-ergonomic-mouse-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-25/10:00": {
+        "slug": "ai-cyberattacks-incident-response-capacity",
+        "status": "published",
+        "managed": true
       },
       "2026-12-25/08:00": {
         "slug": "3d-printing-philippines-filipino-creators",
