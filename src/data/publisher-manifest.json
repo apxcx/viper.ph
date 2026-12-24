@@ -152,6 +152,22 @@
       "content_sha256": "5fb1e3c91d144d00f3c93e036c99582c52339e731b31d7fc9764e582d8505455"
     },
     {
+      "slot_key": "2026-12-25/06:00",
+      "idempotency_key": "2026-12-25/06:00",
+      "day": "2026-12-25",
+      "slot": "06:00",
+      "slug": "philippine-banks-holiday-cybersecurity-strain",
+      "title": "Philippine Banks Face Holiday Cybersecurity Strain",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Fintech and Banking Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "ff1013eec20be3f90f242b5fc008d1caa6ee359241b88d0fd73b396118eaa497"
+    },
+    {
       "slot_key": "legacy/2026-12-24/level-up-your-wfh-setup-bilbil-63-inch-l-shape-standing-desk-review",
       "idempotency_key": "legacy/2026-12-24/level-up-your-wfh-setup-bilbil-63-inch-l-shape-standing-desk-review",
       "day": "2026-12-24",
@@ -8539,6 +8555,11 @@
         "slug": "rapoo-ev250-silent-wireless-ergonomic-mouse-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-25/06:00": {
+        "slug": "philippine-banks-holiday-cybersecurity-strain",
+        "status": "published",
+        "managed": true
       }
     },
     "2026-12-24": {

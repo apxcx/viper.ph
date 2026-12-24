@@ -248,6 +248,32 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "philippine-banks-holiday-cybersecurity-strain",
+    "title": "Philippine Banks Face Holiday Cybersecurity Strain",
+    "date": "2026-12-25T06:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "Fintech and Banking Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/philippine-banks-holiday-cybersecurity-strain/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/philippine-banks-holiday-cybersecurity-strain/image-1.webp?v=202612250600",
+      "articles/2026/12/philippine-banks-holiday-cybersecurity-strain/image-2.webp?v=202612250600",
+      "articles/2026/12/philippine-banks-holiday-cybersecurity-strain/image-3.webp?v=202612250600"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/philippine-banks-holiday-cybersecurity-strain/featured.webp?v=202612250600",
+    "imageAlt": "Filipino shopper using a mobile banking app during the holiday season",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/philippine-banks-holiday-cybersecurity-strain/",
+    "description": "Holiday payment traffic and AI-assisted cyberattacks are testing Philippine banks, prompting stronger capacity planning, consumer caution, and alerts.",
+    "bodySha256": "ff1013eec20be3f90f242b5fc008d1caa6ee359241b88d0fd73b396118eaa497",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "samsung-exynos-2700-2nm-memory",
     "title": "Samsung Exynos 2700 Adds 2nm and Side-by-Side Memory",
     "date": "2026-12-24T10:00:00+08:00",
