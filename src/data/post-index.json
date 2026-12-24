@@ -248,6 +248,34 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "samsung-exynos-2700-2nm-memory",
+    "title": "Samsung Exynos 2700 Adds 2nm and Side-by-Side Memory",
+    "date": "2026-12-24T10:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "Gadgets",
+      "International Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/samsung-exynos-2700-2nm-memory/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/samsung-exynos-2700-2nm-memory/image-1.webp?v=202612241000",
+      "articles/2026/12/samsung-exynos-2700-2nm-memory/image-2.webp?v=202612241000",
+      "articles/2026/12/samsung-exynos-2700-2nm-memory/image-3.webp?v=202612241000",
+      "articles/2026/12/samsung-exynos-2700-2nm-memory/image-4.webp?v=202612241000"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/samsung-exynos-2700-2nm-memory/featured.webp?v=202612241000",
+    "imageAlt": "Generic advanced smartphone processor package representing Samsung Exynos 2700",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/samsung-exynos-2700-2nm-memory/",
+    "description": "Samsung’s Exynos 2700 uses a second-generation 2nm process, a 10-core CPU, and side-by-side memory packaging for future Galaxy smartphones in 2027.",
+    "bodySha256": "6b36216595801b9d4fce8a750edaaa862dc41a81ee8ba42b8cb02ee9d7db0b55",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "level-up-your-wfh-setup-bilbil-63-inch-l-shape-standing-desk-review",
     "title": "Level Up Your WFH Setup: BilBil 63-inch L-Shape Electric Standing Desk Review!",
     "date": "2026-12-24T09:00:00+08:00",
