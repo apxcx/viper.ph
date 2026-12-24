@@ -262,8 +262,7 @@
     "imageKeys": [
       "articles/2026/12/samsung-exynos-2700-2nm-memory/image-1.webp?v=202612240850",
       "articles/2026/12/samsung-exynos-2700-2nm-memory/image-2.webp?v=202612240850",
-      "articles/2026/12/samsung-exynos-2700-2nm-memory/image-3.webp?v=202612240850",
-      "articles/2026/12/samsung-exynos-2700-2nm-memory/image-4.webp?v=202612241000"
+      "articles/2026/12/samsung-exynos-2700-2nm-memory/image-3.webp?v=202612240850"
     ],
     "image": "https://viper.ph/api/media/articles/2026/12/samsung-exynos-2700-2nm-memory/featured.webp?v=202612240850",
     "imageAlt": "Samsung Exynos 2700 chip on a glowing circuit board",
@@ -271,7 +270,7 @@
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/samsung-exynos-2700-2nm-memory/",
     "description": "Samsung’s Exynos 2700 uses a second-generation 2nm process, a 10-core CPU, and side-by-side memory packaging for future Galaxy smartphones in 2027.",
-    "bodySha256": "e4649c32fc9787823ab0283301fb6057a4d13ddcdc759b30d14ee6a269246cf4",
+    "bodySha256": "b60d4b48d61078f78ab1c9634d2e09ed8f1f41b2787c62a1cb17ed3724fa5f7e",
     "publisherStatus": "published",
     "publicationSlot": "10:00"
   },
@@ -318,8 +317,7 @@
     "imageKeys": [
       "articles/2026/12/wiz-ai-taglish-voice-ai-philippines/image-1.webp?v=202612240848",
       "articles/2026/12/wiz-ai-taglish-voice-ai-philippines/image-2.webp?v=202612240848",
-      "articles/2026/12/wiz-ai-taglish-voice-ai-philippines/image-3.webp?v=202612240848",
-      "articles/2026/12/wiz-ai-taglish-voice-ai-philippines/image-4.webp?v=202612240800"
+      "articles/2026/12/wiz-ai-taglish-voice-ai-philippines/image-3.webp?v=202612240848"
     ],
     "image": "https://viper.ph/api/media/articles/2026/12/wiz-ai-taglish-voice-ai-philippines/featured.webp?v=202612240848",
     "imageAlt": "WIZ.AI office sign in Singapore",
@@ -327,7 +325,7 @@
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/wiz-ai-taglish-voice-ai-philippines/",
     "description": "WIZ.AI’s Unison Manila voice model supports Filipino, Taglish, and English while helping regulated firms keep customer call data in the Philippines.",
-    "bodySha256": "fd7aeb70a498cad4dcf7eb930cc00a0e6b7ba6be75f1e3e3fcf963a7f09424ac",
+    "bodySha256": "d724a5c4a897439c110df6956adc87fb50bca4921801553b33ce1e32036cafe1",
     "publisherStatus": "published",
     "publicationSlot": "08:00"
   },
@@ -345,8 +343,7 @@
     "imageKeys": [
       "articles/2026/12/managers-ai-workplace-employee-trust/image-1.webp?v=202612240834",
       "articles/2026/12/managers-ai-workplace-employee-trust/image-2.webp?v=202612240834",
-      "articles/2026/12/managers-ai-workplace-employee-trust/image-3.webp?v=202612240834",
-      "articles/2026/12/managers-ai-workplace-employee-trust/image-4.webp?v=202612240600"
+      "articles/2026/12/managers-ai-workplace-employee-trust/image-3.webp?v=202612240834"
     ],
     "image": "https://viper.ph/api/media/articles/2026/12/managers-ai-workplace-employee-trust/featured.webp?v=202612240834",
     "imageAlt": "Managers meeting with a humanoid AI assistant in a modern office",
@@ -354,7 +351,7 @@
     "imageHeight": 720,
     "sourceUrl": "https://viper.ph/managers-ai-workplace-employee-trust/",
     "description": "Managers are using AI to write messages, track work, and present updates, but employees say automated communication can feel impersonal and disrespectful.",
-    "bodySha256": "ed3f76e6f09946de33df01482ce2b7c9d95f925757d37b6d5431c1a201c010d8",
+    "bodySha256": "34d4c1b22029bf94a0b72a5fab862bebf3ae97658b87ebee59e599bbc5b632b3",
     "publisherStatus": "published",
     "publicationSlot": "06:00"
   },

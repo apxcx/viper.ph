@@ -49,14 +49,6 @@ images:
     rights_cleared: true
     width: 1280
     height: 720
-  - url: "https://viper.ph/api/media/articles/2026/12/wiz-ai-taglish-voice-ai-philippines/image-4.webp?v=202612240800"
-    alt: "Filipino BPO workers collaborating around a customer-service dashboard"
-    source_url: "https://viper.ph/wiz-ai-taglish-voice-ai-philippines/"
-    credit: "Viper.ph original editorial visual"
-    license: "Original AI-generated editorial visual created for Viper.ph"
-    rights_cleared: true
-    width: 1280
-    height: 720
 ---
 
 WIZ.AI has launched Unison Manila, a real-time voice model designed to handle Filipino, Taglish, and English conversations. The company said the system is launching first in the Philippines for regulated industries such as banking, insurance, telecommunications, and government. Unison can run on a company’s servers or in a local data center, allowing organizations to keep call data and recordings in-country. The launch comes as local firms look for customer-service automation that can meet language, privacy, and response-time needs without sending every conversation to an overseas system.
@@ -72,5 +64,3 @@ The data-residency promise is central to the pitch. Banks, insurers, telcos, and
 ![WIZ.AI and Security Bank executives during an AI partnership event](https://viper.ph/api/media/articles/2026/12/wiz-ai-taglish-voice-ai-philippines/image-3.webp?v=202612240848)
 
 The Philippine BPO sector could become an important testing ground as voice AI moves from simple scripted menus to more flexible conversations. The technology may help agents summarize calls, resolve routine questions, or support high-volume periods, but deployment will depend on accuracy and escalation. A model that understands Taglish still needs to recognize when a request involves fraud, health, identity, or a distressed customer. For local companies, the practical decision will be whether the system improves service while keeping sensitive conversations protected and giving human agents the final say.
-
-![Filipino BPO workers collaborating around a customer-service dashboard](https://viper.ph/api/media/articles/2026/12/wiz-ai-taglish-voice-ai-philippines/image-4.webp?v=202612240800)

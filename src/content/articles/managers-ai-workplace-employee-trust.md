@@ -48,14 +48,6 @@ images:
     rights_cleared: true
     width: 1280
     height: 720
-  - url: "https://viper.ph/api/media/articles/2026/12/managers-ai-workplace-employee-trust/image-4.webp?v=202612240600"
-    alt: "Filipino colleagues collaborating around a laptop with subtle AI cues"
-    source_url: "https://viper.ph/managers-ai-workplace-employee-trust/"
-    credit: "Viper.ph original editorial visual"
-    license: "Original AI-generated editorial visual created for Viper.ph"
-    rights_cleared: true
-    width: 1280
-    height: 720
 ---
 
 Managers are increasingly using artificial intelligence to communicate with employees, from drafting routine emails to creating feedback and AI-powered avatars. The trend is changing a part of office work that depends on tone, context, and personal judgment. An ABS-CBN News report by Agence France-Presse said 55 percent of managers in France use generative AI at least once a week for reports, data analysis, or messages to colleagues. The report also described executives using AI agents to track company progress and a chief executive using an avatar for an earnings presentation.
@@ -71,5 +63,3 @@ Researchers cited by the report said the pressure is especially visible in middl
 ![Managers discussing work with a humanoid AI assistant](https://viper.ph/api/media/articles/2026/12/managers-ai-workplace-employee-trust/image-3.webp?v=202612240834)
 
 Philippine companies adopting workplace AI will face the same question: where should automation stop? Public tools can help managers summarize information, organize tasks, and prepare a first draft, but employees still need clear accountability and a chance to speak with a person. Companies can set rules for disclosure, review AI-written messages before sending them, and reserve sensitive feedback for direct conversations. They should also avoid creating separate expectations for workers who use AI and those who do not. The useful test is not whether a message saves time, but whether it helps a team understand what happens next.
-
-![Filipino colleagues collaborating around a laptop with subtle AI cues](https://viper.ph/api/media/articles/2026/12/managers-ai-workplace-employee-trust/image-4.webp?v=202612240600)
