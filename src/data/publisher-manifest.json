@@ -136,6 +136,22 @@
       "content_sha256": "3301aa9d84134ae343370227208d514dab2fc71d7075178a59df243badf2cc0d"
     },
     {
+      "slot_key": "2026-12-26/06:00",
+      "idempotency_key": "2026-12-26/06:00",
+      "day": "2026-12-26",
+      "slot": "06:00",
+      "slug": "filipino-games-bring-street-play-to-screens",
+      "title": "Filipino Games Bring Street Play to Screens",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "PH Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "aba9e3cdb2981ccbf11669677eec19feb4ef9d2918e1bd7e133a1bcb05b29cab"
+    },
+    {
       "slot_key": "legacy/2026-12-25/rapoo-ev250-silent-wireless-ergonomic-mouse-review",
       "idempotency_key": "legacy/2026-12-25/rapoo-ev250-silent-wireless-ergonomic-mouse-review",
       "day": "2026-12-25",
@@ -8580,6 +8596,11 @@
         "slug": "orico-2-5-inch-sata-ssd-hdd-enclosure-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-26/06:00": {
+        "slug": "filipino-games-bring-street-play-to-screens",
+        "status": "published",
+        "managed": true
       }
     },
     "2026-12-25": {
