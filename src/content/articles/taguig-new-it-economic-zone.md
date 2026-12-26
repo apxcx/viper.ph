@@ -13,8 +13,8 @@ canonical_url: "https://viper.ph/taguig-new-it-economic-zone/"
 featured_image_key: "articles/2026/12/taguig-new-it-economic-zone/featured.webp"
 featured_image_url: "https://viper.ph/api/media/articles/2026/12/taguig-new-it-economic-zone/featured.webp?v=202612261000"
 featured_image_alt: "Savya Financial Center in Taguig represented as a new technology business hub"
-featured_image_license: "Editorial image pending upload; text-first publication"
-featured_image_credit: "Viper.ph editorial image pending"
+featured_image_license: "User-supplied image; authorized reuse"
+featured_image_credit: "User-supplied image"
 featured_image_source_url: "https://viper.ph/taguig-new-it-economic-zone/"
 featured_image_rights_cleared: true
 featured_image_width: 1280
@@ -27,24 +27,24 @@ images:
   - url: "https://viper.ph/api/media/articles/2026/12/taguig-new-it-economic-zone/image-1.webp?v=202612261000"
     alt: "Office and commercial development in Arca South, Taguig"
     source_url: "https://viper.ph/taguig-new-it-economic-zone/"
-    credit: "Viper.ph editorial image pending"
-    license: "Editorial image pending upload; text-first publication"
+    credit: "User-supplied image"
+    license: "User-supplied image; authorized reuse"
     rights_cleared: true
     width: 1280
     height: 720
   - url: "https://viper.ph/api/media/articles/2026/12/taguig-new-it-economic-zone/image-2.webp?v=202612261000"
     alt: "Technology and business services office concept for a Philippine economic zone"
     source_url: "https://viper.ph/taguig-new-it-economic-zone/"
-    credit: "Viper.ph editorial image pending"
-    license: "Editorial image pending upload; text-first publication"
+    credit: "User-supplied image"
+    license: "User-supplied image; authorized reuse"
     rights_cleared: true
     width: 1280
     height: 720
   - url: "https://viper.ph/api/media/articles/2026/12/taguig-new-it-economic-zone/image-3.webp?v=202612261000"
     alt: "Software and data-processing teams represented in a modern Taguig office hub"
     source_url: "https://viper.ph/taguig-new-it-economic-zone/"
-    credit: "Viper.ph editorial image pending"
-    license: "Editorial image pending upload; text-first publication"
+    credit: "User-supplied image"
+    license: "User-supplied image; authorized reuse"
     rights_cleared: true
     width: 1280
     height: 720
