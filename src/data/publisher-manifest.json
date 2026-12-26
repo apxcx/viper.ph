@@ -136,6 +136,22 @@
       "content_sha256": "3301aa9d84134ae343370227208d514dab2fc71d7075178a59df243badf2cc0d"
     },
     {
+      "slot_key": "2026-12-26/08:00",
+      "idempotency_key": "2026-12-26/08:00",
+      "day": "2026-12-26",
+      "slot": "08:00",
+      "slug": "caap-explores-airport-waste-to-fuel-tech",
+      "title": "CAAP Explores Airport Waste-to-Fuel Tech",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "PH Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "751f03dbeb8434a67135985e055711d814badd4c1c70e1e3d92fdaff7c5c5048"
+    },
+    {
       "slot_key": "2026-12-26/06:00",
       "idempotency_key": "2026-12-26/06:00",
       "day": "2026-12-26",
@@ -8596,6 +8612,11 @@
         "slug": "orico-2-5-inch-sata-ssd-hdd-enclosure-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-26/08:00": {
+        "slug": "caap-explores-airport-waste-to-fuel-tech",
+        "status": "published",
+        "managed": true
       },
       "2026-12-26/06:00": {
         "slug": "filipino-games-bring-street-play-to-screens",

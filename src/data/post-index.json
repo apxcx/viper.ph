@@ -220,6 +220,32 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "caap-explores-airport-waste-to-fuel-tech",
+    "title": "CAAP Explores Airport Waste-to-Fuel Tech",
+    "date": "2026-12-26T08:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "PH Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/caap-explores-airport-waste-to-fuel-tech/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/caap-explores-airport-waste-to-fuel-tech/image-1.webp?v=202612260800",
+      "articles/2026/12/caap-explores-airport-waste-to-fuel-tech/image-2.webp?v=202612260800",
+      "articles/2026/12/caap-explores-airport-waste-to-fuel-tech/image-3.webp?v=202612260800"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/caap-explores-airport-waste-to-fuel-tech/featured.webp?v=202612260800",
+    "imageAlt": "Airport food-service waste collection linked to a potential sustainable fuel supply chain",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/caap-explores-airport-waste-to-fuel-tech/",
+    "description": "CAAP and YoungRay will study AI-assisted used-cooking-oil collection at Philippine airports as a possible feedstock route for sustainable aviation fuel.",
+    "bodySha256": "751f03dbeb8434a67135985e055711d814badd4c1c70e1e3d92fdaff7c5c5048",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "filipino-games-bring-street-play-to-screens",
     "title": "Filipino Games Bring Street Play to Screens",
     "date": "2026-12-26T06:00:00+08:00",
