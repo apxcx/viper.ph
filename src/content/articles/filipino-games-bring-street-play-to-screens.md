@@ -12,9 +12,9 @@ seo_description: "General Santos studio NinetySix is turning Filipino street gam
 canonical_url: "https://viper.ph/filipino-games-bring-street-play-to-screens/"
 featured_image_key: "articles/2026/12/filipino-games-bring-street-play-to-screens/featured.webp"
 featured_image_url: "https://viper.ph/api/media/articles/2026/12/filipino-games-bring-street-play-to-screens/featured.webp?v=202612260600"
-featured_image_alt: "Filipino indie game developers testing a locally inspired multiplayer game"
-featured_image_license: "Editorial image pending upload; text-first publication"
-featured_image_credit: "Viper.ph editorial image pending"
+featured_image_alt: "Filipino game developers testing a locally inspired multiplayer game"
+featured_image_license: "User-supplied image; authorized reuse"
+featured_image_credit: "User-supplied image"
 featured_image_source_url: "https://viper.ph/filipino-games-bring-street-play-to-screens/"
 featured_image_rights_cleared: true
 featured_image_width: 1280
@@ -27,24 +27,24 @@ images:
   - url: "https://viper.ph/api/media/articles/2026/12/filipino-games-bring-street-play-to-screens/image-1.webp?v=202612260600"
     alt: "Game developers from General Santos collaborating on a multiplayer project"
     source_url: "https://viper.ph/filipino-games-bring-street-play-to-screens/"
-    credit: "Viper.ph editorial image pending"
-    license: "Editorial image pending upload; text-first publication"
+    credit: "User-supplied image"
+    license: "User-supplied image; authorized reuse"
     rights_cleared: true
     width: 1280
     height: 720
   - url: "https://viper.ph/api/media/articles/2026/12/filipino-games-bring-street-play-to-screens/image-2.webp?v=202612260600"
     alt: "Filipino street-game ideas adapted for a digital multiplayer experience"
     source_url: "https://viper.ph/filipino-games-bring-street-play-to-screens/"
-    credit: "Viper.ph editorial image pending"
-    license: "Editorial image pending upload; text-first publication"
+    credit: "User-supplied image"
+    license: "User-supplied image; authorized reuse"
     rights_cleared: true
     width: 1280
     height: 720
   - url: "https://viper.ph/api/media/articles/2026/12/filipino-games-bring-street-play-to-screens/image-3.webp?v=202612260600"
     alt: "Regional Filipino game studio preparing titles for PC players"
     source_url: "https://viper.ph/filipino-games-bring-street-play-to-screens/"
-    credit: "Viper.ph editorial image pending"
-    license: "Editorial image pending upload; text-first publication"
+    credit: "User-supplied image"
+    license: "User-supplied image; authorized reuse"
     rights_cleared: true
     width: 1280
     height: 720
