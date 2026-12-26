@@ -193,6 +193,33 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "get-philippines-2027-ipo-electric-transport",
+    "title": "GET Philippines Plans 2027 IPO for E-Transport",
+    "date": "2026-12-27T08:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "Electric Vehicles"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/get-philippines-2027-ipo-electric-transport/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/get-philippines-2027-ipo-electric-transport/image-1.webp?v=202612270800",
+      "articles/2026/12/get-philippines-2027-ipo-electric-transport/image-2.webp?v=202612270800",
+      "articles/2026/12/get-philippines-2027-ipo-electric-transport/image-3.webp?v=202612270800",
+      "articles/2026/12/get-philippines-2027-ipo-electric-transport/image-4.webp?v=202612270800"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/get-philippines-2027-ipo-electric-transport/featured.webp?v=202612270800",
+    "imageAlt": "Generic electric bus moving through a Philippine city corridor",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/get-philippines-2027-ipo-electric-transport/",
+    "description": "GET Philippines is preparing for a 2027 IPO while expanding electric buses, charging, fleet software, and financing for public transport operators.",
+    "bodySha256": "fd04b1d48678b30cd525763a6e3e0c8fcafb68803e2da3cd631b44643f2717a0",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "ph-sovereign-satellite-remote-connectivity",
     "title": "PH Plans Sovereign Satellite for Remote Connectivity",
     "date": "2026-12-27T06:00:00+08:00",

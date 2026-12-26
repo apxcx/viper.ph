@@ -120,6 +120,22 @@
       "content_sha256": "8fb3e7535220de748cc0627dd743e64659d3db124948e993f8ddb474eb13088a"
     },
     {
+      "slot_key": "2026-12-27/08:00",
+      "idempotency_key": "2026-12-27/08:00",
+      "day": "2026-12-27",
+      "slot": "08:00",
+      "slug": "get-philippines-2027-ipo-electric-transport",
+      "title": "GET Philippines Plans 2027 IPO for E-Transport",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Electric Vehicles"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "fd04b1d48678b30cd525763a6e3e0c8fcafb68803e2da3cd631b44643f2717a0"
+    },
+    {
       "slot_key": "2026-12-27/06:00",
       "idempotency_key": "2026-12-27/06:00",
       "day": "2026-12-27",
@@ -8637,6 +8653,11 @@
         "slug": "best-multi-device-charging-stations-home-work-desk-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-27/08:00": {
+        "slug": "get-philippines-2027-ipo-electric-transport",
+        "status": "published",
+        "managed": true
       },
       "2026-12-27/06:00": {
         "slug": "ph-sovereign-satellite-remote-connectivity",
