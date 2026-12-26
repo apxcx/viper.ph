@@ -120,6 +120,22 @@
       "content_sha256": "8fb3e7535220de748cc0627dd743e64659d3db124948e993f8ddb474eb13088a"
     },
     {
+      "slot_key": "2026-12-27/10:00",
+      "idempotency_key": "2026-12-27/10:00",
+      "day": "2026-12-27",
+      "slot": "10:00",
+      "slug": "anime-director-warns-against-ai-fan-animation",
+      "title": "Anime Director Warns Against AI Fan Animation",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "AI"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "8388c6003d06bf5da4597c0fc1ce3d612f315c6657962ec8c84e2378125e9343"
+    },
+    {
       "slot_key": "2026-12-27/08:00",
       "idempotency_key": "2026-12-27/08:00",
       "day": "2026-12-27",
@@ -8653,6 +8669,11 @@
         "slug": "best-multi-device-charging-stations-home-work-desk-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-27/10:00": {
+        "slug": "anime-director-warns-against-ai-fan-animation",
+        "status": "published",
+        "managed": true
       },
       "2026-12-27/08:00": {
         "slug": "get-philippines-2027-ipo-electric-transport",
