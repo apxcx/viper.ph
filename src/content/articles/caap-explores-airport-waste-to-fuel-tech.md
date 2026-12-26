@@ -13,8 +13,8 @@ canonical_url: "https://viper.ph/caap-explores-airport-waste-to-fuel-tech/"
 featured_image_key: "articles/2026/12/caap-explores-airport-waste-to-fuel-tech/featured.webp"
 featured_image_url: "https://viper.ph/api/media/articles/2026/12/caap-explores-airport-waste-to-fuel-tech/featured.webp?v=202612260800"
 featured_image_alt: "Airport food-service waste collection linked to a potential sustainable fuel supply chain"
-featured_image_license: "Editorial image pending upload; text-first publication"
-featured_image_credit: "Viper.ph editorial image pending"
+featured_image_license: "User-supplied image; authorized reuse"
+featured_image_credit: "User-supplied image"
 featured_image_source_url: "https://viper.ph/caap-explores-airport-waste-to-fuel-tech/"
 featured_image_rights_cleared: true
 featured_image_width: 1280
@@ -27,24 +27,24 @@ images:
   - url: "https://viper.ph/api/media/articles/2026/12/caap-explores-airport-waste-to-fuel-tech/image-1.webp?v=202612260800"
     alt: "Used cooking oil containers collected from an airport food-service area"
     source_url: "https://viper.ph/caap-explores-airport-waste-to-fuel-tech/"
-    credit: "Viper.ph editorial image pending"
-    license: "Editorial image pending upload; text-first publication"
+    credit: "User-supplied image"
+    license: "User-supplied image; authorized reuse"
     rights_cleared: true
     width: 1280
     height: 720
   - url: "https://viper.ph/api/media/articles/2026/12/caap-explores-airport-waste-to-fuel-tech/image-2.webp?v=202612260800"
     alt: "Digital tracking system for airport waste and fuel feedstock collection"
     source_url: "https://viper.ph/caap-explores-airport-waste-to-fuel-tech/"
-    credit: "Viper.ph editorial image pending"
-    license: "Editorial image pending upload; text-first publication"
+    credit: "User-supplied image"
+    license: "User-supplied image; authorized reuse"
     rights_cleared: true
     width: 1280
     height: 720
   - url: "https://viper.ph/api/media/articles/2026/12/caap-explores-airport-waste-to-fuel-tech/image-3.webp?v=202612260800"
     alt: "Airport operations and sustainable aviation fuel supply-chain concept"
     source_url: "https://viper.ph/caap-explores-airport-waste-to-fuel-tech/"
-    credit: "Viper.ph editorial image pending"
-    license: "Editorial image pending upload; text-first publication"
+    credit: "User-supplied image"
+    license: "User-supplied image; authorized reuse"
     rights_cleared: true
     width: 1280
     height: 720
