@@ -193,6 +193,32 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "taguig-new-it-economic-zone",
+    "title": "Taguig Gets New IT Economic Zone",
+    "date": "2026-12-26T10:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "PH Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/taguig-new-it-economic-zone/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/taguig-new-it-economic-zone/image-1.webp?v=202612261000",
+      "articles/2026/12/taguig-new-it-economic-zone/image-2.webp?v=202612261000",
+      "articles/2026/12/taguig-new-it-economic-zone/image-3.webp?v=202612261000"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/taguig-new-it-economic-zone/featured.webp?v=202612261000",
+    "imageAlt": "Savya Financial Center in Taguig represented as a new technology business hub",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/taguig-new-it-economic-zone/",
+    "description": "Savya Financial Center in Arca South is now a PEZA IT economic zone, creating a new option for eligible software, data, outsourcing, and tech firms.",
+    "bodySha256": "90e87bd1f0817c14ad02d286b36b308e774e4f77978e82be8b985a10b16b886e",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "orico-2-5-inch-sata-ssd-hdd-enclosure-review",
     "title": "Reviving Old Drives: A Comprehensive Look at ORICO External 2.5 Inch SATA SSD/HDD Enclosure",
     "date": "2026-12-26T09:00:00+08:00",

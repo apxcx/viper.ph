@@ -136,6 +136,22 @@
       "content_sha256": "3301aa9d84134ae343370227208d514dab2fc71d7075178a59df243badf2cc0d"
     },
     {
+      "slot_key": "2026-12-26/10:00",
+      "idempotency_key": "2026-12-26/10:00",
+      "day": "2026-12-26",
+      "slot": "10:00",
+      "slug": "taguig-new-it-economic-zone",
+      "title": "Taguig Gets New IT Economic Zone",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "PH Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "90e87bd1f0817c14ad02d286b36b308e774e4f77978e82be8b985a10b16b886e"
+    },
+    {
       "slot_key": "2026-12-26/08:00",
       "idempotency_key": "2026-12-26/08:00",
       "day": "2026-12-26",
@@ -8612,6 +8628,11 @@
         "slug": "orico-2-5-inch-sata-ssd-hdd-enclosure-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-26/10:00": {
+        "slug": "taguig-new-it-economic-zone",
+        "status": "published",
+        "managed": true
       },
       "2026-12-26/08:00": {
         "slug": "caap-explores-airport-waste-to-fuel-tech",
