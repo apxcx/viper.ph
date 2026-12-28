@@ -104,6 +104,22 @@
       "content_sha256": "7bfd7b6c3071bbb0d92327ad80539c6b17ac4b66196fa9c670f8a1f2d7277027"
     },
     {
+      "slot_key": "2026-12-28/08:00",
+      "idempotency_key": "2026-12-28/08:00",
+      "day": "2026-12-28",
+      "slot": "08:00",
+      "slug": "ai-assisted-attacks-asia-pacific-payment-firms",
+      "title": "AI-Assisted Attacks Put Asia-Pacific Payment Firms on Alert",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "International Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "81cce5e136615e342b02fa8ece9516d0c9beb440c835d2efc7a4fa273e64866e"
+    },
+    {
       "slot_key": "2026-12-28/06:00",
       "idempotency_key": "2026-12-28/06:00",
       "day": "2026-12-28",
@@ -8678,6 +8694,11 @@
         "slug": "storage-king-2-tier-desktop-storage-organizer-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-28/08:00": {
+        "slug": "ai-assisted-attacks-asia-pacific-payment-firms",
+        "status": "published",
+        "managed": true
       },
       "2026-12-28/06:00": {
         "slug": "bsp-banks-holiday-transaction-systems",
