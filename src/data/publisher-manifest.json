@@ -104,6 +104,22 @@
       "content_sha256": "7bfd7b6c3071bbb0d92327ad80539c6b17ac4b66196fa9c670f8a1f2d7277027"
     },
     {
+      "slot_key": "2026-12-28/06:00",
+      "idempotency_key": "2026-12-28/06:00",
+      "day": "2026-12-28",
+      "slot": "06:00",
+      "slug": "bsp-banks-holiday-transaction-systems",
+      "title": "BSP Tells Banks to Harden Systems for Holiday Peaks",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Fintech and Banking Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "ed7c358c5b532c5c217b80394065979a921210ff848443c0e8ecbebad70dd822"
+    },
+    {
       "slot_key": "legacy/2026-12-27/best-multi-device-charging-stations-home-work-desk-review",
       "idempotency_key": "legacy/2026-12-27/best-multi-device-charging-stations-home-work-desk-review",
       "day": "2026-12-27",
@@ -8662,6 +8678,11 @@
         "slug": "storage-king-2-tier-desktop-storage-organizer-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-28/06:00": {
+        "slug": "bsp-banks-holiday-transaction-systems",
+        "status": "published",
+        "managed": true
       }
     },
     "2026-12-27": {

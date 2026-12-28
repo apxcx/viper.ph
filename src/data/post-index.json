@@ -165,6 +165,32 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "bsp-banks-holiday-transaction-systems",
+    "title": "BSP Tells Banks to Harden Systems for Holiday Peaks",
+    "date": "2026-12-28T06:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "Fintech and Banking Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/bsp-banks-holiday-transaction-systems/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/bsp-banks-holiday-transaction-systems/image-1.webp?v=202612280600",
+      "articles/2026/12/bsp-banks-holiday-transaction-systems/image-2.webp?v=202612280600",
+      "articles/2026/12/bsp-banks-holiday-transaction-systems/image-3.webp?v=202612280600"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/bsp-banks-holiday-transaction-systems/featured.webp?v=202612280600",
+    "imageAlt": "Philippine bank operations center monitoring secure digital payment systems",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/bsp-banks-holiday-transaction-systems/",
+    "description": "The BSP tells Philippine banks to match systems with holiday transaction loads, monitor fraud, patch critical systems, and keep backup channels ready.",
+    "bodySha256": "ed7c358c5b532c5c217b80394065979a921210ff848443c0e8ecbebad70dd822",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "anime-director-warns-against-ai-fan-animation",
     "title": "Anime Director Warns Against AI Fan Animation",
     "date": "2026-12-27T10:00:00+08:00",
