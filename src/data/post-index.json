@@ -137,6 +137,32 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "philippine-telcos-tougher-2027-consolidation",
+    "title": "Philippine Telcos Face Tougher 2027 and Consolidation Push",
+    "date": "2026-12-28T10:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "Telcos and Internet"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/philippine-telcos-tougher-2027-consolidation/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/philippine-telcos-tougher-2027-consolidation/image-1.webp?v=202612281000",
+      "articles/2026/12/philippine-telcos-tougher-2027-consolidation/image-2.webp?v=202612281000",
+      "articles/2026/12/philippine-telcos-tougher-2027-consolidation/image-3.webp?v=202612281000"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/philippine-telcos-tougher-2027-consolidation/featured.webp?v=202612281000",
+    "imageAlt": "Philippine fiber and mobile network infrastructure across a Manila skyline",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/philippine-telcos-tougher-2027-consolidation/",
+    "description": "PLDT, Globe, Converge, and DITO enter 2027 under earnings pressure as consolidation, affordability, and network investment shape Philippine connectivity.",
+    "bodySha256": "92cc6872371848261caa2bb4ddf2ab49c0ca8d3ce0b9c234c6e674894bb59b2c",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "storage-king-2-tier-desktop-storage-organizer-review",
     "title": "The Storage King: 2-Tier Desktop Storage Organizer Review",
     "date": "2026-12-28T09:00:00+08:00",

@@ -104,6 +104,22 @@
       "content_sha256": "7bfd7b6c3071bbb0d92327ad80539c6b17ac4b66196fa9c670f8a1f2d7277027"
     },
     {
+      "slot_key": "2026-12-28/10:00",
+      "idempotency_key": "2026-12-28/10:00",
+      "day": "2026-12-28",
+      "slot": "10:00",
+      "slug": "philippine-telcos-tougher-2027-consolidation",
+      "title": "Philippine Telcos Face Tougher 2027 and Consolidation Push",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Telcos and Internet"
+      ],
+      "source_count": 1,
+      "body_image_count": 3,
+      "content_sha256": "92cc6872371848261caa2bb4ddf2ab49c0ca8d3ce0b9c234c6e674894bb59b2c"
+    },
+    {
       "slot_key": "2026-12-28/08:00",
       "idempotency_key": "2026-12-28/08:00",
       "day": "2026-12-28",
@@ -8694,6 +8710,11 @@
         "slug": "storage-king-2-tier-desktop-storage-organizer-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-28/10:00": {
+        "slug": "philippine-telcos-tougher-2027-consolidation",
+        "status": "published",
+        "managed": true
       },
       "2026-12-28/08:00": {
         "slug": "ai-assisted-attacks-asia-pacific-payment-firms",
