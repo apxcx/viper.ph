@@ -11,11 +11,11 @@ seo_title: "Philippine E-Commerce Trustmark Push | Viper"
 seo_description: "The DTI has received nearly 28,000 Trustmark applications as the voluntary seal helps Philippine online sellers show compliance and build buyer trust."
 canonical_url: "https://viper.ph/dti-philippine-ecommerce-trustmark/"
 featured_image_key: "articles/2026/12/dti-philippine-ecommerce-trustmark/featured.webp"
-featured_image_url: "https://viper.ph/api/media/articles/2026/12/dti-philippine-ecommerce-trustmark/featured.webp?v=202612290600"
-featured_image_alt: "Filipino online seller reviewing orders and digital trust signals"
-featured_image_license: "AI-generated original editorial artwork; Viper.ph authorized use"
-featured_image_credit: "Viper.ph editorial artwork"
-featured_image_source_url: "https://businessmirror.com.ph/2026/12/29/dti-urges-more-online-trustmark-applications/"
+featured_image_url: "https://viper.ph/api/media/articles/2026/12/dti-philippine-ecommerce-trustmark/featured.webp?v=202612290826"
+featured_image_alt: "E-Commerce Philippine Trustmark logo and QR code"
+featured_image_license: "User-provided image; authorized for publication by Viper.ph"
+featured_image_credit: "User-provided image"
+featured_image_source_url: "https://viper.ph/dti-philippine-ecommerce-trustmark/"
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
