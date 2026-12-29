@@ -88,6 +88,22 @@
       "content_sha256": "1fe89abb6ef429fd041472db0689a1d94ccd39aa4d06ea59b3b57af3f525f0b3"
     },
     {
+      "slot_key": "2026-12-29/08:00",
+      "idempotency_key": "2026-12-29/08:00",
+      "day": "2026-12-29",
+      "slot": "08:00",
+      "slug": "google-gemini-cryptography-guardrails",
+      "title": "Google Adds Gemini Guardrails for Cryptography",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "AI"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "94dfe7e03bc6e2a157584e333a3272d890de33cd6d19cffaacf125d4606c92a3"
+    },
+    {
       "slot_key": "2026-12-29/06:00",
       "idempotency_key": "2026-12-29/06:00",
       "day": "2026-12-29",
@@ -8719,6 +8735,11 @@
         "slug": "mi-computer-monitor-light-bar-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-29/08:00": {
+        "slug": "google-gemini-cryptography-guardrails",
+        "status": "published",
+        "managed": true
       },
       "2026-12-29/06:00": {
         "slug": "dti-philippine-ecommerce-trustmark",

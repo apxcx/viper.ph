@@ -137,6 +137,33 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "google-gemini-cryptography-guardrails",
+    "title": "Google Adds Gemini Guardrails for Cryptography",
+    "date": "2026-12-29T08:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "AI"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/google-gemini-cryptography-guardrails/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/google-gemini-cryptography-guardrails/image-1.webp?v=202612290800",
+      "articles/2026/12/google-gemini-cryptography-guardrails/image-2.webp?v=202612290800",
+      "articles/2026/12/google-gemini-cryptography-guardrails/image-3.webp?v=202612290800",
+      "articles/2026/12/google-gemini-cryptography-guardrails/image-4.webp?v=202612290800"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/google-gemini-cryptography-guardrails/featured.webp?v=202612290800",
+    "imageAlt": "AI model safeguards protecting cryptographic code and digital keys",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/google-gemini-cryptography-guardrails/",
+    "description": "Google is updating Gemini policy and models to block requests that weaken widely used cryptography while preserving defensive security and migration work.",
+    "bodySha256": "94dfe7e03bc6e2a157584e333a3272d890de33cd6d19cffaacf125d4606c92a3",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "dti-philippine-ecommerce-trustmark",
     "title": "DTI Pushes Philippine E-Commerce Trustmark",
     "date": "2026-12-29T06:00:00+08:00",
