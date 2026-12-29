@@ -109,6 +109,33 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "us-ai-chip-export-bill-law",
+    "title": "US AI Chip Export Bill Heads Toward Law",
+    "date": "2026-12-29T10:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "International Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/us-ai-chip-export-bill-law/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/us-ai-chip-export-bill-law/image-1.webp?v=202612291000",
+      "articles/2026/12/us-ai-chip-export-bill-law/image-2.webp?v=202612291000",
+      "articles/2026/12/us-ai-chip-export-bill-law/image-3.webp?v=202612291000",
+      "articles/2026/12/us-ai-chip-export-bill-law/image-4.webp?v=202612291000"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/us-ai-chip-export-bill-law/featured.webp?v=202612291000",
+    "imageAlt": "Advanced AI chip and semiconductor supply-chain documents",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/us-ai-chip-export-bill-law/",
+    "description": "A US bill targeting China’s access to advanced AI chips may become law without a signature, reshaping global supply-chain tracking and export rules.",
+    "bodySha256": "45dce8d3fbe0e05f6e5580bb14f7cee237fdc72bddb565d3ac92fe4173b0c9f6",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "mi-computer-monitor-light-bar-review",
     "title": "Xiaomi Mi Computer Monitor Light Bar Review",
     "date": "2026-12-29T09:00:00+08:00",

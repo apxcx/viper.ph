@@ -88,6 +88,22 @@
       "content_sha256": "1fe89abb6ef429fd041472db0689a1d94ccd39aa4d06ea59b3b57af3f525f0b3"
     },
     {
+      "slot_key": "2026-12-29/10:00",
+      "idempotency_key": "2026-12-29/10:00",
+      "day": "2026-12-29",
+      "slot": "10:00",
+      "slug": "us-ai-chip-export-bill-law",
+      "title": "US AI Chip Export Bill Heads Toward Law",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "International Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "45dce8d3fbe0e05f6e5580bb14f7cee237fdc72bddb565d3ac92fe4173b0c9f6"
+    },
+    {
       "slot_key": "2026-12-29/08:00",
       "idempotency_key": "2026-12-29/08:00",
       "day": "2026-12-29",
@@ -8735,6 +8751,11 @@
         "slug": "mi-computer-monitor-light-bar-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-29/10:00": {
+        "slug": "us-ai-chip-export-bill-law",
+        "status": "published",
+        "managed": true
       },
       "2026-12-29/08:00": {
         "slug": "google-gemini-cryptography-guardrails",
