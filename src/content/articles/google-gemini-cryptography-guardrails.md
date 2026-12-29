@@ -11,11 +11,11 @@ seo_title: "Gemini Cryptography Safeguards | Viper"
 seo_description: "Google is updating Gemini policy and models to block requests that weaken widely used cryptography while preserving defensive security and migration work."
 canonical_url: "https://viper.ph/google-gemini-cryptography-guardrails/"
 featured_image_key: "articles/2026/12/google-gemini-cryptography-guardrails/featured.webp"
-featured_image_url: "https://viper.ph/api/media/articles/2026/12/google-gemini-cryptography-guardrails/featured.webp?v=202612290800"
-featured_image_alt: "AI model safeguards protecting cryptographic code and digital keys"
-featured_image_license: "AI-generated original editorial artwork; Viper.ph authorized use"
-featured_image_credit: "Viper.ph editorial artwork"
-featured_image_source_url: "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+featured_image_url: "https://viper.ph/api/media/articles/2026/12/google-gemini-cryptography-guardrails/featured.webp?v=202612290832"
+featured_image_alt: "Google Gemini shield protecting cryptography and digital keys"
+featured_image_license: "User-provided image; authorized for publication by Viper.ph"
+featured_image_credit: "User-provided image"
+featured_image_source_url: "https://viper.ph/google-gemini-cryptography-guardrails/"
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
