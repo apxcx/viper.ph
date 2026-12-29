@@ -11,11 +11,11 @@ seo_title: "US AI Chip Export Controls | Viper"
 seo_description: "A US bill targeting China’s access to advanced AI chips may become law without a signature, reshaping global supply-chain tracking and export rules."
 canonical_url: "https://viper.ph/us-ai-chip-export-bill-law/"
 featured_image_key: "articles/2026/12/us-ai-chip-export-bill-law/featured.webp"
-featured_image_url: "https://viper.ph/api/media/articles/2026/12/us-ai-chip-export-bill-law/featured.webp?v=202612291000"
-featured_image_alt: "Advanced AI chip and semiconductor supply-chain documents"
-featured_image_license: "AI-generated original editorial artwork; Viper.ph authorized use"
-featured_image_credit: "Viper.ph editorial artwork"
-featured_image_source_url: "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
+featured_image_url: "https://viper.ph/api/media/articles/2026/12/us-ai-chip-export-bill-law/featured.webp?v=202612290834"
+featured_image_alt: "US and Chinese leaders seated at a G20 table"
+featured_image_license: "User-provided image; authorized for publication by Viper.ph"
+featured_image_credit: "User-provided image"
+featured_image_source_url: "https://viper.ph/us-ai-chip-export-bill-law/"
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
