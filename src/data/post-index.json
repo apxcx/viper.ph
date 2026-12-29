@@ -137,6 +137,33 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "dti-philippine-ecommerce-trustmark",
+    "title": "DTI Pushes Philippine E-Commerce Trustmark",
+    "date": "2026-12-29T06:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "E-commerce"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/dti-philippine-ecommerce-trustmark/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/dti-philippine-ecommerce-trustmark/image-1.webp?v=202612290600",
+      "articles/2026/12/dti-philippine-ecommerce-trustmark/image-2.webp?v=202612290600",
+      "articles/2026/12/dti-philippine-ecommerce-trustmark/image-3.webp?v=202612290600",
+      "articles/2026/12/dti-philippine-ecommerce-trustmark/image-4.webp?v=202612290600"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/dti-philippine-ecommerce-trustmark/featured.webp?v=202612290600",
+    "imageAlt": "Filipino online seller reviewing orders and digital trust signals",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/dti-philippine-ecommerce-trustmark/",
+    "description": "The DTI has received nearly 28,000 Trustmark applications as the voluntary seal helps Philippine online sellers show compliance and build buyer trust.",
+    "bodySha256": "c97ca948d93e3df7c1bc6898fc0a26b6e23191de4f13d44b7bd176069e70b9ae",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "philippine-telcos-tougher-2027-consolidation",
     "title": "Philippine Telcos Face Tougher 2027 and Consolidation Push",
     "date": "2026-12-28T10:00:00+08:00",

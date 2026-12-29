@@ -88,6 +88,22 @@
       "content_sha256": "1fe89abb6ef429fd041472db0689a1d94ccd39aa4d06ea59b3b57af3f525f0b3"
     },
     {
+      "slot_key": "2026-12-29/06:00",
+      "idempotency_key": "2026-12-29/06:00",
+      "day": "2026-12-29",
+      "slot": "06:00",
+      "slug": "dti-philippine-ecommerce-trustmark",
+      "title": "DTI Pushes Philippine E-Commerce Trustmark",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "E-commerce"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "c97ca948d93e3df7c1bc6898fc0a26b6e23191de4f13d44b7bd176069e70b9ae"
+    },
+    {
       "slot_key": "legacy/2026-12-28/storage-king-2-tier-desktop-storage-organizer-review",
       "idempotency_key": "legacy/2026-12-28/storage-king-2-tier-desktop-storage-organizer-review",
       "day": "2026-12-28",
@@ -8703,6 +8719,11 @@
         "slug": "mi-computer-monitor-light-bar-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-29/06:00": {
+        "slug": "dti-philippine-ecommerce-trustmark",
+        "status": "published",
+        "managed": true
       }
     },
     "2026-12-28": {
