@@ -11,11 +11,11 @@ seo_title: "Spain AI-Powered Cyberattack Arrest | Viper"
 seo_description: "Spanish police arrested a 21-year-old suspect after an AI-assisted attack disrupted traffic services, registrations, and ownership transfers for days."
 canonical_url: "https://viper.ph/spain-ai-powered-cyberattack-traffic-authority/"
 featured_image_key: "articles/2026/12/spain-ai-powered-cyberattack-traffic-authority/featured.webp"
-featured_image_url: "https://viper.ph/api/media/articles/2026/12/spain-ai-powered-cyberattack-traffic-authority/featured.webp?v=202612311000"
-featured_image_alt: "Cybersecurity analysts investigating an AI-assisted public-service attack"
-featured_image_license: "Unsplash License"
-featured_image_credit: "Unsplash contributor"
-featured_image_source_url: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1600&q=85"
+featured_image_url: "https://viper.ph/api/media/articles/2026/12/spain-ai-powered-cyberattack-traffic-authority/featured.webp?v=202612310747"
+featured_image_alt: "Spanish police officers beside a patrol car with an AI cyberattack and arrest visual inset"
+featured_image_license: "User-provided image; permission granted for Viper.ph publication"
+featured_image_credit: "Provided by the user"
+featured_image_source_url: "https://viper.ph/spain-ai-powered-cyberattack-traffic-authority/"
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
