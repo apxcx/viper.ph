@@ -82,6 +82,33 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "bir-e-invoicing-deadline-extension",
+    "title": "BIR Gives Businesses Four More Months for E-Invoicing",
+    "date": "2026-12-31T06:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "Fintech and Banking Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/bir-e-invoicing-deadline-extension/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/bir-e-invoicing-deadline-extension/image-1.webp?v=202612310600",
+      "articles/2026/12/bir-e-invoicing-deadline-extension/image-2.webp?v=202612310600",
+      "articles/2026/12/bir-e-invoicing-deadline-extension/image-3.webp?v=202612310600",
+      "articles/2026/12/bir-e-invoicing-deadline-extension/image-4.webp?v=202612310600"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/bir-e-invoicing-deadline-extension/featured.webp?v=202612310600",
+    "imageAlt": "Philippine business owner reviewing a structured electronic invoice on a laptop",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/bir-e-invoicing-deadline-extension/",
+    "description": "The BIR moved mandatory electronic invoicing to April 30, 2027, giving covered Philippine businesses four more months to prepare systems and permits.",
+    "bodySha256": "882a03042c2bf46cbdf908a18f48be1fdb9ab90e834147b58ec62315ce4de0b4",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "anthropic-claude-device-scanning-test",
     "title": "Anthropic Removes Claude Device-Scanning Test",
     "date": "2026-12-30T10:00:00+08:00",

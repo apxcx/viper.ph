@@ -56,6 +56,22 @@
       "content_sha256": "3259d2806eab215df1b8691ab74156b33ce5e8e00dddbdcf02d1d7d3bf3aa12c"
     },
     {
+      "slot_key": "2026-12-31/06:00",
+      "idempotency_key": "2026-12-31/06:00",
+      "day": "2026-12-31",
+      "slot": "06:00",
+      "slug": "bir-e-invoicing-deadline-extension",
+      "title": "BIR Gives Businesses Four More Months for E-Invoicing",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Fintech and Banking Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "882a03042c2bf46cbdf908a18f48be1fdb9ab90e834147b58ec62315ce4de0b4"
+    },
+    {
       "slot_key": "legacy/2026-12-30/amazon-echo-dot-5th-gen-review-sound-features",
       "idempotency_key": "legacy/2026-12-30/amazon-echo-dot-5th-gen-review-sound-features",
       "day": "2026-12-30",
@@ -8785,6 +8801,11 @@
         "slug": "google-nest-audio-review-specs-sound-price",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-31/06:00": {
+        "slug": "bir-e-invoicing-deadline-extension",
+        "status": "published",
+        "managed": true
       }
     },
     "2026-12-30": {
