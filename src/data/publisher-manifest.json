@@ -56,6 +56,22 @@
       "content_sha256": "3259d2806eab215df1b8691ab74156b33ce5e8e00dddbdcf02d1d7d3bf3aa12c"
     },
     {
+      "slot_key": "2026-12-31/10:00",
+      "idempotency_key": "2026-12-31/10:00",
+      "day": "2026-12-31",
+      "slot": "10:00",
+      "slug": "spain-ai-powered-cyberattack-traffic-authority",
+      "title": "Spain Arrests Suspect in AI-Powered Cyberattack",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "International Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "15d2ee242d43755b0bf11cd4e42cba9de455dece1569958ba015f58f657184d0"
+    },
+    {
       "slot_key": "2026-12-31/08:00",
       "idempotency_key": "2026-12-31/08:00",
       "day": "2026-12-31",
@@ -8817,6 +8833,11 @@
         "slug": "google-nest-audio-review-specs-sound-price",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-31/10:00": {
+        "slug": "spain-ai-powered-cyberattack-traffic-authority",
+        "status": "published",
+        "managed": true
       },
       "2026-12-31/08:00": {
         "slug": "bangsamoro-digital-document-tracking",

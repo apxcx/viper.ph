@@ -55,6 +55,33 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "spain-ai-powered-cyberattack-traffic-authority",
+    "title": "Spain Arrests Suspect in AI-Powered Cyberattack",
+    "date": "2026-12-31T10:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "International Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/spain-ai-powered-cyberattack-traffic-authority/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/spain-ai-powered-cyberattack-traffic-authority/image-1.webp?v=202612311000",
+      "articles/2026/12/spain-ai-powered-cyberattack-traffic-authority/image-2.webp?v=202612311000",
+      "articles/2026/12/spain-ai-powered-cyberattack-traffic-authority/image-3.webp?v=202612311000",
+      "articles/2026/12/spain-ai-powered-cyberattack-traffic-authority/image-4.webp?v=202612311000"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/spain-ai-powered-cyberattack-traffic-authority/featured.webp?v=202612311000",
+    "imageAlt": "Cybersecurity analysts investigating an AI-assisted public-service attack",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/spain-ai-powered-cyberattack-traffic-authority/",
+    "description": "Spanish police arrested a 21-year-old suspect after an AI-assisted attack disrupted traffic services, registrations, and ownership transfers for days.",
+    "bodySha256": "15d2ee242d43755b0bf11cd4e42cba9de455dece1569958ba015f58f657184d0",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "google-nest-audio-review-specs-sound-price",
     "title": "Google Nest Audio Review: A Symphony of Smart Convenience",
     "date": "2026-12-31T09:00:00+08:00",
