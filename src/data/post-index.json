@@ -82,6 +82,33 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "anthropic-claude-device-scanning-test",
+    "title": "Anthropic Removes Claude Device-Scanning Test",
+    "date": "2026-12-30T10:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "Apps and Software"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/anthropic-claude-device-scanning-test/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/anthropic-claude-device-scanning-test/image-1.webp?v=202612301000",
+      "articles/2026/12/anthropic-claude-device-scanning-test/image-2.webp?v=202612301000",
+      "articles/2026/12/anthropic-claude-device-scanning-test/image-3.webp?v=202612301000",
+      "articles/2026/12/anthropic-claude-device-scanning-test/image-4.webp?v=202612301000"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/anthropic-claude-device-scanning-test/featured.webp?v=202612301000",
+    "imageAlt": "Desktop AI assistant surrounded by privacy shields and device controls",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/anthropic-claude-device-scanning-test/",
+    "description": "Anthropic removed a Claude Desktop fraud-prevention test that scanned device details after users raised concerns about privacy and transparency today.",
+    "bodySha256": "19ca49e305cf72bafad629bfee0ba5249176046e81a53b77a3e70a68936e345b",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "amazon-echo-dot-5th-gen-review-sound-features",
     "title": "Amazon Echo Dot (5th Gen) Review: Bigger Sound, Smarter Home",
     "date": "2026-12-30T09:00:00+08:00",

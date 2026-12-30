@@ -72,6 +72,22 @@
       "content_sha256": "daa830aa0c58856c91ae2431981f6ef9c9f8bb348e70ebbe57b7a2d3791f2b5c"
     },
     {
+      "slot_key": "2026-12-30/10:00",
+      "idempotency_key": "2026-12-30/10:00",
+      "day": "2026-12-30",
+      "slot": "10:00",
+      "slug": "anthropic-claude-device-scanning-test",
+      "title": "Anthropic Removes Claude Device-Scanning Test",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Apps and Software"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "19ca49e305cf72bafad629bfee0ba5249176046e81a53b77a3e70a68936e345b"
+    },
+    {
       "slot_key": "2026-12-30/08:00",
       "idempotency_key": "2026-12-30/08:00",
       "day": "2026-12-30",
@@ -8776,6 +8792,11 @@
         "slug": "amazon-echo-dot-5th-gen-review-sound-features",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-30/10:00": {
+        "slug": "anthropic-claude-device-scanning-test",
+        "status": "published",
+        "managed": true
       },
       "2026-12-30/08:00": {
         "slug": "digital-healthcare-catanduanes",
