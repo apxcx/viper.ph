@@ -11,11 +11,11 @@ seo_title: "Bangsamoro Digital Document Tracking | Viper"
 seo_description: "Bangsamoro will pilot an electronic disbursement tracker in February 2027, then roll it out in June to reduce lost and delayed government files today."
 canonical_url: "https://viper.ph/bangsamoro-digital-document-tracking/"
 featured_image_key: "articles/2026/12/bangsamoro-digital-document-tracking/featured.webp"
-featured_image_url: "https://viper.ph/api/media/articles/2026/12/bangsamoro-digital-document-tracking/featured.webp?v=202612310800"
-featured_image_alt: "Government staff reviewing a digital document tracking workflow"
-featured_image_license: "Unsplash License"
-featured_image_credit: "Unsplash contributor"
-featured_image_source_url: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=85"
+featured_image_url: "https://viper.ph/api/media/articles/2026/12/bangsamoro-digital-document-tracking/featured.webp?v=202612310744"
+featured_image_alt: "Bangsamoro Electronic Disbursement Tracking System transaction history on a computer monitor"
+featured_image_license: "User-provided image; permission granted for Viper.ph publication"
+featured_image_credit: "Provided by the user"
+featured_image_source_url: "https://viper.ph/bangsamoro-digital-document-tracking/"
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
