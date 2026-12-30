@@ -72,6 +72,22 @@
       "content_sha256": "daa830aa0c58856c91ae2431981f6ef9c9f8bb348e70ebbe57b7a2d3791f2b5c"
     },
     {
+      "slot_key": "2026-12-30/08:00",
+      "idempotency_key": "2026-12-30/08:00",
+      "day": "2026-12-30",
+      "slot": "08:00",
+      "slug": "digital-healthcare-catanduanes",
+      "title": "Digital Healthcare Reaches Remote Catanduanes",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "PH Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "e5e26d3de9fe3035a2722a984cec19bb897021ae70d2764f630958bb96951ae8"
+    },
+    {
       "slot_key": "2026-12-30/06:00",
       "idempotency_key": "2026-12-30/06:00",
       "day": "2026-12-30",
@@ -8760,6 +8776,11 @@
         "slug": "amazon-echo-dot-5th-gen-review-sound-features",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-30/08:00": {
+        "slug": "digital-healthcare-catanduanes",
+        "status": "published",
+        "managed": true
       },
       "2026-12-30/06:00": {
         "slug": "google-gemini-model-code-theft",

@@ -109,6 +109,33 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "digital-healthcare-catanduanes",
+    "title": "Digital Healthcare Reaches Remote Catanduanes",
+    "date": "2026-12-30T08:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "PH Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/digital-healthcare-catanduanes/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/digital-healthcare-catanduanes/image-1.webp?v=202612300800",
+      "articles/2026/12/digital-healthcare-catanduanes/image-2.webp?v=202612300800",
+      "articles/2026/12/digital-healthcare-catanduanes/image-3.webp?v=202612300800",
+      "articles/2026/12/digital-healthcare-catanduanes/image-4.webp?v=202612300800"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/digital-healthcare-catanduanes/featured.webp?v=202612300800",
+    "imageAlt": "Portable telehealth equipment serving a remote Catanduanes community",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/digital-healthcare-catanduanes/",
+    "description": "Catanduanes is deploying telehealth machines, portable X-rays, and digital records to bring primary care closer to remote island communities today.",
+    "bodySha256": "e5e26d3de9fe3035a2722a984cec19bb897021ae70d2764f630958bb96951ae8",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "google-gemini-model-code-theft",
     "title": "Google Confirms Gemini Model Code Theft",
     "date": "2026-12-30T06:00:00+08:00",
