@@ -11,11 +11,11 @@ seo_title: "BIR E-Invoicing Deadline Extended | Viper"
 seo_description: "The BIR moved mandatory electronic invoicing to April 30, 2027, giving covered Philippine businesses four more months to prepare systems and permits."
 canonical_url: "https://viper.ph/bir-e-invoicing-deadline-extension/"
 featured_image_key: "articles/2026/12/bir-e-invoicing-deadline-extension/featured.webp"
-featured_image_url: "https://viper.ph/api/media/articles/2026/12/bir-e-invoicing-deadline-extension/featured.webp?v=202612310600"
-featured_image_alt: "Philippine business owner reviewing a structured electronic invoice on a laptop"
-featured_image_license: "Unsplash License"
-featured_image_credit: "Unsplash contributor"
-featured_image_source_url: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1600&q=85"
+featured_image_url: "https://viper.ph/api/media/articles/2026/12/bir-e-invoicing-deadline-extension/featured.webp?v=202612310739"
+featured_image_alt: "BIR e-invoicing infographic explaining covered businesses, exemptions, and the compliance deadline"
+featured_image_license: "User-provided image; permission granted for Viper.ph publication"
+featured_image_credit: "Provided by the user"
+featured_image_source_url: "https://viper.ph/bir-e-invoicing-deadline-extension/"
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
