@@ -11,11 +11,11 @@ seo_title: "Digital Healthcare in Catanduanes | Viper"
 seo_description: "Catanduanes is deploying telehealth machines, portable X-rays, and digital records to bring primary care closer to remote island communities today."
 canonical_url: "https://viper.ph/digital-healthcare-catanduanes/"
 featured_image_key: "articles/2026/12/digital-healthcare-catanduanes/featured.webp"
-featured_image_url: "https://viper.ph/api/media/articles/2026/12/digital-healthcare-catanduanes/featured.webp?v=202612300800"
-featured_image_alt: "Portable telehealth equipment serving a remote Catanduanes community"
-featured_image_license: "AI-generated original editorial artwork; Viper.ph authorized use"
-featured_image_credit: "Viper.ph editorial artwork"
-featured_image_source_url: "https://businessmirror.com.ph/2026/12/30/digital-healthcare-bridges-access-gaps-in-catanduanes/"
+featured_image_url: "https://viper.ph/api/media/articles/2026/12/digital-healthcare-catanduanes/featured.webp?v=202612300842"
+featured_image_alt: "Catanduanes provincial officials standing beneath the provincial seal"
+featured_image_license: "User-provided image; authorized for publication by Viper.ph"
+featured_image_credit: "User-provided image"
+featured_image_source_url: "https://viper.ph/digital-healthcare-catanduanes/"
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
