@@ -56,6 +56,22 @@
       "content_sha256": "3259d2806eab215df1b8691ab74156b33ce5e8e00dddbdcf02d1d7d3bf3aa12c"
     },
     {
+      "slot_key": "2026-12-31/08:00",
+      "idempotency_key": "2026-12-31/08:00",
+      "day": "2026-12-31",
+      "slot": "08:00",
+      "slug": "bangsamoro-digital-document-tracking",
+      "title": "Bangsamoro Pilots Digital Document Tracking System",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "PH Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "700cbefb529a77e82a2b5ea86efba9e87c77521d7e52fc77603c565c8218cce0"
+    },
+    {
       "slot_key": "2026-12-31/06:00",
       "idempotency_key": "2026-12-31/06:00",
       "day": "2026-12-31",
@@ -8801,6 +8817,11 @@
         "slug": "google-nest-audio-review-specs-sound-price",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-31/08:00": {
+        "slug": "bangsamoro-digital-document-tracking",
+        "status": "published",
+        "managed": true
       },
       "2026-12-31/06:00": {
         "slug": "bir-e-invoicing-deadline-extension",

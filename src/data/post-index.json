@@ -82,6 +82,33 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "bangsamoro-digital-document-tracking",
+    "title": "Bangsamoro Pilots Digital Document Tracking System",
+    "date": "2026-12-31T08:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "PH Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/bangsamoro-digital-document-tracking/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/bangsamoro-digital-document-tracking/image-1.webp?v=202612310800",
+      "articles/2026/12/bangsamoro-digital-document-tracking/image-2.webp?v=202612310800",
+      "articles/2026/12/bangsamoro-digital-document-tracking/image-3.webp?v=202612310800",
+      "articles/2026/12/bangsamoro-digital-document-tracking/image-4.webp?v=202612310800"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/bangsamoro-digital-document-tracking/featured.webp?v=202612310800",
+    "imageAlt": "Government staff reviewing a digital document tracking workflow",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/bangsamoro-digital-document-tracking/",
+    "description": "Bangsamoro will pilot an electronic disbursement tracker in February 2027, then roll it out in June to reduce lost and delayed government files today.",
+    "bodySha256": "700cbefb529a77e82a2b5ea86efba9e87c77521d7e52fc77603c565c8218cce0",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "bir-e-invoicing-deadline-extension",
     "title": "BIR Gives Businesses Four More Months for E-Invoicing",
     "date": "2026-12-31T06:00:00+08:00",
