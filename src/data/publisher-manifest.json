@@ -72,6 +72,22 @@
       "content_sha256": "daa830aa0c58856c91ae2431981f6ef9c9f8bb348e70ebbe57b7a2d3791f2b5c"
     },
     {
+      "slot_key": "2026-12-30/06:00",
+      "idempotency_key": "2026-12-30/06:00",
+      "day": "2026-12-30",
+      "slot": "06:00",
+      "slug": "google-gemini-model-code-theft",
+      "title": "Google Confirms Gemini Model Code Theft",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "AI"
+      ],
+      "source_count": 2,
+      "body_image_count": 4,
+      "content_sha256": "f96975e8c67ff46c550d0e58e041cb85f395727a8494cbf2c36b6d6c1f3799e5"
+    },
+    {
       "slot_key": "legacy/2026-12-29/mi-computer-monitor-light-bar-review",
       "idempotency_key": "legacy/2026-12-29/mi-computer-monitor-light-bar-review",
       "day": "2026-12-29",
@@ -8744,6 +8760,11 @@
         "slug": "amazon-echo-dot-5th-gen-review-sound-features",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2026-12-30/06:00": {
+        "slug": "google-gemini-model-code-theft",
+        "status": "published",
+        "managed": true
       }
     },
     "2026-12-29": {

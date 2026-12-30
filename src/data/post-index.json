@@ -109,6 +109,33 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "google-gemini-model-code-theft",
+    "title": "Google Confirms Gemini Model Code Theft",
+    "date": "2026-12-30T06:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "AI"
+    ],
+    "tags": [],
+    "imageKey": "articles/2026/12/google-gemini-model-code-theft/featured.webp",
+    "imageKeys": [
+      "articles/2026/12/google-gemini-model-code-theft/image-1.webp?v=202612300600",
+      "articles/2026/12/google-gemini-model-code-theft/image-2.webp?v=202612300600",
+      "articles/2026/12/google-gemini-model-code-theft/image-3.webp?v=202612300600",
+      "articles/2026/12/google-gemini-model-code-theft/image-4.webp?v=202612300600"
+    ],
+    "image": "https://viper.ph/api/media/articles/2026/12/google-gemini-model-code-theft/featured.webp?v=202612300600",
+    "imageAlt": "Secure cloud testing environment protecting an AI model core",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/google-gemini-model-code-theft/",
+    "description": "Google says an attacker stole code from Gemini 4 Hydrogen and Carbon in a cloud testing breach, with no evidence of customer or training-data access.",
+    "bodySha256": "f96975e8c67ff46c550d0e58e041cb85f395727a8494cbf2c36b6d6c1f3799e5",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "us-ai-chip-export-bill-law",
     "title": "US AI Chip Export Bill Heads Toward Law",
     "date": "2026-12-29T10:00:00+08:00",
