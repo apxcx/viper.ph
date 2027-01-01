@@ -55,6 +55,33 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "philippines-ai-adoption-readiness",
+    "title": "PH Firms Need Better AI Adoption Readiness",
+    "date": "2027-01-01T06:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "AI"
+    ],
+    "tags": [],
+    "imageKey": "articles/2027/01/philippines-ai-adoption-readiness/featured.webp",
+    "imageKeys": [
+      "articles/2027/01/philippines-ai-adoption-readiness/image-1.webp?v=202701010600",
+      "articles/2027/01/philippines-ai-adoption-readiness/image-2.webp?v=202701010600",
+      "articles/2027/01/philippines-ai-adoption-readiness/image-3.webp?v=202701010600",
+      "articles/2027/01/philippines-ai-adoption-readiness/image-4.webp?v=202701010600"
+    ],
+    "image": "https://viper.ph/api/media/articles/2027/01/philippines-ai-adoption-readiness/featured.webp?v=202701010600",
+    "imageAlt": "Philippine business team planning an AI adoption program",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/philippines-ai-adoption-readiness/",
+    "description": "Philippine firms are urged to align leaders, governance, and managers so employees can experiment with AI and turn adoption into lasting business value.",
+    "bodySha256": "ce38673d24636a27a47f8b137c6a1286276ff1676912d5ed39fb106b876b3890",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "spain-ai-powered-cyberattack-traffic-authority",
     "title": "Spain Arrests Suspect in AI-Powered Cyberattack",
     "date": "2026-12-31T10:00:00+08:00",

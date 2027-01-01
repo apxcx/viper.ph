@@ -40,6 +40,22 @@
       "content_sha256": "80d78b2a0946b5b49440d93f489c4d957d11427de791e8216a019fb108f4551b"
     },
     {
+      "slot_key": "2027-01-01/06:00",
+      "idempotency_key": "2027-01-01/06:00",
+      "day": "2027-01-01",
+      "slot": "06:00",
+      "slug": "philippines-ai-adoption-readiness",
+      "title": "PH Firms Need Better AI Adoption Readiness",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "AI"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "ce38673d24636a27a47f8b137c6a1286276ff1676912d5ed39fb106b876b3890"
+    },
+    {
       "slot_key": "legacy/2026-12-31/google-nest-audio-review-specs-sound-price",
       "idempotency_key": "legacy/2026-12-31/google-nest-audio-review-specs-sound-price",
       "day": "2026-12-31",
@@ -8826,6 +8842,11 @@
         "slug": "sonos-era-100-review-powerful-sound-smart-features",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2027-01-01/06:00": {
+        "slug": "philippines-ai-adoption-readiness",
+        "status": "published",
+        "managed": true
       }
     },
     "2026-12-31": {
