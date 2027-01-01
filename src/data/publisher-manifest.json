@@ -40,6 +40,22 @@
       "content_sha256": "80d78b2a0946b5b49440d93f489c4d957d11427de791e8216a019fb108f4551b"
     },
     {
+      "slot_key": "2027-01-01/08:00",
+      "idempotency_key": "2027-01-01/08:00",
+      "day": "2027-01-01",
+      "slot": "08:00",
+      "slug": "south-korea-ai-chip-export-boom",
+      "title": "South Korea Closes 2026 With an AI-Chip Export Boom",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "International Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "ba978c00787b720dff902452b9d6243dad29a6e9c2963e0db9e0397651b7cb2c"
+    },
+    {
       "slot_key": "2027-01-01/06:00",
       "idempotency_key": "2027-01-01/06:00",
       "day": "2027-01-01",
@@ -8842,6 +8858,11 @@
         "slug": "sonos-era-100-review-powerful-sound-smart-features",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2027-01-01/08:00": {
+        "slug": "south-korea-ai-chip-export-boom",
+        "status": "published",
+        "managed": true
       },
       "2027-01-01/06:00": {
         "slug": "philippines-ai-adoption-readiness",

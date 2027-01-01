@@ -55,6 +55,33 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "south-korea-ai-chip-export-boom",
+    "title": "South Korea Closes 2026 With an AI-Chip Export Boom",
+    "date": "2027-01-01T08:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "International Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2027/01/south-korea-ai-chip-export-boom/featured.webp",
+    "imageKeys": [
+      "articles/2027/01/south-korea-ai-chip-export-boom/image-1.webp?v=202701010800",
+      "articles/2027/01/south-korea-ai-chip-export-boom/image-2.webp?v=202701010800",
+      "articles/2027/01/south-korea-ai-chip-export-boom/image-3.webp?v=202701010800",
+      "articles/2027/01/south-korea-ai-chip-export-boom/image-4.webp?v=202701010800"
+    ],
+    "image": "https://viper.ph/api/media/articles/2027/01/south-korea-ai-chip-export-boom/featured.webp?v=202701010800",
+    "imageAlt": "South Korean semiconductor production supporting AI server demand",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/south-korea-ai-chip-export-boom/",
+    "description": "South Korea’s exports surged in 2026 as AI-server demand pushed semiconductor shipments to records and lifted the country’s annual trade surplus.",
+    "bodySha256": "ba978c00787b720dff902452b9d6243dad29a6e9c2963e0db9e0397651b7cb2c",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "philippines-ai-adoption-readiness",
     "title": "PH Firms Need Better AI Adoption Readiness",
     "date": "2027-01-01T06:00:00+08:00",
