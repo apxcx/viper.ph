@@ -11,11 +11,11 @@ seo_title: "AI Adoption Readiness in PH Firms | Viper"
 seo_description: "Philippine firms are urged to align leaders, governance, and managers so employees can experiment with AI and turn adoption into lasting business value."
 canonical_url: "https://viper.ph/philippines-ai-adoption-readiness/"
 featured_image_key: "articles/2027/01/philippines-ai-adoption-readiness/featured.webp"
-featured_image_url: "https://viper.ph/api/media/articles/2027/01/philippines-ai-adoption-readiness/featured.webp?v=202701010600"
-featured_image_alt: "Philippine business team planning an AI adoption program"
-featured_image_license: "Unsplash License"
-featured_image_credit: "Unsplash contributor"
-featured_image_source_url: "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1600&q=85"
+featured_image_url: "https://viper.ph/api/media/articles/2027/01/philippines-ai-adoption-readiness/featured.webp?v=202701010946"
+featured_image_alt: "AI readiness presentation showing a Philippine map and city skyline"
+featured_image_license: "User-provided image; publication authorized by user"
+featured_image_credit: "Provided by Viper.ph editorial team"
+featured_image_source_url: "https://viper.ph/philippines-ai-adoption-readiness/"
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
