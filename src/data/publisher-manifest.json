@@ -40,6 +40,22 @@
       "content_sha256": "80d78b2a0946b5b49440d93f489c4d957d11427de791e8216a019fb108f4551b"
     },
     {
+      "slot_key": "2027-01-01/10:00",
+      "idempotency_key": "2027-01-01/10:00",
+      "day": "2027-01-01",
+      "slot": "10:00",
+      "slug": "sovereign-funds-asia-ai-investment",
+      "title": "Sovereign Funds Shift Capital Toward Asia and AI",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "AI"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "7cae3928975d73c5fd79f0322a6529cc50291a1be407202e4c552e7fc9dc8af5"
+    },
+    {
       "slot_key": "2027-01-01/08:00",
       "idempotency_key": "2027-01-01/08:00",
       "day": "2027-01-01",
@@ -8858,6 +8874,11 @@
         "slug": "sonos-era-100-review-powerful-sound-smart-features",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2027-01-01/10:00": {
+        "slug": "sovereign-funds-asia-ai-investment",
+        "status": "published",
+        "managed": true
       },
       "2027-01-01/08:00": {
         "slug": "south-korea-ai-chip-export-boom",
