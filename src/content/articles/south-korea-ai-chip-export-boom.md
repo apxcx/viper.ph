@@ -11,11 +11,11 @@ seo_title: "South Korea AI Chip Export Boom | Viper"
 seo_description: "South Korea’s exports surged in 2026 as AI-server demand pushed semiconductor shipments to records and lifted the country’s annual trade surplus."
 canonical_url: "https://viper.ph/south-korea-ai-chip-export-boom/"
 featured_image_key: "articles/2027/01/south-korea-ai-chip-export-boom/featured.webp"
-featured_image_url: "https://viper.ph/api/media/articles/2027/01/south-korea-ai-chip-export-boom/featured.webp?v=202701010800"
-featured_image_alt: "South Korean semiconductor production supporting AI server demand"
-featured_image_license: "Unsplash License"
-featured_image_credit: "Unsplash contributor"
-featured_image_source_url: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=85"
+featured_image_url: "https://viper.ph/api/media/articles/2027/01/south-korea-ai-chip-export-boom/featured.webp?v=202701010948"
+featured_image_alt: "South Korean flag displayed on a semiconductor chip"
+featured_image_license: "User-provided image; publication authorized by user"
+featured_image_credit: "Provided by Viper.ph editorial team"
+featured_image_source_url: "https://viper.ph/south-korea-ai-chip-export-boom/"
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
