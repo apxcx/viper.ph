@@ -11,11 +11,11 @@ seo_title: "Sovereign Funds Shift Toward Asia and AI | Viper"
 seo_description: "State investors cut US allocations in 2026 as Asia and AI attracted more capital, with global sovereign wealth fund assets topping $17 trillion overall."
 canonical_url: "https://viper.ph/sovereign-funds-asia-ai-investment/"
 featured_image_key: "articles/2027/01/sovereign-funds-asia-ai-investment/featured.webp"
-featured_image_url: "https://viper.ph/api/media/articles/2027/01/sovereign-funds-asia-ai-investment/featured.webp?v=202701011000"
-featured_image_alt: "Global investment team reviewing Asian technology and AI opportunities"
-featured_image_license: "Unsplash License"
-featured_image_credit: "Unsplash contributor"
-featured_image_source_url: "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=1600&q=85"
+featured_image_url: "https://viper.ph/api/media/articles/2027/01/sovereign-funds-asia-ai-investment/featured.webp?v=202701010951"
+featured_image_alt: "Executive speaking at a presentation about operating in turbulent times"
+featured_image_license: "User-provided image; publication authorized by user"
+featured_image_credit: "Provided by Viper.ph editorial team"
+featured_image_source_url: "https://viper.ph/sovereign-funds-asia-ai-investment/"
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
