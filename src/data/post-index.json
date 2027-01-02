@@ -1,5 +1,32 @@
 [
   {
+    "slug": "india-battery-storage-rules",
+    "title": "India Plans Local Rules for Battery Storage",
+    "date": "2027-01-02T10:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "International Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2027/01/india-battery-storage-rules/featured.webp",
+    "imageKeys": [
+      "articles/2027/01/india-battery-storage-rules/image-1.webp?v=202701021000",
+      "articles/2027/01/india-battery-storage-rules/image-2.webp?v=202701021000",
+      "articles/2027/01/india-battery-storage-rules/image-3.webp?v=202701021000",
+      "articles/2027/01/india-battery-storage-rules/image-4.webp?v=202701021000"
+    ],
+    "image": "https://viper.ph/api/media/articles/2027/01/india-battery-storage-rules/featured.webp?v=202701021000",
+    "imageAlt": "Grid-scale battery storage containers beside renewable energy infrastructure",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/india-battery-storage-rules/",
+    "description": "India’s proposed battery-storage rules would require more local equipment, allow imported cells, and support a $1.55 billion grid-energy program.",
+    "bodySha256": "204e0032d61ec244e7d1a4ab3e2d6d78158ad1f843816d4ecf0e25e0e90422d5",
+    "publisherStatus": "published",
+    "publicationSlot": "10:00"
+  },
+  {
     "slug": "xiaomi-smart-speaker-ir-control-review",
     "title": "Transforming Your Home Office Experience: Xiaomi Smart Speaker (IR Control) Review",
     "date": "2027-01-02T09:00:00+08:00",

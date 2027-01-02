@@ -24,6 +24,22 @@
       "content_sha256": "50c7d726734d1473e1637c1324d94642067b97cd4ff0708aae1b1a1751624769"
     },
     {
+      "slot_key": "2027-01-02/10:00",
+      "idempotency_key": "2027-01-02/10:00",
+      "day": "2027-01-02",
+      "slot": "10:00",
+      "slug": "india-battery-storage-rules",
+      "title": "India Plans Local Rules for Battery Storage",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "International Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "204e0032d61ec244e7d1a4ab3e2d6d78158ad1f843816d4ecf0e25e0e90422d5"
+    },
+    {
       "slot_key": "2027-01-02/08:00",
       "idempotency_key": "2027-01-02/08:00",
       "day": "2027-01-02",
@@ -8899,6 +8915,11 @@
         "slug": "xiaomi-smart-speaker-ir-control-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2027-01-02/10:00": {
+        "slug": "india-battery-storage-rules",
+        "status": "published",
+        "managed": true
       },
       "2027-01-02/08:00": {
         "slug": "asian-financial-firms-ai-cyber-threats",
