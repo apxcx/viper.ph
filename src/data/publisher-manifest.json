@@ -24,6 +24,22 @@
       "content_sha256": "50c7d726734d1473e1637c1324d94642067b97cd4ff0708aae1b1a1751624769"
     },
     {
+      "slot_key": "2027-01-02/06:00",
+      "idempotency_key": "2027-01-02/06:00",
+      "day": "2027-01-02",
+      "slot": "06:00",
+      "slug": "angeles-city-digital-governance-converge",
+      "title": "Angeles City Advances Digital Governance With Converge",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Telcos and Internet"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "385cf9b1d7edfe0c94ae2ae7882fc006496b21f5160a3e2a4956b857c1316e78"
+    },
+    {
       "slot_key": "legacy/2027-01-01/sonos-era-100-review-powerful-sound-smart-features",
       "idempotency_key": "legacy/2027-01-01/sonos-era-100-review-powerful-sound-smart-features",
       "day": "2027-01-01",
@@ -8867,6 +8883,11 @@
         "slug": "xiaomi-smart-speaker-ir-control-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2027-01-02/06:00": {
+        "slug": "angeles-city-digital-governance-converge",
+        "status": "published",
+        "managed": true
       }
     },
     "2027-01-01": {

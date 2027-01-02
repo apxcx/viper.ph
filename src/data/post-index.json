@@ -28,6 +28,33 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "angeles-city-digital-governance-converge",
+    "title": "Angeles City Advances Digital Governance With Converge",
+    "date": "2027-01-02T06:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "Telcos and Internet"
+    ],
+    "tags": [],
+    "imageKey": "articles/2027/01/angeles-city-digital-governance-converge/featured.webp",
+    "imageKeys": [
+      "articles/2027/01/angeles-city-digital-governance-converge/image-1.webp?v=202701020600",
+      "articles/2027/01/angeles-city-digital-governance-converge/image-2.webp?v=202701020600",
+      "articles/2027/01/angeles-city-digital-governance-converge/image-3.webp?v=202701020600",
+      "articles/2027/01/angeles-city-digital-governance-converge/image-4.webp?v=202701020600"
+    ],
+    "image": "https://viper.ph/api/media/articles/2027/01/angeles-city-digital-governance-converge/featured.webp?v=202701020600",
+    "imageAlt": "Angeles City skyline representing local digital transformation",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/angeles-city-digital-governance-converge/",
+    "description": "Angeles City and Converge are expanding internet, cloud, and enterprise connectivity across schools, hospitals, and government services in Pampanga.",
+    "bodySha256": "385cf9b1d7edfe0c94ae2ae7882fc006496b21f5160a3e2a4956b857c1316e78",
+    "publisherStatus": "published",
+    "publicationSlot": "06:00"
+  },
+  {
     "slug": "sovereign-funds-asia-ai-investment",
     "title": "Sovereign Funds Shift Capital Toward Asia and AI",
     "date": "2027-01-01T10:00:00+08:00",
