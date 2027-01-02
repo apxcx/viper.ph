@@ -28,6 +28,33 @@
     "publisherStatus": "legacy-migrated"
   },
   {
+    "slug": "asian-financial-firms-ai-cyber-threats",
+    "title": "Asian Banks Tighten Controls as AI Threats Rise",
+    "date": "2027-01-02T08:00:00+08:00",
+    "modified": null,
+    "author": null,
+    "categories": [
+      "Fintech and Banking Tech"
+    ],
+    "tags": [],
+    "imageKey": "articles/2027/01/asian-financial-firms-ai-cyber-threats/featured.webp",
+    "imageKeys": [
+      "articles/2027/01/asian-financial-firms-ai-cyber-threats/image-1.webp?v=202701020800",
+      "articles/2027/01/asian-financial-firms-ai-cyber-threats/image-2.webp?v=202701020800",
+      "articles/2027/01/asian-financial-firms-ai-cyber-threats/image-3.webp?v=202701020800",
+      "articles/2027/01/asian-financial-firms-ai-cyber-threats/image-4.webp?v=202701020800"
+    ],
+    "image": "https://viper.ph/api/media/articles/2027/01/asian-financial-firms-ai-cyber-threats/featured.webp?v=202701020800",
+    "imageAlt": "Cybersecurity operations protecting digital financial services",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "sourceUrl": "https://viper.ph/asian-financial-firms-ai-cyber-threats/",
+    "description": "Asian banks and payment firms are tightening digital controls after cyber incidents, unauthorized transfers, and data leaks raised AI fraud concerns.",
+    "bodySha256": "ed5e6780f08d41a6c695b0661f6c595290beadaa33a4b8811a861b24f092a374",
+    "publisherStatus": "published",
+    "publicationSlot": "08:00"
+  },
+  {
     "slug": "angeles-city-digital-governance-converge",
     "title": "Angeles City Advances Digital Governance With Converge",
     "date": "2027-01-02T06:00:00+08:00",

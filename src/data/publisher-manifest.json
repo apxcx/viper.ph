@@ -24,6 +24,22 @@
       "content_sha256": "50c7d726734d1473e1637c1324d94642067b97cd4ff0708aae1b1a1751624769"
     },
     {
+      "slot_key": "2027-01-02/08:00",
+      "idempotency_key": "2027-01-02/08:00",
+      "day": "2027-01-02",
+      "slot": "08:00",
+      "slug": "asian-financial-firms-ai-cyber-threats",
+      "title": "Asian Banks Tighten Controls as AI Threats Rise",
+      "status": "published",
+      "managed": true,
+      "categories": [
+        "Fintech and Banking Tech"
+      ],
+      "source_count": 1,
+      "body_image_count": 4,
+      "content_sha256": "ed5e6780f08d41a6c695b0661f6c595290beadaa33a4b8811a861b24f092a374"
+    },
+    {
       "slot_key": "2027-01-02/06:00",
       "idempotency_key": "2027-01-02/06:00",
       "day": "2027-01-02",
@@ -8883,6 +8899,11 @@
         "slug": "xiaomi-smart-speaker-ir-control-review",
         "status": "legacy-migrated",
         "managed": false
+      },
+      "2027-01-02/08:00": {
+        "slug": "asian-financial-firms-ai-cyber-threats",
+        "status": "published",
+        "managed": true
       },
       "2027-01-02/06:00": {
         "slug": "angeles-city-digital-governance-converge",
