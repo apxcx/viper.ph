@@ -11,11 +11,11 @@ seo_title: "Angeles City Digital Governance | Viper"
 seo_description: "Angeles City and Converge are expanding internet, cloud, and enterprise connectivity across schools, hospitals, and government services in Pampanga."
 canonical_url: "https://viper.ph/angeles-city-digital-governance-converge/"
 featured_image_key: "articles/2027/01/angeles-city-digital-governance-converge/featured.webp"
-featured_image_url: "https://viper.ph/api/media/articles/2027/01/angeles-city-digital-governance-converge/featured.webp?v=202701020600"
-featured_image_alt: "Angeles City skyline representing local digital transformation"
-featured_image_license: "Unsplash License"
-featured_image_credit: "Unsplash contributor"
-featured_image_source_url: "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1600&q=85"
+featured_image_url: "https://viper.ph/api/media/articles/2027/01/angeles-city-digital-governance-converge/featured.webp?v=202701020901"
+featured_image_alt: "Angeles City Mayor and Converge executives signing a digital-governance agreement"
+featured_image_license: "User-provided image; publication authorized by user"
+featured_image_credit: "Provided by Viper.ph editorial team"
+featured_image_source_url: "https://viper.ph/angeles-city-digital-governance-converge/"
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
