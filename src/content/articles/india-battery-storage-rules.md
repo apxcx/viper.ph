@@ -11,11 +11,11 @@ seo_title: "India Battery Storage Rules | Viper"
 seo_description: "India’s proposed battery-storage rules would require more local equipment, allow imported cells, and support a $1.55 billion grid-energy program."
 canonical_url: "https://viper.ph/india-battery-storage-rules/"
 featured_image_key: "articles/2027/01/india-battery-storage-rules/featured.webp"
-featured_image_url: "https://viper.ph/api/media/articles/2027/01/india-battery-storage-rules/featured.webp?v=202701021000"
-featured_image_alt: "Grid-scale battery storage containers beside renewable energy infrastructure"
-featured_image_license: "Unsplash License"
-featured_image_credit: "Unsplash contributor"
-featured_image_source_url: "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1600&q=85"
+featured_image_url: "https://viper.ph/api/media/articles/2027/01/india-battery-storage-rules/featured.webp?v=202701020905"
+featured_image_alt: "Solar-energy mascots at an energy exhibition booth"
+featured_image_license: "User-provided image; publication authorized by user"
+featured_image_credit: "Provided by Viper.ph editorial team"
+featured_image_source_url: "https://viper.ph/india-battery-storage-rules/"
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
