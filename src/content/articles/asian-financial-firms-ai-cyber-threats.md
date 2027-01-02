@@ -11,11 +11,11 @@ seo_title: "Asian Banks Tighten AI Cyber Controls | Viper"
 seo_description: "Asian banks and payment firms are tightening digital controls after cyber incidents, unauthorized transfers, and data leaks raised AI fraud concerns."
 canonical_url: "https://viper.ph/asian-financial-firms-ai-cyber-threats/"
 featured_image_key: "articles/2027/01/asian-financial-firms-ai-cyber-threats/featured.webp"
-featured_image_url: "https://viper.ph/api/media/articles/2027/01/asian-financial-firms-ai-cyber-threats/featured.webp?v=202701020800"
-featured_image_alt: "Cybersecurity operations protecting digital financial services"
-featured_image_license: "Unsplash License"
-featured_image_credit: "Unsplash contributor"
-featured_image_source_url: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1600&q=85"
+featured_image_url: "https://viper.ph/api/media/articles/2027/01/asian-financial-firms-ai-cyber-threats/featured.webp?v=202701020903"
+featured_image_alt: "Cybersecurity attack warning displayed over code on a computer screen"
+featured_image_license: "User-provided image; publication authorized by user"
+featured_image_credit: "Provided by Viper.ph editorial team"
+featured_image_source_url: "https://viper.ph/asian-financial-firms-ai-cyber-threats/"
 featured_image_rights_cleared: true
 featured_image_width: 1280
 featured_image_height: 720
